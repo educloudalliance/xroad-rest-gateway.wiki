@@ -1,4 +1,4 @@
-This is the very first version of REST Gateway component that sits between X-Road security server and a REST service. The component includes the following features:
+This is the very first version of REST Gateway component that sits between X-Road security server and a REST service. The component implements X-Road v6 [SOAP profile](https://confluence.csc.fi/download/attachments/47580926/xroad_profile_of_soap_messages_0%205.pdf?version=1&modificationDate=1415865090158&api=v2) and is tested with X-Road v6 pre-beta. The component includes the following features:
 
 * Provider Gateway : access REST services (JSON, XML) via WSDL-defined X-Road services
   * only HTTP GET supported
@@ -125,4 +125,82 @@ REST services are configured through ```WEB-INF/classes/providers.properties``` 
 
 ### Usage
 
-REST Gateway 0.0.1 is shipped with configuration that includes ready-to-use 5 REST services.
+REST Gateway 0.0.1 is shipped with configuration that includes 5 ready-to-use REST services. All the services must be called using HTTP POST and Content-Type must be set to ```text/xml```. [REST Client plugin](https://addons.mozilla.org/fi/firefox/addon/restclient/) for Firefox can be used for testing purposes.
+
+#### REST API for City of Helsinki Service Map - List of Organizations
+
+API documentation: http://www.hel.fi/palvelukarttaws/rest/ver2_en.html
+
+Configuration:
+```
+0.id=FI_PILOT.GOV.1019125-0.DemoService.listAll.v1
+0.url=http://www.hel.fi/palvelukarttaws/rest/v2/organization/
+```
+Service request:
+```
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
+    <SOAP-ENV:Header>
+        <sdsb:client id:objectType="SUBSYSTEM">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>0245437-2</id:memberCode>
+            <id:subsystemCode>ConsumerService</id:subsystemCode>
+        </sdsb:client>
+        <sdsb:service id:objectType="SERVICE">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>1019125-0</id:memberCode>
+            <id:subsystemCode>Demo2Service</id:subsystemCode>
+            <id:serviceCode>getOrganizationList</id:serviceCode>
+            <id:serviceVersion>v1</id:serviceVersion>
+        </sdsb:service>
+        <sdsb:userId>petkivim</sdsb:userId>
+        <sdsb:id>0ba036ea-d612-4e74-bf73-59a6f15627c8</sdsb:id>
+    </SOAP-ENV:Header>
+    <SOAP-ENV:Body>
+        <test:getOrganizationList xmlns:test="http://vrk-test.x-road.fi/producer">
+            <test:request/>
+        </test:getOrganizationList>
+    </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+```
+
+#### REST API for City of Helsinki Service Map - Single Organization
+
+API documentation: http://www.hel.fi/palvelukarttaws/rest/ver2_en.html
+
+Configuration:
+```
+1.id=FI_PILOT.GOV.1019125-0.DemoService.getSingle.v1
+1.url=http://www.hel.fi/palvelukarttaws/rest/v2/organization/
+```
+Service request:
+```
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
+    <SOAP-ENV:Header>
+        <sdsb:client id:objectType="SUBSYSTEM">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>0245437-2</id:memberCode>
+            <id:subsystemCode>ConsumerService</id:subsystemCode>
+        </sdsb:client>
+        <sdsb:service id:objectType="SERVICE">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>1019125-0</id:memberCode>
+            <id:subsystemCode>Demo2Service</id:subsystemCode>
+            <id:serviceCode>getOrganization</id:serviceCode>
+            <id:serviceVersion>v1</id:serviceVersion>
+        </sdsb:service>
+        <sdsb:userId>petkivim</sdsb:userId>
+        <sdsb:id>0ba036ea-d612-4e74-bf73-59a6f15627c8</sdsb:id>
+    </SOAP-ENV:Header>
+    <SOAP-ENV:Body>
+        <test:getOrganization xmlns:test="http://vrk-test.x-road.fi/producer">
+            <test:request>
+                <resourceId>49</resourceId>
+            </test:request>
+        </test:getOrganization>
+    </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+```
