@@ -339,7 +339,7 @@ Service request:
 </SOAP-ENV:Envelope>
 ```
 
-API results URL: http://avoindata.prh.fi/bis/v1/2663307-6
+API response URL: http://avoindata.prh.fi/bis/v1/2663307-6
 
 #### Finto : Finnish Thesaurus and Ontology Service - Search
 
@@ -384,4 +384,4 @@ Service request:
 </SOAP-ENV:Envelope>
 ```
 
-API results URL: http://api.finto.fi/rest/v1/search?query=cat&lang=en
+API response URL: http://api.finto.fi/rest/v1/search?query=cat&lang=en
