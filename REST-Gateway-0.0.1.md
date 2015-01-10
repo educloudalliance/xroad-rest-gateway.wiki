@@ -168,7 +168,6 @@ API response URL: http://www.hel.fi/palvelukarttaws/rest/v2/organization/
 
 REST Gateway response:
 ```
-
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
     <SOAP-ENV:Header>
         <sdsb:client id:objectType="SUBSYSTEM">
@@ -335,7 +334,42 @@ API response URL: http://www.hel.fi/palvelukarttaws/rest/v2/organization/49
 
 REST Gateway response:
 ```
-
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
+    <SOAP-ENV:Header>
+        <sdsb:client id:objectType="SUBSYSTEM">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>0245437-2</id:memberCode>
+            <id:subsystemCode>ConsumerService</id:subsystemCode>
+        </sdsb:client>
+        <sdsb:service id:objectType="SERVICE">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>1019125-0</id:memberCode>
+            <id:subsystemCode>Demo2Service</id:subsystemCode>
+            <id:serviceCode>getOrganization</id:serviceCode>
+            <id:serviceVersion>v1</id:serviceVersion>
+        </sdsb:service>
+        <sdsb:userId>test</sdsb:userId>
+        <sdsb:id>0ba036ea-d612-4e74-bf73-59a6f15627c8</sdsb:id>
+    </SOAP-ENV:Header>
+    <SOAP-ENV:Body>
+        <ts1:getOrganizationResponse xmlns:ts1="http://vrk-test.x-road.fi/producer">
+            <ts1:request>
+                <ts1:resourceId>49</ts1:resourceId>
+            </ts1:request>
+            <ts1:response>
+                <ts1:result>
+                    <ts1:id>49</ts1:id>
+                    <ts1:name_en>City of Espoo</ts1:name_en>
+                    <ts1:name_sv>Esbo stad</ts1:name_sv>
+                    <ts1:data_source_url>www.espoo.fi</ts1:data_source_url>
+                    <ts1:name_fi>Espoon kaupunki</ts1:name_fi>
+                </ts1:result>
+            </ts1:response>
+        </ts1:getOrganizationResponse>
+    </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
 ```
 
 #### Open Weather Map
@@ -381,6 +415,58 @@ Service request:
 
 API response URL: http://api.openweathermap.org/data/2.5/weather?mode=xml&q=Helsinki
 
+REST Gateway response:
+```
+
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
+    <SOAP-ENV:Header>
+        <sdsb:client id:objectType="SUBSYSTEM">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>0245437-2</id:memberCode>
+            <id:subsystemCode>ConsumerService</id:subsystemCode>
+        </sdsb:client>
+        <sdsb:service id:objectType="SERVICE">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>1019125-0</id:memberCode>
+            <id:subsystemCode>Demo2Service</id:subsystemCode>
+            <id:serviceCode>getWeather</id:serviceCode>
+            <id:serviceVersion>v1</id:serviceVersion>
+        </sdsb:service>
+        <sdsb:userId>test</sdsb:userId>
+        <sdsb:id>0ba036ea-d612-4e74-bf73-59a6f15627c8</sdsb:id>
+    </SOAP-ENV:Header>
+    <SOAP-ENV:Body>
+        <ts1:getWeatherResponse xmlns:ts1="http://vrk-test.x-road.fi/producer">
+            <ts1:request>
+                <ts1:q>Helsinki</ts1:q>
+            </ts1:request>
+            <ts1:response>
+                <ts1:current> 
+                    <ts1:city id="658225" name="Helsinki"> 
+                        <ts1:coord lat="60.17" lon="24.94"/> 
+                        <ts1:country>FI</ts1:country> 
+                        <ts1:sun rise="2015-01-10T07:15:39" set="2015-01-10T13:40:00"/> 
+                    </ts1:city> 
+                    <ts1:temperature max="270.55" min="270.55" unit="kelvin" value="270.55"/> 
+                    <ts1:humidity unit="%" value="94"/> 
+                    <ts1:pressure unit="hPa" value="988.069"/> 
+                    <ts1:wind> 
+                        <ts1:speed name="Moderate breeze" value="6.71"/> 
+                        <ts1:direction code="NW" name="Northwest" value="304"/> 
+                    </ts1:wind> 
+                    <ts1:clouds name="scattered clouds" value="32"/> 
+                    <ts1:visibility/> 
+                    <ts1:precipitation mode="no"/> 
+                    <ts1:weather icon="03d" number="802" value="scattered clouds"/> 
+                    <ts1:lastupdate value="2015-01-10T08:05:03"/>
+                </ts1:current>
+            </ts1:response>
+        </ts1:getWeatherResponse>
+    </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+```
 #### Finnish Patent and Registration Office - Business Information Search
 
 API documentation: http://avoindata.prh.fi/ytj_en.html
@@ -428,6 +514,123 @@ Service request:
 
 API results URL: http://avoindata.prh.fi/bis/v1?totalResults=false&maxResults=10&resultsFrom=0&name=asunto&companyRegistrationFrom=2014-02-28
 
+REST Gateway response:
+```
+
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
+    <SOAP-ENV:Header>
+        <sdsb:client id:objectType="SUBSYSTEM">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>0245437-2</id:memberCode>
+            <id:subsystemCode>ConsumerService</id:subsystemCode>
+        </sdsb:client>
+        <sdsb:service id:objectType="SERVICE">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>1019125-0</id:memberCode>
+            <id:subsystemCode>Demo2Service</id:subsystemCode>
+            <id:serviceCode>searchCompany</id:serviceCode>
+            <id:serviceVersion>v1</id:serviceVersion>
+        </sdsb:service>
+        <sdsb:userId>test</sdsb:userId>
+        <sdsb:id>0ba036ea-d612-4e74-bf73-59a6f15627c8</sdsb:id>
+    </SOAP-ENV:Header>
+    <SOAP-ENV:Body>
+        <ts1:searchCompanyResponse xmlns:ts1="http://vrk-test.x-road.fi/producer">
+            <ts1:request>
+                <ts1:totalResults>false</ts1:totalResults>
+                <ts1:maxResults>10</ts1:maxResults>
+                <ts1:resultsFrom>0</ts1:resultsFrom>
+                <ts1:name>asunto</ts1:name>
+                <ts1:companyRegistrationFrom>2014-02-28</ts1:companyRegistrationFrom>
+            </ts1:request>
+            <ts1:response>
+                <ts1:responseData>
+                    <ts1:exceptionNoticeUri>http://avoindata.prh.fi/bis-exception.txt</ts1:exceptionNoticeUri>
+                    <ts1:nextResultsUri>http://avoindata.prh.fi/opendata/bis/v1?companyRegistrationFrom=2014-02-28&amp;resultsFrom=10&amp;totalResults=false&amp;name=asunto&amp;maxResults=10</ts1:nextResultsUri>
+                    <ts1:results>
+                        <ts1:registrationDate>2015-01-08</ts1:registrationDate>
+                        <ts1:name>Asunto Oy Kangasalan Kauppakulma</ts1:name>
+                        <ts1:businessId>2664443-7</ts1:businessId>
+                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2664443-7</ts1:detailsUri>
+                        <ts1:companyForm>AOY</ts1:companyForm>
+                    </ts1:results>
+                    <ts1:results>
+                        <ts1:registrationDate>2015-01-05</ts1:registrationDate>
+                        <ts1:name>Asunto Oy Mikkelin Sinfonia</ts1:name>
+                        <ts1:businessId>2664370-9</ts1:businessId>
+                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2664370-9</ts1:detailsUri>
+                        <ts1:companyForm>AOY</ts1:companyForm>
+                    </ts1:results>
+                    <ts1:results>
+                        <ts1:registrationDate>2015-01-02</ts1:registrationDate>
+                        <ts1:name>Asunto Oy Tampereen Ryydynkatu 64</ts1:name>
+                        <ts1:businessId>2663825-6</ts1:businessId>
+                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2663825-6</ts1:detailsUri>
+                        <ts1:companyForm>AOY</ts1:companyForm>
+                    </ts1:results>
+                    <ts1:results>
+                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                        <ts1:name>Asunto Osakeyhtiö Teijon Metsänvartija</ts1:name>
+                        <ts1:businessId>2663307-6</ts1:businessId>
+                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2663307-6</ts1:detailsUri>
+                        <ts1:companyForm>OY</ts1:companyForm>
+                    </ts1:results>
+                    <ts1:results>
+                        <ts1:registrationDate>2014-12-29</ts1:registrationDate>
+                        <ts1:name>Asunto Oy Hämeenlinnan Hongiston Kartano II</ts1:name>
+                        <ts1:businessId>2662966-7</ts1:businessId>
+                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2662966-7</ts1:detailsUri>
+                        <ts1:companyForm>AOY</ts1:companyForm>
+                    </ts1:results>
+                    <ts1:results>
+                        <ts1:registrationDate>2014-12-29</ts1:registrationDate>
+                        <ts1:name>Asunto Oy Hämeenlinnan Hongiston Pehtoori</ts1:name>
+                        <ts1:businessId>2662967-5</ts1:businessId>
+                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2662967-5</ts1:detailsUri>
+                        <ts1:companyForm>AOY</ts1:companyForm>
+                    </ts1:results>
+                    <ts1:results>
+                        <ts1:registrationDate>2014-12-29</ts1:registrationDate>
+                        <ts1:name>Asunto Oy Hämeenlinnan Hongiston Kartano III</ts1:name>
+                        <ts1:businessId>2662965-9</ts1:businessId>
+                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2662965-9</ts1:detailsUri>
+                        <ts1:companyForm>AOY</ts1:companyForm>
+                    </ts1:results>
+                    <ts1:results>
+                        <ts1:registrationDate>2014-12-23</ts1:registrationDate>
+                        <ts1:name>Asunto Oy Huittisten Satulatie 5</ts1:name>
+                        <ts1:businessId>2662624-7</ts1:businessId>
+                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2662624-7</ts1:detailsUri>
+                        <ts1:companyForm>AOY</ts1:companyForm>
+                    </ts1:results>
+                    <ts1:results>
+                        <ts1:registrationDate>2014-12-23</ts1:registrationDate>
+                        <ts1:name>Asunto Oy Lapuan Eeronpuisto</ts1:name>
+                        <ts1:businessId>2663340-4</ts1:businessId>
+                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2663340-4</ts1:detailsUri>
+                        <ts1:companyForm>AOY</ts1:companyForm>
+                    </ts1:results>
+                    <ts1:results>
+                        <ts1:registrationDate>2014-12-23</ts1:registrationDate>
+                        <ts1:name>Asunto Oy Lapuan Mikonpuisto</ts1:name>
+                        <ts1:businessId>2663388-5</ts1:businessId>
+                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2663388-5</ts1:detailsUri>
+                        <ts1:companyForm>AOY</ts1:companyForm>
+                    </ts1:results>
+                    <ts1:resultsFrom>0</ts1:resultsFrom>
+                    <ts1:totalResults>-1</ts1:totalResults>
+                    <ts1:previousResultsUri>null</ts1:previousResultsUri>
+                    <ts1:type>fi.prh.opendata.bis</ts1:type>
+                    <ts1:version>1</ts1:version>
+                </ts1:responseData>
+            </ts1:response>
+        </ts1:searchCompanyResponse>
+    </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+```
+
 #### Finnish Patent and Registration Office - Get Company
 
 API documentation: http://avoindata.prh.fi/ytj_en.html
@@ -470,6 +673,181 @@ Service request:
 ```
 
 API response URL: http://avoindata.prh.fi/bis/v1/2663307-6
+
+REST Gateway response:
+```
+
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
+    <SOAP-ENV:Header>
+        <sdsb:client id:objectType="SUBSYSTEM">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>0245437-2</id:memberCode>
+            <id:subsystemCode>ConsumerService</id:subsystemCode>
+        </sdsb:client>
+        <sdsb:service id:objectType="SERVICE">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>1019125-0</id:memberCode>
+            <id:subsystemCode>Demo2Service</id:subsystemCode>
+            <id:serviceCode>getCompany</id:serviceCode>
+            <id:serviceVersion>v1</id:serviceVersion>
+        </sdsb:service>
+        <sdsb:userId>test</sdsb:userId>
+        <sdsb:id>0ba036ea-d612-4e74-bf73-59a6f15627c8</sdsb:id>
+    </SOAP-ENV:Header>
+    <SOAP-ENV:Body>
+        <ts1:getCompanyResponse xmlns:ts1="http://vrk-test.x-road.fi/producer">
+            <ts1:request>
+                <ts1:resourceId>2663307-6</ts1:resourceId>
+            </ts1:request>
+            <ts1:response>
+                <ts1:responseData>
+                    <ts1:exceptionNoticeUri>http://avoindata.prh.fi/bis-exception.txt</ts1:exceptionNoticeUri>
+                    <ts1:nextResultsUri>null</ts1:nextResultsUri>
+                    <ts1:results>
+                        <ts1:registedOffices>
+                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                            <ts1:source>0</ts1:source>
+                            <ts1:order>0</ts1:order>
+                            <ts1:name>SALO</ts1:name>
+                            <ts1:endDate>null</ts1:endDate>
+                            <ts1:language>SE</ts1:language>
+                            <ts1:version>1</ts1:version>
+                        </ts1:registedOffices>
+                        <ts1:registedOffices>
+                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                            <ts1:source>0</ts1:source>
+                            <ts1:order>0</ts1:order>
+                            <ts1:name>SALO</ts1:name>
+                            <ts1:endDate>null</ts1:endDate>
+                            <ts1:language>EN</ts1:language>
+                            <ts1:version>1</ts1:version>
+                        </ts1:registedOffices>
+                        <ts1:registedOffices>
+                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                            <ts1:source>0</ts1:source>
+                            <ts1:order>0</ts1:order>
+                            <ts1:name>SALO</ts1:name>
+                            <ts1:endDate>null</ts1:endDate>
+                            <ts1:language>FI</ts1:language>
+                            <ts1:version>1</ts1:version>
+                        </ts1:registedOffices>
+                        <ts1:companyForms>
+                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                            <ts1:source>3</ts1:source>
+                            <ts1:name>Osakeyhtiö</ts1:name>
+                            <ts1:endDate>null</ts1:endDate>
+                            <ts1:language>FI</ts1:language>
+                            <ts1:type>OY</ts1:type>
+                            <ts1:version>1</ts1:version>
+                        </ts1:companyForms>
+                        <ts1:companyForms>
+                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                            <ts1:source>3</ts1:source>
+                            <ts1:name>Aktiebolag</ts1:name>
+                            <ts1:endDate>null</ts1:endDate>
+                            <ts1:language>SE</ts1:language>
+                            <ts1:type>AB</ts1:type>
+                            <ts1:version>1</ts1:version>
+                        </ts1:companyForms>
+                        <ts1:companyForms>
+                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                            <ts1:source>3</ts1:source>
+                            <ts1:name>Limited company</ts1:name>
+                            <ts1:endDate>null</ts1:endDate>
+                            <ts1:language>EN</ts1:language>
+                            <ts1:type>null</ts1:type>
+                            <ts1:version>1</ts1:version>
+                        </ts1:companyForms>
+                        <ts1:detailsUri>null</ts1:detailsUri>
+                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                        <ts1:names>
+                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                            <ts1:source>3</ts1:source>
+                            <ts1:order>0</ts1:order>
+                            <ts1:name>Asunto Osakeyhtiö Teijon Metsänvartija</ts1:name>
+                            <ts1:endDate>null</ts1:endDate>
+                            <ts1:version>1</ts1:version>
+                        </ts1:names>
+                        <ts1:name>Asunto Osakeyhtiö Teijon Metsänvartija</ts1:name>
+                        <ts1:liquidations>
+                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                            <ts1:source>3</ts1:source>
+                            <ts1:description>null</ts1:description>
+                            <ts1:endDate>null</ts1:endDate>
+                            <ts1:language>null</ts1:language>
+                            <ts1:type>TP</ts1:type>
+                            <ts1:version>1</ts1:version>
+                        </ts1:liquidations>
+                        <ts1:registeredEntries>
+                            <ts1:register>1</ts1:register>
+                            <ts1:authority>2</ts1:authority>
+                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                            <ts1:status>2</ts1:status>
+                            <ts1:description>null</ts1:description>
+                            <ts1:endDate>null</ts1:endDate>
+                            <ts1:language>null</ts1:language>
+                            <ts1:statusDate>2014-12-30</ts1:statusDate>
+                        </ts1:registeredEntries>
+                        <ts1:contactDetails>
+                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                            <ts1:source>0</ts1:source>
+                            <ts1:value>0400815565</ts1:value>
+                            <ts1:endDate>null</ts1:endDate>
+                            <ts1:language>FI</ts1:language>
+                            <ts1:type>Matkapuhelin</ts1:type>
+                            <ts1:version>1</ts1:version>
+                        </ts1:contactDetails>
+                        <ts1:contactDetails>
+                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                            <ts1:source>0</ts1:source>
+                            <ts1:value>0400815565</ts1:value>
+                            <ts1:endDate>null</ts1:endDate>
+                            <ts1:language>SE</ts1:language>
+                            <ts1:type>Mobiltelefon</ts1:type>
+                            <ts1:version>1</ts1:version>
+                        </ts1:contactDetails>
+                        <ts1:businessId>2663307-6</ts1:businessId>
+                        <ts1:addresses>
+                            <ts1:careOf>null</ts1:careOf>
+                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                            <ts1:source>0</ts1:source>
+                            <ts1:street>Teijontie 23</ts1:street>
+                            <ts1:postCode>25570</ts1:postCode>
+                            <ts1:endDate>null</ts1:endDate>
+                            <ts1:language>FI</ts1:language>
+                            <ts1:type>2</ts1:type>
+                            <ts1:country>null</ts1:country>
+                            <ts1:city>TEIJO</ts1:city>
+                            <ts1:version>1</ts1:version>
+                        </ts1:addresses>
+                        <ts1:addresses>
+                            <ts1:careOf>null</ts1:careOf>
+                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                            <ts1:source>0</ts1:source>
+                            <ts1:street>Teijontie 23</ts1:street>
+                            <ts1:postCode>25570</ts1:postCode>
+                            <ts1:endDate>null</ts1:endDate>
+                            <ts1:language>FI</ts1:language>
+                            <ts1:type>1</ts1:type>
+                            <ts1:country>null</ts1:country>
+                            <ts1:city>TEIJO</ts1:city>
+                            <ts1:version>1</ts1:version>
+                        </ts1:addresses>
+                        <ts1:companyForm>OY</ts1:companyForm>
+                    </ts1:results>
+                    <ts1:resultsFrom>0</ts1:resultsFrom>
+                    <ts1:totalResults>-1</ts1:totalResults>
+                    <ts1:previousResultsUri>null</ts1:previousResultsUri>
+                    <ts1:type>fi.prh.opendata.bis</ts1:type>
+                    <ts1:version>1</ts1:version>
+                </ts1:responseData>
+            </ts1:response>
+        </ts1:getCompanyResponse>
+    </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+```
 
 #### Finto : Finnish Thesaurus and Ontology Service - Search
 
@@ -515,3 +893,46 @@ Service request:
 ```
 
 API response URL: http://api.finto.fi/rest/v1/search?query=cat&lang=en
+
+REST Gateway response:
+```
+------=_Part_0_1021174698.1420877957158
+Content-Type: text/xml; charset=utf-8
+     
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
+    <SOAP-ENV:Header>
+        <sdsb:client id:objectType="SUBSYSTEM">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>0245437-2</id:memberCode>
+            <id:subsystemCode>ConsumerService</id:subsystemCode>
+        </sdsb:client>
+        <sdsb:service id:objectType="SERVICE">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>1019125-0</id:memberCode>
+            <id:subsystemCode>Demo2Service</id:subsystemCode>
+            <id:serviceCode>fintoService</id:serviceCode>
+            <id:serviceVersion>v1</id:serviceVersion>
+        </sdsb:service>
+        <sdsb:userId>test</sdsb:userId>
+        <sdsb:id>0ba036ea-d612-4e74-bf73-59a6f15627c8</sdsb:id>
+    </SOAP-ENV:Header>
+    <SOAP-ENV:Body>
+        <ts1:fintoServiceResponse xmlns:ts1="http://vrk-test.x-road.fi/producer">
+            <ts1:request>
+                <ts1:query>cat</ts1:query>
+                <ts1:lang>en</ts1:lang>
+            </ts1:request>
+            <ts1:response>
+                <ts1:data href="response_data"/>
+            </ts1:response>
+        </ts1:fintoServiceResponse>
+    </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+------=_Part_0_1021174698.1420877957158
+Content-Type: application/json
+Content-ID: response_data
+{"@context":{"skos":"http:\/\/www.w3.org\/2004\/02\/skos\/core#","onki":"http:\/\/schema.onki.fi\/onki#","uri":"@id","type":"@type","results":{"@id":"onki:results","@container":"@list"},"prefLabel":"skos:prefLabel","altLabel":"skos:altLabel","hiddenLabel":"skos:hiddenLabel","broader":"skos:broader","@language":null},"uri":"","results":[{"uri":"http:\/\/iconclass.org\/34B12","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"ic"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"afo","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/afo\/p1287","type":["skos:Concept","http:\/\/www.yso.fi\/onto\/afo-meta\/Concept"],"prefLabel":"cat","lang":"en","vocab":"afo"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"juho","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"jupo","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"kauno","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"kito","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/koko\/p37252","type":["skos:Concept","http:\/\/www.yso.fi\/onto\/afo-meta\/Concept","http:\/\/www.yso.fi\/onto\/kauno-meta\/Concept"],"prefLabel":"cat","lang":"en","vocab":"koko"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"kto","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"kulo","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"liito","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"mero","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/mesh\/D002415","type":["skos:Concept"],"prefLabel":"Cats","lang":"en","hiddenLabel":"Cat","vocab":"mesh"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"muso","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"puho","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"maotao","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/tero\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"tero"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"tsr","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"valo","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"yso"}]}
+------=_Part_0_1021174698.1420877957158--
+```
