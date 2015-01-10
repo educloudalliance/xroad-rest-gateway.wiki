@@ -63,7 +63,7 @@ REST services are configured through ```WEB-INF/classes/providers.properties``` 
               <td>id</td>
               <td>&#42;</td>
               <td>-</td>
-              <td>Identifier of the X-Road service : instance.memberClass.membedId.subsystem.service.version</td>
+              <td>Identifier of the X-Road service : instance.memberClass.memberId.subsystem.service.version</td>
             </tr>
             <tr>
               <td>url</td>
