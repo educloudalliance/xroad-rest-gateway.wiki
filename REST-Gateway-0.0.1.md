@@ -154,6 +154,10 @@ Configuration:
 0.url=http://www.hel.fi/palvelukarttaws/rest/v2/organization/
 ```
 Service request:
+
+Method: ```POST```
+Content-Type: ```text/xml```
+
 ```
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
     <SOAP-ENV:Header>
@@ -317,6 +321,10 @@ Configuration:
 1.url=http://www.hel.fi/palvelukarttaws/rest/v2/organization/
 ```
 Service request:
+
+Method: ```POST```
+Content-Type: ```text/xml```
+
 ```
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
     <SOAP-ENV:Header>
@@ -400,6 +408,10 @@ Configuration:
 2.response.convert=false
 ```
 Service request:
+
+Method: ```POST```
+Content-Type: ```text/xml```
+
 ```
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
     <SOAP-ENV:Header>
@@ -495,6 +507,10 @@ Configuration:
 3.objecttag=responseData
 ```
 Service request:
+
+Method: ```POST```
+Content-Type: ```text/xml```
+
 ```
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
     <SOAP-ENV:Header>
@@ -659,6 +675,10 @@ Configuration:
 4.objecttag=responseData
 ```
 Service request:
+
+Method: ```POST```
+Content-Type: ```text/xml```
+
 ```
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
     <SOAP-ENV:Header>
@@ -878,6 +898,10 @@ Configuration:
 5.response.attachment=true
 ```
 Service request:
+
+Method: ```POST```
+Content-Type: ```text/xml```
+
 ```
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
     <SOAP-ENV:Header>
