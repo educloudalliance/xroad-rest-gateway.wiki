@@ -24,6 +24,12 @@ This is the very first version of REST Gateway component that sits between X-Roa
 http://localhost:8080/RESTGateway/Provider
 ```
 
+The WSDL description is accessible at:
+
+```
+http://localhost:8080/RESTGateway/Provider?wsdl
+```
+
 ### Configuration
 
 REST services are configured through ```WEB-INF/classes/providers.properties``` configuration file. Each service has 13 properties of which 2 two are mandatory. Each property must be prefixed with the number of the service, e.g. ```0.id```, ```0.url```. The numbering starts from zero.
