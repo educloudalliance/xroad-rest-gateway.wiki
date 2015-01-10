@@ -125,7 +125,7 @@ REST services are configured through ```WEB-INF/classes/providers.properties``` 
 
 ### Usage
 
-REST Gateway 0.0.1 is shipped with configuration that includes 5 ready-to-use REST services. All the services must be called using HTTP POST and Content-Type must be set to ```text/xml```. [REST Client plugin](https://addons.mozilla.org/fi/firefox/addon/restclient/) for Firefox can be used for testing purposes.
+REST Gateway 0.0.1 is shipped with configuration that includes 6 ready-to-use REST services. All the services must be called using HTTP POST and Content-Type must be set to ```text/xml```. [REST Client plugin](https://addons.mozilla.org/fi/firefox/addon/restclient/) for Firefox can be used for testing purposes.
 
 #### REST API for City of Helsinki Service Map - List of Organizations
 
@@ -154,7 +154,7 @@ Service request:
             <id:serviceCode>getOrganizationList</id:serviceCode>
             <id:serviceVersion>v1</id:serviceVersion>
         </sdsb:service>
-        <sdsb:userId>petkivim</sdsb:userId>
+        <sdsb:userId>test</sdsb:userId>
         <sdsb:id>0ba036ea-d612-4e74-bf73-59a6f15627c8</sdsb:id>
     </SOAP-ENV:Header>
     <SOAP-ENV:Body>
@@ -192,7 +192,7 @@ Service request:
             <id:serviceCode>getOrganization</id:serviceCode>
             <id:serviceVersion>v1</id:serviceVersion>
         </sdsb:service>
-        <sdsb:userId>petkivim</sdsb:userId>
+        <sdsb:userId>test</sdsb:userId>
         <sdsb:id>0ba036ea-d612-4e74-bf73-59a6f15627c8</sdsb:id>
     </SOAP-ENV:Header>
     <SOAP-ENV:Body>
@@ -201,6 +201,47 @@ Service request:
                 <resourceId>49</resourceId>
             </test:request>
         </test:getOrganization>
+    </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+```
+
+#### Open Weather Map
+
+API documentation: http://openweathermap.org/current
+
+Configuration:
+```
+2.id=FI_PILOT.GOV.1019125-0.DemoService.getWeather.v1
+2.url=http://api.openweathermap.org/data/2.5/weather?mode=xml
+2.response.convert=false
+```
+Service request:
+```
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
+    <SOAP-ENV:Header>
+        <sdsb:client id:objectType="SUBSYSTEM">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>0245437-2</id:memberCode>
+            <id:subsystemCode>ConsumerService</id:subsystemCode>
+        </sdsb:client>
+        <sdsb:service id:objectType="SERVICE">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>1019125-0</id:memberCode>
+            <id:subsystemCode>Demo2Service</id:subsystemCode>
+            <id:serviceCode>getWeather</id:serviceCode>
+            <id:serviceVersion>v1</id:serviceVersion>
+        </sdsb:service>
+        <sdsb:userId>test</sdsb:userId>
+        <sdsb:id>0ba036ea-d612-4e74-bf73-59a6f15627c8</sdsb:id>
+    </SOAP-ENV:Header>
+    <SOAP-ENV:Body>
+        <test:getWeather xmlns:test="http://vrk-test.x-road.fi/producer">
+            <test:request>
+                <test:q>Helsinki</test:q>
+            </test:request>
+        </test:getWeather>
     </SOAP-ENV:Body>
 </SOAP-ENV:Envelope>
 ```
