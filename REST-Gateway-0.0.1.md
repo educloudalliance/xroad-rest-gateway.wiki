@@ -133,7 +133,7 @@ API documentation: http://www.hel.fi/palvelukarttaws/rest/ver2_en.html
 
 Configuration:
 ```
-0.id=FI_PILOT.GOV.1019125-0.DemoService.listAll.v1
+0.id=FI_PILOT.GOV.1019125-0.Demo2Service.getOrganizationList.v1
 0.url=http://www.hel.fi/palvelukarttaws/rest/v2/organization/
 ```
 Service request:
@@ -171,7 +171,7 @@ API documentation: http://www.hel.fi/palvelukarttaws/rest/ver2_en.html
 
 Configuration:
 ```
-1.id=FI_PILOT.GOV.1019125-0.DemoService.getSingle.v1
+1.id=FI_PILOT.GOV.1019125-0.Demo2Service.getOrganization.v1
 1.url=http://www.hel.fi/palvelukarttaws/rest/v2/organization/
 ```
 Service request:
@@ -211,7 +211,7 @@ API documentation: http://openweathermap.org/current
 
 Configuration:
 ```
-2.id=FI_PILOT.GOV.1019125-0.DemoService.getWeather.v1
+2.id=FI_PILOT.GOV.1019125-0.Demo2Service.getWeather.v1
 2.url=http://api.openweathermap.org/data/2.5/weather?mode=xml
 2.response.convert=false
 ```
@@ -242,6 +242,134 @@ Service request:
                 <test:q>Helsinki</test:q>
             </test:request>
         </test:getWeather>
+    </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+```
+#### Finnish Patent and Registration Office - Business Information Search
+
+API documentation: http://avoindata.prh.fi/ytj_en.html
+
+Configuration:
+```
+3.id=FI_PILOT.GOV.1019125-0.Demo2Service.searchCompany.v1
+3.url=http://avoindata.prh.fi/bis/v1
+3.objecttag=responseData
+```
+Service request:
+```
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
+    <SOAP-ENV:Header>
+        <sdsb:client id:objectType="SUBSYSTEM">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>0245437-2</id:memberCode>
+            <id:subsystemCode>ConsumerService</id:subsystemCode>
+        </sdsb:client>
+        <sdsb:service id:objectType="SERVICE">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>1019125-0</id:memberCode>
+            <id:subsystemCode>Demo2Service</id:subsystemCode>
+            <id:serviceCode>searchCompany</id:serviceCode>
+            <id:serviceVersion>v1</id:serviceVersion>
+        </sdsb:service>
+        <sdsb:userId>test</sdsb:userId>
+        <sdsb:id>0ba036ea-d612-4e74-bf73-59a6f15627c8</sdsb:id>
+    </SOAP-ENV:Header>
+    <SOAP-ENV:Body>
+        <test:searchCompany xmlns:test="http://vrk-test.x-road.fi/producer">
+            <test:request>
+                <totalResults>false</totalResults>
+                <maxResults>10</maxResults>
+                <resultsFrom>0</resultsFrom>
+                <name>asunto</name>
+                <companyRegistrationFrom>2014-02-28</companyRegistrationFrom>
+            </test:request>
+        </test:searchCompany>
+    </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+```
+
+#### Finnish Patent and Registration Office - Get Company
+
+API documentation: http://avoindata.prh.fi/ytj_en.html
+
+Configuration:
+```
+4.id=FI_PILOT.GOV.1019125-0.Demo2Service.getCompany.v1
+4.url=http://avoindata.prh.fi/bis/v1
+4.objecttag=responseData
+```
+Service request:
+```
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
+    <SOAP-ENV:Header>
+        <sdsb:client id:objectType="SUBSYSTEM">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>0245437-2</id:memberCode>
+            <id:subsystemCode>ConsumerService</id:subsystemCode>
+        </sdsb:client>
+        <sdsb:service id:objectType="SERVICE">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>1019125-0</id:memberCode>
+            <id:subsystemCode>Demo2Service</id:subsystemCode>
+            <id:serviceCode>getCompany</id:serviceCode>
+            <id:serviceVersion>v1</id:serviceVersion>
+        </sdsb:service>
+        <sdsb:userId>test</sdsb:userId>
+        <sdsb:id>0ba036ea-d612-4e74-bf73-59a6f15627c8</sdsb:id>
+    </SOAP-ENV:Header>
+    <SOAP-ENV:Body>
+        <test:getCompany xmlns:test="http://vrk-test.x-road.fi/producer">
+            <test:request>
+                <resourceId>2663307-6</resourceId>
+            </test:request>
+        </test:getCompany>
+    </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+```
+
+#### Finto : Finnish Thesaurus and Ontology Service - Search
+
+API documentation: http://api.finto.fi/
+
+Configuration:
+```
+5.id=FI_PILOT.GOV.1019125-0.Demo2Service.fintoService.v1
+5.url=http://api.finto.fi/rest/v1/search
+5.response.convert=false
+5.response.attachment=true
+```
+Service request:
+```
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
+    <SOAP-ENV:Header>
+        <sdsb:client id:objectType="SUBSYSTEM">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>0245437-2</id:memberCode>
+            <id:subsystemCode>ConsumerService</id:subsystemCode>
+        </sdsb:client>
+        <sdsb:service id:objectType="SERVICE">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>1019125-0</id:memberCode>
+            <id:subsystemCode>Demo2Service</id:subsystemCode>
+            <id:serviceCode>fintoService</id:serviceCode>
+            <id:serviceVersion>v1</id:serviceVersion>
+        </sdsb:service>
+        <sdsb:userId>test</sdsb:userId>
+        <sdsb:id>0ba036ea-d612-4e74-bf73-59a6f15627c8</sdsb:id>
+    </SOAP-ENV:Header>
+    <SOAP-ENV:Body>
+        <test:fintoService xmlns:test="http://vrk-test.x-road.fi/producer">
+            <test:request>
+                <test:query>cat</test:query>
+                <test:lang>en</test:lang>
+            </test:request>
+        </test:fintoService>
     </SOAP-ENV:Body>
 </SOAP-ENV:Envelope>
 ```
