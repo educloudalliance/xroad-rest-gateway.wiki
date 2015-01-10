@@ -8,6 +8,23 @@ This is the very first version of REST Gateway component that sits between X-Roa
 * New REST services can be added through configuration - no coding needed
 * X-Road SOAP-headers are passed via HTTP headers
 
+### Principle of Operation
+
+REST Gateway accepts SOAP messages following the X-Road v6 SOAP profile. It translates XML request parameters to REST service request URI. For example:
+
+```
+<request>
+    <resourceId>id</resourceId>
+    <param1>value1</param1>
+    <param2>value2</param2>
+</request>
+```
+```
+[GET] http://www.restservice.com/id?param1=value1&param2=value2
+```
+
+REST Gateway receives SOAP request from Security Server, translates the request to REST service's request URI, sends the request to the REST service, converts the response to XML (if needed), wraps the response in SOAP message and returns the SOAP response to the security server.
+
 ### Software Requirements
 
 * Java 6 or later
