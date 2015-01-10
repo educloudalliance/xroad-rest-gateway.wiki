@@ -164,6 +164,7 @@ Service request:
     </SOAP-ENV:Body>
 </SOAP-ENV:Envelope>
 ```
+API response URL: http://www.hel.fi/palvelukarttaws/rest/v2/organization/
 
 #### REST API for City of Helsinki Service Map - Single Organization
 
@@ -205,6 +206,8 @@ Service request:
 </SOAP-ENV:Envelope>
 ```
 
+API response URL: http://www.hel.fi/palvelukarttaws/rest/v2/organization/49
+
 #### Open Weather Map
 
 API documentation: http://openweathermap.org/current
@@ -245,6 +248,9 @@ Service request:
     </SOAP-ENV:Body>
 </SOAP-ENV:Envelope>
 ```
+
+API response URL: http://api.openweathermap.org/data/2.5/weather?mode=xml&q=Helsinki
+
 #### Finnish Patent and Registration Office - Business Information Search
 
 API documentation: http://avoindata.prh.fi/ytj_en.html
@@ -290,6 +296,8 @@ Service request:
 </SOAP-ENV:Envelope>
 ```
 
+API results URL: http://avoindata.prh.fi/bis/v1?totalResults=false&maxResults=10&resultsFrom=0&name=asunto&companyRegistrationFrom=2014-02-28
+
 #### Finnish Patent and Registration Office - Get Company
 
 API documentation: http://avoindata.prh.fi/ytj_en.html
@@ -330,6 +338,8 @@ Service request:
     </SOAP-ENV:Body>
 </SOAP-ENV:Envelope>
 ```
+
+API results URL: http://avoindata.prh.fi/bis/v1/2663307-6
 
 #### Finto : Finnish Thesaurus and Ontology Service - Search
 
@@ -373,3 +383,5 @@ Service request:
     </SOAP-ENV:Body>
 </SOAP-ENV:Envelope>
 ```
+
+API results URL: http://api.finto.fi/rest/v1/search?query=cat&lang=en
