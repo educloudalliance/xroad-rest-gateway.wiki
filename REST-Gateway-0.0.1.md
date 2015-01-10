@@ -26,7 +26,7 @@ http://localhost:8080/RESTGateway/Provider
 
 ### Configuration
 
-REST services are configured through ```WEB-INF/classes/providers.properties``` configuration file. Each service has 13 properties of which 2 two are mandatory.
+REST services are configured through ```WEB-INF/classes/providers.properties``` configuration file. Each service has 13 properties of which 2 two are mandatory. Each property must be prefixed with the number of the service, e.g. ```0.id```, ```0.url```. The numbering starts from zero.
 
 <table>
           <tbody>
