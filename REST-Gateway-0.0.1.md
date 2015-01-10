@@ -166,6 +166,131 @@ Service request:
 ```
 API response URL: http://www.hel.fi/palvelukarttaws/rest/v2/organization/
 
+REST Gateway response:
+```
+
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
+    <SOAP-ENV:Header>
+        <sdsb:client id:objectType="SUBSYSTEM">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>0245437-2</id:memberCode>
+            <id:subsystemCode>ConsumerService</id:subsystemCode>
+        </sdsb:client>
+        <sdsb:service id:objectType="SERVICE">
+            <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
+            <id:memberClass>GOV</id:memberClass>
+            <id:memberCode>1019125-0</id:memberCode>
+            <id:subsystemCode>Demo2Service</id:subsystemCode>
+            <id:serviceCode>getOrganizationList</id:serviceCode>
+            <id:serviceVersion>v1</id:serviceVersion>
+        </sdsb:service>
+        <sdsb:userId>test</sdsb:userId>
+        <sdsb:id>0ba036ea-d612-4e74-bf73-59a6f15627c8</sdsb:id>
+    </SOAP-ENV:Header>
+    <SOAP-ENV:Body>
+        <ts1:getOrganizationListResponse xmlns:ts1="http://vrk-test.x-road.fi/producer">
+            <ts1:request/>
+            <ts1:response>
+                <ts1:results>
+                    <ts1:result>
+                        <ts1:id>49</ts1:id>
+                        <ts1:name_en>City of Espoo</ts1:name_en>
+                        <ts1:name_sv>Esbo stad</ts1:name_sv>
+                        <ts1:data_source_url>www.espoo.fi</ts1:data_source_url>
+                        <ts1:name_fi>Espoon kaupunki</ts1:name_fi>
+                    </ts1:result>
+                    <ts1:result>
+                        <ts1:id>91</ts1:id>
+                        <ts1:name_en>City of Helsinki</ts1:name_en>
+                        <ts1:name_sv>Helsingfors stad</ts1:name_sv>
+                        <ts1:data_source_url>www.hel.fi</ts1:data_source_url>
+                        <ts1:name_fi>Helsingin kaupunki</ts1:name_fi>
+                    </ts1:result>
+                    <ts1:result>
+                        <ts1:id>92</ts1:id>
+                        <ts1:name_en>City of Vantaa</ts1:name_en>
+                        <ts1:name_sv>Vanda stad</ts1:name_sv>
+                        <ts1:data_source_url>www.vantaa.fi</ts1:data_source_url>
+                        <ts1:name_fi>Vantaan kaupunki</ts1:name_fi>
+                    </ts1:result>
+                    <ts1:result>
+                        <ts1:id>235</ts1:id>
+                        <ts1:name_en>City of Kauniainen</ts1:name_en>
+                        <ts1:name_sv>Grankulla stad</ts1:name_sv>
+                        <ts1:data_source_url>www.kauniainen.fi</ts1:data_source_url>
+                        <ts1:name_fi>Kauniaisten kaupunki</ts1:name_fi>
+                    </ts1:result>
+                    <ts1:result>
+                        <ts1:id>1000</ts1:id>
+                        <ts1:name_en>State IT Service Centre, Suomi.fi editorial team</ts1:name_en>
+                        <ts1:name_sv>Statens IT-servicecentral, Suomi.fi-redaktionen</ts1:name_sv>
+                        <ts1:data_source_url>www.suomi.fi</ts1:data_source_url>
+                        <ts1:name_fi>Valtion IT-palvelukeskus, Suomi.fi-toimitus</ts1:name_fi>
+                    </ts1:result>
+                    <ts1:result>
+                        <ts1:id>1001</ts1:id>
+                        <ts1:name_en>HUS Hospital District</ts1:name_en>
+                        <ts1:name_sv>Samkommunen HNS</ts1:name_sv>
+                        <ts1:data_source_url>www.hus.fi</ts1:data_source_url>
+                        <ts1:name_fi>HUS-kuntayhtymä</ts1:name_fi>
+                    </ts1:result>
+                    <ts1:result>
+                        <ts1:id>1002</ts1:id>
+                        <ts1:name_en>Helsinki Marketing Ltd</ts1:name_en>
+                        <ts1:name_sv>Helsinki Marketing Ltd</ts1:name_sv>
+                        <ts1:data_source_url>www.visithelsinki.fi</ts1:data_source_url>
+                        <ts1:name_fi>Helsingin markkinointi Oy</ts1:name_fi>
+                    </ts1:result>
+                    <ts1:result>
+                        <ts1:id>1004</ts1:id>
+                        <ts1:name_en>Helsinki Region Environmental Services Authority HSY</ts1:name_en>
+                        <ts1:name_sv>Helsingforsregionens miljötjänster HRM</ts1:name_sv>
+                        <ts1:data_source_url>www.hsy.fi</ts1:data_source_url>
+                        <ts1:name_fi>Helsingin seudun ympäristöpalvelut HSY</ts1:name_fi>
+                    </ts1:result>
+                    <ts1:result>
+                        <ts1:id>1005</ts1:id>
+                        <ts1:name_en>Service Map editorial team</ts1:name_en>
+                        <ts1:name_sv>Servicekartans redaktion</ts1:name_sv>
+                        <ts1:data_source_url>www.hel.fi/palvelukartta</ts1:data_source_url>
+                        <ts1:name_fi>Palvelukartan toimitus</ts1:name_fi>
+                    </ts1:result>
+                    <ts1:result>
+                        <ts1:id>1007</ts1:id>
+                        <ts1:name_en>JLY - Finnish Solid Waste Association</ts1:name_en>
+                        <ts1:name_sv>JLY - Avfallsverksföreningen rf</ts1:name_sv>
+                        <ts1:data_source_url>www.jly.fi</ts1:data_source_url>
+                        <ts1:name_fi>JLY Jätelaitosyhdistys ry</ts1:name_fi>
+                    </ts1:result>
+                    <ts1:result>
+                        <ts1:id>1008</ts1:id>
+                        <ts1:name_en>The Norwegian Electric Vehicle Association</ts1:name_en>
+                        <ts1:name_sv>Norsk Elbilforening</ts1:name_sv>
+                        <ts1:data_source_url>NOBIL.no</ts1:data_source_url>
+                        <ts1:name_fi>Norsk Elbilforening, sähköautojen latauspisteet</ts1:name_fi>
+                    </ts1:result>
+                    <ts1:result>
+                        <ts1:id>1009</ts1:id>
+                        <ts1:name_en>External service point register user society</ts1:name_en>
+                        <ts1:name_sv>Gemenskapen bakom externa serviceregister</ts1:name_sv>
+                        <ts1:data_source_url>asiointi.hel.fi/tprulkoinen</ts1:data_source_url>
+                        <ts1:name_fi>Ulkoisen toimipisterekisterin käyttäjäyhteisö</ts1:name_fi>
+                    </ts1:result>
+                    <ts1:result>
+                        <ts1:id>1010</ts1:id>
+                        <ts1:name_en>University of Jyväskylä, LIPAS Liikuntapaikat.fi</ts1:name_en>
+                        <ts1:name_sv>Jyväskylä universitet, LIPAS Liikuntapaikat.fi</ts1:name_sv>
+                        <ts1:data_source_url>www.liikuntapaikat.fi</ts1:data_source_url>
+                        <ts1:name_fi>Jyväskylän yliopisto, LIPAS Liikuntapaikat.fi</ts1:name_fi>
+                    </ts1:result>
+                </ts1:results>
+            </ts1:response>
+        </ts1:getOrganizationListResponse>
+    </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+```
+
 #### REST API for City of Helsinki Service Map - Single Organization
 
 API documentation: http://www.hel.fi/palvelukarttaws/rest/ver2_en.html
@@ -207,6 +332,11 @@ Service request:
 ```
 
 API response URL: http://www.hel.fi/palvelukarttaws/rest/v2/organization/49
+
+REST Gateway response:
+```
+
+```
 
 #### Open Weather Map
 
