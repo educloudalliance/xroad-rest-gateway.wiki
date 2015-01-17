@@ -8,6 +8,7 @@ This is the second version of REST Gateway component that sits between X-Road se
 * **Consumer Gateway** : access legacy WSDL-defined X-Road services in a RESTful manner
   * only HTTP GET supported
   * response's content type is defined using Accept header (text/xml, application/json)
+    * if Provider Gateway returns the response as SOAP attachment, the value of HTTP Accept header is ignored and the response is returned in the original format
   * X-Road SOAP-headers are passed via HTTP headers (X-XRd-UserId, X-XRd-MessageId)
   * reformatting of resource links
 * Automatic conversions: JSON -> XML, XML -> JSON
