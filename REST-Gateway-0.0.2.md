@@ -116,7 +116,7 @@ General settings are configured through ```WEB-INF/classes/consumer-gateway.prop
               <td>id.client</td>
               <td>&#42;</td>
               <td>-</td>
-              <td>Identifier of the X-Road client that initiates the service call: instance.memberClass.memberId.subsystem <br />If not defined, default value from consumser-gateway.propertiesis used.</td>
+              <td>Identifier of the X-Road client that initiates the service call: instance.memberClass.memberId.subsystem <br />Can be overridden for each service.</td>
             </tr>
             <tr>
               <td>ss.url</td>
