@@ -356,7 +356,7 @@ Service request:
 * Method: ```GET```
 * Accept: ```text/xml``` or ```application/json```
 * X-XRd-MessageId: ```1```
-* X-XRd-UserId: ```testi```
+* X-XRd-UserId: ```test```
 
 URL:
 ```
@@ -545,7 +545,7 @@ Service request:
 * Method: ```GET```
 * Accept: ```text/xml``` or ```application/json```
 * X-XRd-MessageId: ```1```
-* X-XRd-UserId: ```testi```
+* X-XRd-UserId: ```test```
 
 URL:
 ```
@@ -653,7 +653,7 @@ Service request:
 * Method: ```GET```
 * Accept: ```text/xml``` or ```application/json```
 * X-XRd-MessageId: ```1```
-* X-XRd-UserId: ```testi```
+* X-XRd-UserId: ```test```
 
 URL:
 ```
@@ -776,7 +776,7 @@ Service request:
 * Method: ```GET```
 * Accept: ```text/xml``` or ```application/json```
 * X-XRd-MessageId: ```1```
-* X-XRd-UserId: ```testi```
+* X-XRd-UserId: ```test```
 
 URL:
 ```
@@ -968,7 +968,7 @@ Service request:
 * Method: ```GET```
 * Accept: ```text/xml``` or ```application/json```
 * X-XRd-MessageId: ```1```
-* X-XRd-UserId: ```testi```
+* X-XRd-UserId: ```test```
 
 URL:
 ```
@@ -1212,7 +1212,7 @@ Service request:
 * Method: ```GET```
 * Accept: ```text/xml``` or ```application/json```
 * X-XRd-MessageId: ```1```
-* X-XRd-UserId: ```testi```
+* X-XRd-UserId: ```test```
 
 ```N.B.``` Accept header is ignored and response is always returned in ```application/json```, because Provider Gateway is configured to return the response as SOAP attachment, and conversions are not supported for attachments. 
 
