@@ -26,7 +26,7 @@ http://localhost:8080/RESTGateway/Consumer/www.myservice.com/search/?param1=valu
 
 The content type of the response message is defined using Accept header. Supported values for the Accept header are text/xml and application/json. User id and message id that are required by X-Road are passed via HTTP headers (X-XRd-UserId, X-XRd-MessageId). If X-XRd-UserId header is missing from the request, "anonymous" is set as user id. If X-XRd-MessageId is missing from the request, unique id is generated automatically. Both headers are included in the response message.
 
-Consumer Gateway receives HTTP GET request from information system, converts the request to SOAP message, send the SOAP message to the Security Server, receives the SOAP response from the security server, converts the response according to the value of the request's Accept header and returns the response to the information system. If the response message contains links to other resources, the links are reformatted to point the consumer gateway. However, only links which beginning matches to the resource path used in Consumer Gateway are reformatted. For example:
+Consumer Gateway receives HTTP GET request from information system, converts the request to SOAP message, send the SOAP message to the Security Server, receives the SOAP response from the security server, converts the response according to the value of the request's Accept header and returns the response to the information system. If the response message contains links to other resources, the links are reformatted to point the consumer gateway. However, only links which beginning matches with the resource path used in Consumer Gateway are reformatted. For example:
 
 Resource path:
 ```
@@ -48,7 +48,7 @@ Reformatted link:
 http://localhost:8080/RESTGateway/Consumer/avoindata.prh.fi/opendata/bis/v1/2659636-7
 ```
 
-This link wouldn't be reformatted as its beginning doesn't match to the resource path:
+This link wouldn't be reformatted as its beginning doesn't match with the resource path:
 
 ```
 http://anotherapi.prh.fi/opendata/bis/v1/2659636-7
