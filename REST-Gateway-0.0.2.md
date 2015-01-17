@@ -139,7 +139,7 @@ General settings are configured through ```WEB-INF/classes/consumer-gateway.prop
 </tbody>
 </table>
 
-REST services are configured through ```WEB-INF/classes/consumers.properties``` configuration file. Each service has 8 properties of which 3 are mandatory. Each property must be prefixed with the number of the service, e.g. ```0.id```, ```0.path```, ```0.verb```. The numbering starts from zero.
+Individual services are configured through ```WEB-INF/classes/consumers.properties``` configuration file. Each service has 8 properties of which 3 are mandatory. Each property must be prefixed with the number of the service, e.g. ```0.id```, ```0.path```, ```0.verb```. The numbering starts from zero.
 
 <table>
           <tbody>
@@ -201,6 +201,43 @@ REST services are configured through ```WEB-INF/classes/consumers.properties``` 
 </table>
 
 ### Provider Gateway Configuration
+
+General settings are configured through ```WEB-INF/classes/consumer-gateway.properties``` configuration file. All the general properties are required.
+
+<table>
+          <tbody>
+            <tr>
+              <th>Property</th>
+              <th>Required</th>
+              <th>Default</th>
+              <th>Description</th>
+            </tr>
+            <tr>
+              <td>wsdl.path</td>
+              <td>&#42;</td>
+              <td>-</td>
+              <td>Path or filename of the WSDL file. If only filename is given, the file must be located in WEB-INF/classes folder.</td>
+            </tr>
+            <tr>
+              <td>namespace.deserialize</td>
+              <td></td>
+              <td>-</td>
+              <td>Namespace that's used for deserializing incoming SOAP requests. If not defined, default value from provider-gateway.properties is used.</td>
+            </tr>
+            <tr>
+              <td>namespace.serialize</td>
+              <td></td>
+              <td>-</td>
+              <td>Namespace that's used for serializing outgoing SOAP responses. If not defined, default value from provider-gateway.properties is used.</td>
+            </tr>
+            <tr>
+              <td>namespace.prefix.serialize</td>
+              <td></td>
+              <td>-</td>
+              <td>Namespace prefix that's used for serializing outgoing SOAP responses. If not defined, default value from provider-gateway.properties is used.</td>
+            </tr>
+</tbody>
+</table>
 
 REST services are configured through ```WEB-INF/classes/providers.properties``` configuration file. Each service has 12 properties of which 2 are mandatory. Each property must be prefixed with the number of the service, e.g. ```0.id```, ```0.url```. The numbering starts from zero.
 
