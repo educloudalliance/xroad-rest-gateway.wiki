@@ -170,7 +170,7 @@ Individual services are configured through ```WEB-INF/classes/consumers.properti
             <tr>
               <td>id.client</td>
               <td></td>
-              <td></td>
+              <td>-</td>
               <td>Identifier of the X-Road client that initiates the service call: instance.memberClass.memberId.subsystem <br />If not defined, default value from consumser-gateway.propertiesis used.</td>
             </tr>
             <tr>
@@ -332,6 +332,28 @@ REST Gateway 0.0.2 is shipped with configuration that includes 6 ready-to-use RE
 
 API documentation: http://www.hel.fi/palvelukarttaws/rest/ver2_en.html
 
+#### Consumer Gateway
+
+Configuration:
+```
+0.id=FI_PILOT.GOV.1019125-0.Demo2Service.getOrganizationList.v1
+0.path=/www.hel.fi/palvelukarttaws/rest/v2/organization/
+0.verb=get
+```
+
+Service request:
+
+* Method: ```GET```
+* Accept: ```text/xml``` or ```application/json```
+* X-XRd-MessageId: ```1```
+* X-XRd-UserId: ```testi```
+
+URL:
+```
+http://localhost:8080/RESTGateway/Consumer/www.hel.fi/palvelukarttaws/rest/v2/organization/
+```
+
+#### Provider Gateway
 Configuration:
 ```
 0.id=FI_PILOT.GOV.1019125-0.Demo2Service.getOrganizationList.v1
@@ -339,8 +361,8 @@ Configuration:
 ```
 Service request:
 
-Method: ```POST```
-Content-Type: ```text/xml```
+* Method: ```POST```
+* Content-Type: ```text/xml```
 
 ```
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
@@ -499,6 +521,28 @@ REST Gateway response:
 
 API documentation: http://www.hel.fi/palvelukarttaws/rest/ver2_en.html
 
+#### Consumer Gateway
+
+Configuration:
+```
+1.id=FI_PILOT.GOV.1019125-0.Demo2Service.getOrganization.v1
+1.path=/www.hel.fi/palvelukarttaws/rest/v2/organization/{resourceId}
+1.verb=get
+```
+
+Service request:
+
+* Method: ```GET```
+* Accept: ```text/xml``` or ```application/json```
+* X-XRd-MessageId: ```1```
+* X-XRd-UserId: ```testi```
+
+URL:
+```
+http://localhost:8080/RESTGateway/Consumer/www.hel.fi/palvelukarttaws/rest/v2/organization/49
+```
+
+#### Provider Gateway
 Configuration:
 ```
 1.id=FI_PILOT.GOV.1019125-0.Demo2Service.getOrganization.v1
@@ -506,8 +550,8 @@ Configuration:
 ```
 Service request:
 
-Method: ```POST```
-Content-Type: ```text/xml```
+* Method: ```POST```
+* Content-Type: ```text/xml```
 
 ```
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
@@ -584,6 +628,29 @@ REST Gateway response:
 #### Open Weather Map
 
 API documentation: http://openweathermap.org/current
+
+#### Consumer Gateway
+
+Configuration:
+```
+2.id=FI_PILOT.GOV.1019125-0.Demo2Service.getWeather.v1
+2.path=/api.openweathermap.org/data/2.5/weather/
+2.verb=get
+```
+
+Service request:
+
+* Method: ```GET```
+* Accept: ```text/xml``` or ```application/json```
+* X-XRd-MessageId: ```1```
+* X-XRd-UserId: ```testi```
+
+URL:
+```
+http://localhost:8080/RESTGateway/Consumer/api.openweathermap.org/data/2.5/weather/?q=Helsinki
+```
+
+#### Provider Gateway
 
 Configuration:
 ```
@@ -684,6 +751,29 @@ REST Gateway response:
 
 API documentation: http://avoindata.prh.fi/ytj_en.html
 
+#### Consumer Gateway
+
+Configuration:
+```
+3.id=FI_PILOT.GOV.1019125-0.Demo2Service.searchCompany.v1
+3.path=/avoindata.prh.fi/opendata/bis/v1/
+3.verb=get
+```
+
+Service request:
+
+* Method: ```GET```
+* Accept: ```text/xml``` or ```application/json```
+* X-XRd-MessageId: ```1```
+* X-XRd-UserId: ```testi```
+
+URL:
+```
+http://localhost:8080/RESTGateway/Consumer/avoindata.prh.fi/opendata/bis/v1/?totalResults=false&resultsFrom=0&name=asunto&companyRegistrationFrom=2014-02-28
+```
+
+#### Provider Gateway
+
 Configuration:
 ```
 3.id=FI_PILOT.GOV.1019125-0.Demo2Service.searchCompany.v1
@@ -692,8 +782,8 @@ Configuration:
 ```
 Service request:
 
-Method: ```POST```
-Content-Type: ```text/xml```
+* Method: ```POST```
+* Content-Type: ```text/xml```
 
 ```
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
@@ -852,6 +942,30 @@ REST Gateway response:
 
 API documentation: http://avoindata.prh.fi/ytj_en.html
 
+#### Consumer Gateway
+
+Configuration:
+```
+4.id=FI_PILOT.GOV.1019125-0.Demo2Service.getCompany.v1
+4.path=/avoindata.prh.fi/opendata/bis/v1/{resourceId}
+4.verb=get
+4.response.modurl=true
+```
+
+Service request:
+
+* Method: ```GET```
+* Accept: ```text/xml``` or ```application/json```
+* X-XRd-MessageId: ```1```
+* X-XRd-UserId: ```testi```
+
+URL:
+```
+http://localhost:8080/RESTGateway/Consumer/avoindata.prh.fi/opendata/bis/v1/2663307-6
+```
+
+#### Provider Gateway
+
 Configuration:
 ```
 4.id=FI_PILOT.GOV.1019125-0.Demo2Service.getCompany.v1
@@ -860,8 +974,8 @@ Configuration:
 ```
 Service request:
 
-Method: ```POST```
-Content-Type: ```text/xml```
+* Method: ```POST```
+* Content-Type: ```text/xml```
 
 ```
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
@@ -1073,6 +1187,28 @@ REST Gateway response:
 #### Finto : Finnish Thesaurus and Ontology Service - Search
 
 API documentation: http://api.finto.fi/
+#### Consumer Gateway
+
+Configuration:
+```
+5.id=FI_PILOT.GOV.1019125-0.Demo2Service.fintoService.v1
+5.path=/api.finto.fi/rest/v1/search/
+5.verb=get
+```
+
+Service request:
+
+* Method: ```GET```
+* Accept: ```text/xml``` or ```application/json```
+* X-XRd-MessageId: ```1```
+* X-XRd-UserId: ```testi```
+
+URL:
+```
+http://localhost:8080/RESTGateway/Consumer/api.finto.fi/rest/v1/search/?query=cat&lang=en
+```
+
+#### Provider Gateway
 
 Configuration:
 ```
@@ -1083,8 +1219,8 @@ Configuration:
 ```
 Service request:
 
-Method: ```POST```
-Content-Type: ```text/xml```
+* Method: ```POST```
+* Content-Type: ```text/xml```
 
 ```
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
