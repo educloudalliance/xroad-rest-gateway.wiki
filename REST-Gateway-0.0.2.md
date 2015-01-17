@@ -100,10 +100,109 @@ The WSDL description is accessible at:
 ```
 http://localhost:8080/RESTGateway/Provider?wsdl
 ```
+### Consumer Gateway Configuration
+
+General settings are configured through ```WEB-INF/classes/consumer-gateway.properties``` configuration file. All the general properties are required.
+
+<table>
+          <tbody>
+            <tr>
+              <th>Property</th>
+              <th>Required</th>
+              <th>Default</th>
+              <th>Description</th>
+            </tr>
+            <tr>
+              <td>id.client</td>
+              <td>&#42;</td>
+              <td>-</td>
+              <td>Identifier of the X-Road client that initiates the service call: instance.memberClass.memberId.subsystem <br />If not defined, default value from consumser-gateway.propertiesis used.</td>
+            </tr>
+            <tr>
+              <td>ss.url</td>
+              <td>&#42;</td>
+              <td>-</td>
+              <td>URL or IP address of the security server. The URL of Provider Gateway can be used for testing purposes.</td>
+            </tr>
+            <tr>
+              <td>namespace.serialize</td>
+              <td>&#42;</td>
+              <td>-</td>
+              <td>Namespace that's used for serializing outgoing SOAP requests. Can be overridden for each service.</td>
+            </tr>
+            <tr>
+              <td>namespace.prefix.serialize</td>
+              <td>&#42;</td>
+              <td>-</td>
+              <td>Namespace prefix that's used for serializing outgoing SOAP requests. Can be overridden for each service.</td>
+            </tr>
+</tbody>
+</table>
+
+REST services are configured through ```WEB-INF/classes/consumers.properties``` configuration file. Each service has 8 properties of which 3 are mandatory. Each property must be prefixed with the number of the service, e.g. ```0.id```, ```0.path```, ```0.verb```. The numbering starts from zero.
+
+<table>
+          <tbody>
+            <tr>
+              <th>Property</th>
+              <th>Required</th>
+              <th>Default</th>
+              <th>Description</th>
+            </tr>
+            <tr>
+              <td>id</td>
+              <td>&#42;</td>
+              <td>-</td>
+              <td>Identifier of the X-Road service that's called : instance.memberClass.memberId.subsystem.service.version</td>
+            </tr>
+            <tr>
+              <td>path</td>
+              <td>&#42;</td>
+              <td>-</td>
+              <td>Path is the part after Consumer Gateway base URL that identifies a single service. If the service response contains links to other resources it's recommended that the path matches with the real URL of the service.</td>
+            </tr>
+            <tr>
+              <td>verb</td>
+              <td>&#42;</td>
+              <td>-</td>
+              <td>HTTP verb that is supported by the service. The service identifier is a combination of path and verb properties, so the same path can be used multiple times with different verbs.</td>
+            </tr>
+            <tr>
+              <td>id.client</td>
+              <td></td>
+              <td></td>
+              <td>Identifier of the X-Road client that initiates the service call: instance.memberClass.memberId.subsystem <br />If not defined, default value from consumser-gateway.propertiesis used.</td>
+            </tr>
+            <tr>
+              <td>response.modurl</td>
+              <td></td>
+              <td>false</td>
+              <td>Boolean value that indicates if Consumer Gateway should try to reformat links to other resources found in the response message. It's recommended to keep this property as false, if the response message doesn't contain links to other resources.</td>
+            </tr>
+            <tr>
+              <td>namespace.deserialize</td>
+              <td></td>
+              <td>-</td>
+              <td>Namespace that's used for deserializing incoming SOAP responses. If not defined, default value from consumser-gateway.properties is used.</td>
+            </tr>
+            <tr>
+              <td>namespace.serialize</td>
+              <td></td>
+              <td>-</td>
+              <td>Namespace that's used for serializing outgoing SOAP requests. If not defined, default value from consumser-gateway.properties is used.</td>
+            </tr>
+            <tr>
+              <td>namespace.prefix.serialize</td>
+              <td></td>
+              <td>-</td>
+              <td>Namespace prefix that's used for serializing outgoing SOAP requests. If not defined, default value from consumser-gateway.properties is used.</td>
+            </tr>
+</tbody>
+</table>
 
 ### Provider Gateway Configuration
 
-REST services are configured through ```WEB-INF/classes/providers.properties``` configuration file. Each service has 13 properties of which 2 two are mandatory. Each property must be prefixed with the number of the service, e.g. ```0.id```, ```0.url```. The numbering starts from zero.
+REST services are configured through ```WEB-INF/classes/providers.properties``` configuration file. Each service has 12 properties of which 2 are mandatory. Each property must be prefixed with the number of the service, e.g. ```0.id```, ```0.url```. The numbering starts from zero.
 
 <table>
           <tbody>
@@ -171,19 +270,19 @@ REST services are configured through ```WEB-INF/classes/providers.properties``` 
               <td>namespace.deserialize</td>
               <td></td>
               <td>-</td>
-              <td>Namespace that's used for deserializing incoming SOAP requests. If not defined, default value from rest-gateway.properties is used.</td>
+              <td>Namespace that's used for deserializing incoming SOAP requests. If not defined, default value from provider-gateway.properties is used.</td>
             </tr>
             <tr>
               <td>namespace.serialize</td>
               <td></td>
               <td>-</td>
-              <td>Namespace that's used for serializing outgoing SOAP responses. If not defined, default value from rest-gateway.properties is used.</td>
+              <td>Namespace that's used for serializing outgoing SOAP responses. If not defined, default value from provider-gateway.properties is used.</td>
             </tr>
             <tr>
               <td>namespace.prefix.serialize</td>
               <td></td>
               <td>-</td>
-              <td>Namespace prefix that's used for serializing outgoing SOAP responses. If not defined, default value from rest-gateway.properties is used.</td>
+              <td>Namespace prefix that's used for serializing outgoing SOAP responses. If not defined, default value from provider-gateway.properties is used.</td>
             </tr>
 </tbody>
 </table>
