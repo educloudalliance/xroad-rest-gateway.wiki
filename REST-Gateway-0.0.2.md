@@ -761,6 +761,7 @@ Configuration:
 3.id=FI_PILOT.GOV.1019125-0.Demo2Service.searchCompany.v1
 3.path=/avoindata.prh.fi/opendata/bis/v1/
 3.verb=get
+3.response.modurl=true
 ```
 
 Service request:
