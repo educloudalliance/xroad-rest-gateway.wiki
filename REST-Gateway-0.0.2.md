@@ -139,7 +139,7 @@ Individual services are configured through ```WEB-INF/classes/consumers.properti
               <td>path</td>
               <td>&#42;</td>
               <td>-</td>
-              <td>Path is the part after Consumer Gateway base URL that identifies a single service. Path may contain one or more resource id's that are marked as {resourceId}. If the service response contains links to other resources it's recommended that the path matches with the real URL of the service.</td>
+              <td>Path is the part after Consumer Gateway base URL that identifies a single service. Path may contain a resource id's that's marked with {resourceId}. If the service response contains links to other resources it's recommended that the path matches with the real URL of the service.</td>
             </tr>
             <tr>
               <td>verb</td>
