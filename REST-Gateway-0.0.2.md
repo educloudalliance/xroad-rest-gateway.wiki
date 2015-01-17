@@ -180,6 +180,34 @@ Individual services are configured through ```WEB-INF/classes/consumers.properti
 </tbody>
 </table>
 
+If the response message contains links to other resources, the links are reformatted to point the consumer gateway. However, only links which beginning matches with the resource path used in Consumer Gateway are reformatted. For example:
+
+Resource path:
+```
+/avoindata.prh.fi/opendata/bis/v1/
+```
+
+Full URL of the resource path on Consumer Gateway:
+```
+http://localhost:8080/RESTGateway/Consumer/avoindata.prh.fi/opendata/bis/v1/
+```
+
+Link to another resource:
+```
+http://avoindata.prh.fi/opendata/bis/v1/2659636-7
+```
+
+Reformatted link:
+```
+http://localhost:8080/RESTGateway/Consumer/avoindata.prh.fi/opendata/bis/v1/2659636-7
+```
+
+This link wouldn't be reformatted as its beginning doesn't match with the resource path:
+
+```
+http://anotherapi.prh.fi/opendata/bis/v1/2659636-7
+```
+
 ### Provider Gateway Configuration
 
 General settings are configured through ```WEB-INF/classes/provider-gateway.properties``` configuration file. All the general properties are mandatory.
@@ -306,7 +334,7 @@ REST services are configured through ```WEB-INF/classes/providers.properties``` 
 
 ### Usage
 
-REST Gateway 0.0.2 is shipped with configuration that includes 6 ready-to-use REST services. By default Consumer Gateway is configured to call Provider Gateway directly. In this way it's possible to test both Gateways without access to X-Road.
+REST Gateway 0.0.2 is shipped with configuration that includes 6 ready-to-use REST services. By default Consumer Gateway is configured to call Provider Gateway directly, and both Gateways have the same services configured. In this way it's possible to test both Gateways without access to X-Road.
 
 Consumer Gateway services must be called using HTTP GET and Accept header can be set to ```text/xml``` or ```application/json```. Provider Gateway services must be called using HTTP POST and Content-Type must be set to ```text/xml```.[REST Client plugin](https://addons.mozilla.org/fi/firefox/addon/restclient/) for Firefox can be used for testing purposes.
 
@@ -1185,6 +1213,8 @@ Service request:
 * Accept: ```text/xml``` or ```application/json```
 * X-XRd-MessageId: ```1```
 * X-XRd-UserId: ```testi```
+
+```N.B.``` Accept header is ignored and response is always returned in ```application/json```, because Provider Gateway is configured to return the response as SOAP attachment, and conversions are not supported for attachments. 
 
 URL:
 ```
