@@ -295,7 +295,7 @@ REST services are configured through ```WEB-INF/classes/providers.properties``` 
               <td>response.attachment</td>
               <td></td>
               <td>false</td>
-              <td>Return REST response as SOAP attachment.</td>
+              <td>Return REST response as SOAP attachment. If response is returned as SOAP attachment, Consumer Gateway ignores the value of HTTP Accept header and returns the response in the original format.</td>
             </tr>
             <tr>
               <td>request.xrdheaders</td>
@@ -326,7 +326,9 @@ REST services are configured through ```WEB-INF/classes/providers.properties``` 
 
 ### Usage
 
-REST Gateway 0.0.2 is shipped with configuration that includes 6 ready-to-use REST services. All the services must be called using HTTP POST and Content-Type must be set to ```text/xml```. [REST Client plugin](https://addons.mozilla.org/fi/firefox/addon/restclient/) for Firefox can be used for testing purposes.
+REST Gateway 0.0.2 is shipped with configuration that includes 6 ready-to-use REST services. By default Consumer Gateway is configured to call Provider Gateway directly. In this way it's possible to test both Gateways without access to X-Road.
+
+Consumer Gateway services must be called using HTTP GET and Accept header can be set to ```text/xml``` or ```application/json```. Provider Gateway services must be called using HTTP POST and Content-Type must be set to ```text/xml```.[REST Client plugin](https://addons.mozilla.org/fi/firefox/addon/restclient/) for Firefox can be used for testing purposes.
 
 #### REST API for City of Helsinki Service Map - List of Organizations
 
