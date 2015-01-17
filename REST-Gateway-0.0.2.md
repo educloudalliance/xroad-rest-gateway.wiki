@@ -19,41 +19,20 @@ This is the second version of REST Gateway component that sits between X-Road se
 
 #### Consumer Gateway
 
-Consumer Gateway accepts HTTP GET requests, which means that all the query parameters must be included in the request URL.
+Consumer Gateway accepts HTTP GET requests, and it translates them to SOAP messages following the X-Road v6 SOAP profile. For example:
 
 ```
-http://localhost:8080/RESTGateway/Consumer/www.myservice.com/search/?param1=value1&param2=value2
+[GET] http://www.restservice.com/id?param1=value1&param2=value2
+```
+```
+<request>
+    <resourceId>id</resourceId>
+    <param1>value1</param1>
+    <param2>value2</param2>
+</request>
 ```
 
-The content type of the response message is defined using Accept header. Supported values for the Accept header are text/xml and application/json. User id and message id that are required by X-Road are passed via HTTP headers (X-XRd-UserId, X-XRd-MessageId). If X-XRd-UserId header is missing from the request, "anonymous" is set as user id. If X-XRd-MessageId is missing from the request, unique id is generated automatically. Both headers are included in the response message.
-
-Consumer Gateway receives HTTP GET request from information system, converts the request to SOAP message, send the SOAP message to the Security Server, receives the SOAP response from the security server, converts the response according to the value of the request's Accept header and returns the response to the information system. If the response message contains links to other resources, the links are reformatted to point the consumer gateway. However, only links which beginning matches with the resource path used in Consumer Gateway are reformatted. For example:
-
-Resource path:
-```
-/avoindata.prh.fi/opendata/bis/v1/
-```
-
-Full URL of the resource path on Consumer Gateway:
-```
-http://localhost:8080/RESTGateway/Consumer/avoindata.prh.fi/opendata/bis/v1/
-```
-
-Link to another resource:
-```
-http://avoindata.prh.fi/opendata/bis/v1/2659636-7
-```
-
-Reformatted link:
-```
-http://localhost:8080/RESTGateway/Consumer/avoindata.prh.fi/opendata/bis/v1/2659636-7
-```
-
-This link wouldn't be reformatted as its beginning doesn't match with the resource path:
-
-```
-http://anotherapi.prh.fi/opendata/bis/v1/2659636-7
-```
+Consumer Gateway receives HTTP GET request from information system, converts the request to SOAP message, send the SOAP message to the Security Server, receives the SOAP response from the security server, converts the response according to the value of the request's Accept header and returns the response to the information system. User id and message id that are required by X-Road are passed via HTTP headers (X-XRd-UserId, X-XRd-MessageId). If X-XRd-UserId header is missing from the request, "anonymous" is set as user id. If X-XRd-MessageId is missing from the request, unique id is generated automatically. Both headers are included in the response message.
 
 #### Provider Gateway
 
