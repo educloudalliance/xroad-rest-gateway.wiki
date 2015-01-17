@@ -1,11 +1,11 @@
 This is the second version of REST Gateway component that sits between X-Road security server and a REST service. The component implements X-Road v6 [SOAP profile](https://confluence.csc.fi/download/attachments/47580926/xroad_profile_of_soap_messages_0%205.pdf?version=1&modificationDate=1415865090158&api=v2) and is tested with X-Road v6 pre-beta. The component includes the following features:
 
-* Provider Gateway : access REST services (JSON, XML) via WSDL-defined X-Road services
+* **Provider Gateway** : access REST services (JSON, XML) via WSDL-defined X-Road services
   * only HTTP GET supported
   * WSDL must be created manually
   * REST response can be wrapped in SOAP body or SOAP attachment
   * X-Road SOAP-headers are passed via HTTP headers (X-XRd-Client, X-XRd-Service, X-XRd-UserId, X-XRd-MessageId)
-* Consumer Gateway : access legacy WSDL-defined X-Road services in a RESTful manner
+* **Consumer Gateway** : access legacy WSDL-defined X-Road services in a RESTful manner
   * only HTTP GET supported
   * response's content type is defined using Accept header (text/xml, application/json)
   * X-Road SOAP-headers are passed via HTTP headers (X-XRd-UserId, X-XRd-MessageId)
