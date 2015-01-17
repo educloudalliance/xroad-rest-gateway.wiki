@@ -22,7 +22,7 @@ This is the second version of REST Gateway component that sits between X-Road se
 Consumer Gateway accepts HTTP GET requests, and it translates them to SOAP messages following the X-Road v6 SOAP profile. For example:
 
 ```
-[GET] http://www.restservice.com/id?param1=value1&param2=value2
+[GET] http://www.example.com/RESTGateway/Consumer/www.restservice.com/id?param1=value1&param2=value2
 ```
 ```
 <request>
