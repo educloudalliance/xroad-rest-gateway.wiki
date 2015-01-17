@@ -102,7 +102,7 @@ http://localhost:8080/RESTGateway/Provider?wsdl
 ```
 ### Consumer Gateway Configuration
 
-General settings are configured through ```WEB-INF/classes/consumer-gateway.properties``` configuration file. All the general properties are required.
+General settings are configured through ```WEB-INF/classes/consumer-gateway.properties``` configuration file. All the general properties are mandatory.
 
 <table>
           <tbody>
@@ -202,7 +202,7 @@ Individual services are configured through ```WEB-INF/classes/consumers.properti
 
 ### Provider Gateway Configuration
 
-General settings are configured through ```WEB-INF/classes/consumer-gateway.properties``` configuration file. All the general properties are required.
+General settings are configured through ```WEB-INF/classes/provider-gateway.properties``` configuration file. All the general properties are mandatory.
 
 <table>
           <tbody>
