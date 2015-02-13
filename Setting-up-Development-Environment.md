@@ -30,7 +30,7 @@ Running the above maven command generates the war file under the directory prese
 ```
 src/target/rest-gateway-x.x.x-SNAPSHOT.war
 ```
-#### Error
+#### Error on building the code
 
 If running ```mvn clean install``` generates the error presented below, there are two possible solutions.
 
