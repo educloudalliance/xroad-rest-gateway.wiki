@@ -48,7 +48,7 @@ mvn install -Dmaven.wagon.http.ssl.insecure=true -Dmaven.wagon.http.ssl.allowall
 
 ##### Solution 2
 
-Import CSC's Maven repository's certificate as a trusted certificate into ```cacerts``` keystore. See full [instructions](https://github.com/educloudalliance/xroad-rest-gateway/wiki/Import-a-Certificate-as-a-Trusted-Certificate).
+Import CSC's Maven repository's certificate as a trusted certificate into ```cacerts``` keystore. See full [instructions](https://github.com/educloudalliance/xroad-rest-gateway/wiki/Import-a-Certificate-as-a-Trusted-Certificate). CSC's Maven repository's URL is ```https://maven.csc.fi```.
 
 ### IDE Setup
 
@@ -59,3 +59,16 @@ The project can be imported into different IDEs, but currently this section cove
 Opening the project in Netbeans.
 
 * File -> Open Project -> path of the src folder -> Click Open Project button
+
+Adding a new Tomcat server.
+
+* Tools -> Servers -> Add Server
+
+### Running the application
+
+Below there are the default URLs of Provider and Consumer endpoints. 
+
+* Consumer
+  * [http://localhost:8080/RESTGateway/Consumer](http://localhost:8080/RESTGateway/Consumer)
+* Provider
+  * [http://localhost:8080/RESTGateway/Provider](http://localhost:8080/RESTGateway/Provider)
