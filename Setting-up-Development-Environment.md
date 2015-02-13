@@ -48,7 +48,7 @@ mvn install -Dmaven.wagon.http.ssl.insecure=true -Dmaven.wagon.http.ssl.allowall
 
 ##### Solution 2
 
-Import CSC's Maven repository's certificate as a trusted certificate into ```cacerts``` keystore.
+Import CSC's Maven repository's certificate as a trusted certificate into ```cacerts``` keystore. See full [instructions](https://github.com/educloudalliance/xroad-rest-gateway/wiki/Import-a-Certificate-as-a-Trusted-Certificate).
 
 ### IDE Setup
 
