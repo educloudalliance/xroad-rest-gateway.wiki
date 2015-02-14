@@ -80,4 +80,4 @@ Below there are the default URLs of Provider and Consumer endpoints if the appli
 * Provider
   * [http://localhost:8080/rest-gateway-x.x.x-SNAPSHOT/Provider](http://localhost:8080/rest-gateway-x.x.x-SNAPSHOT/Provider)
 
-If the application URL is not ```http://localhost:8080/RESTGateway```, then ```ss.url``` property in ```consumer-gateway.properties``` files must be updated accordingly.
+If the application URL is not ```http://localhost:8080/RESTGateway```, then ```ss.url``` property in ```WEB-INF/classes/xonsumer-gateway.properties``` file must be updated accordingly.
