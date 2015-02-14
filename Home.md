@@ -1,4 +1,8 @@
-# Requirements 
-* It **must** be possible to access legacy WSDL-defined x-road services via rest/json. It is **not** necessary to generate RAML from WSDL
-* It **must** be possible to access rest/json services via WSDL-defined x-road services. 
-* WSDLs in the security server **must** match the actual service to facilitate service discovery (i.e. an "execute REST with payload" is not an OK x-road service)
+* Pages
+  * [[Requirements|Requirements]]
+  * [[Setting up Development Environment|Setting up Development Environment]]
+  * [[Import a Certificate as a Trusted Certificate|Import a Certificate as a Trusted Certificate]]
+  * Rest Gateway versions
+    * [[REST Gateway 0.0.1|REST Gateway 0.0.1]]
+    * [[REST Gateway 0.0.2|REST Gateway 0.0.2]]
+    * [[REST Gateway 0.0.3|REST Gateway 0.0.3]]
