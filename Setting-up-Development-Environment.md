@@ -66,9 +66,16 @@ Adding a new Tomcat server.
 
 ### Running the application
 
-Below there are the default URLs of Provider and Consumer endpoints. 
+Below there are the default URLs of Provider and Consumer endpoints if the application is run in Netbeans. 
 
 * Consumer
   * [http://localhost:8080/RESTGateway/Consumer](http://localhost:8080/RESTGateway/Consumer)
 * Provider
   * [http://localhost:8080/RESTGateway/Provider](http://localhost:8080/RESTGateway/Provider)
+
+**N.B.!** If ```rest-gateway-x.x.x-SNAPSHOT.war``` file is manually copied in Tomcat's ```webapp``` folder, then the application can be accessed at:
+
+* Consumer
+  * [http://localhost:8080/rest-gateway-x.x.x-SNAPSHOT/Consumer](http://localhost:8080/rest-gateway-x.x.x-SNAPSHOT/Consumer)
+* Provider
+  * [http://localhost:8080/rest-gateway-x.x.x-SNAPSHOT/Provider](http://localhost:8080/rest-gateway-x.x.x-SNAPSHOT/Provider)
