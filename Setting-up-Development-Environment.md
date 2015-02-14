@@ -66,7 +66,7 @@ Adding a new Tomcat server.
 
 ### Running the application
 
-Below there are the default URLs of Provider and Consumer endpoints if the application is run in Netbeans. 
+Below there are the default URLs of Provider and Consumer endpoints if the application is run in Netbeans (Run -> Run Project). 
 
 * Consumer
   * [http://localhost:8080/RESTGateway/Consumer](http://localhost:8080/RESTGateway/Consumer)
@@ -80,4 +80,4 @@ Below there are the default URLs of Provider and Consumer endpoints if the appli
 * Provider
   * [http://localhost:8080/rest-gateway-x.x.x-SNAPSHOT/Provider](http://localhost:8080/rest-gateway-x.x.x-SNAPSHOT/Provider)
 
-If the application URL is not ```http://localhost:8080/RESTGateway```, then ```ss.url``` property in ```WEB-INF/classes/consumer-gateway.properties``` file must be updated accordingly.
+If you want to test the application by sending requests from Consumer to Provider inside a single instance, then you must update the ```ss.url``` property in ```WEB-INF/classes/consumer-gateway.properties``` file, if the application URL is not ```http://localhost:8080/RESTGateway```. ```ss.url``` property defines the URL where Consumer sends the requests and by default its value is ```http://localhost:8080/RESTGateway/Provider```.
