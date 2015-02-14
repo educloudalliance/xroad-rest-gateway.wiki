@@ -19,7 +19,7 @@ The code is located in the ```src``` folder.
 
 ### Building the code
 
-XRd4J uses maven as the build management tool. In order to build the whole project and generate the war  file (rest-gateway-x.x.x-SNAPSHOT.war), you must run the maven command below from the ```src``` directory.
+REST Gateway uses maven as the build management tool. In order to build the whole project and generate the war  file (rest-gateway-x.x.x-SNAPSHOT.war), you must run the maven command below from the ```src``` directory.
 
 ```
 mvn clean install
