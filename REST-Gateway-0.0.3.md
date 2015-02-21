@@ -60,7 +60,7 @@ Provider Gateway receives SOAP request from Security Server, translates the requ
 
 ### Installation
 
-* Download the ```rest-gateway-0.0.2.war``` file.
+* Download the ```rest-gateway-0.0.3.war``` file.
 * Rename the file to ```RESTGateway.war```.
 * Copy the file ```tomcat.home/webapps``` folder.
 * Start/restart Tomcat. The application is now accessible at:
@@ -336,7 +336,7 @@ REST services are configured through ```WEB-INF/classes/providers.properties``` 
 
 ### Usage
 
-REST Gateway 0.0.2 is shipped with configuration that includes 6 ready-to-use REST services. By default Consumer Gateway is configured to call Provider Gateway directly, and both Gateways have the same services configured. In this way it's possible to test both Gateways without access to X-Road.
+REST Gateway 0.0.3 is shipped with configuration that includes 6 ready-to-use REST services. By default Consumer Gateway is configured to call Provider Gateway directly, and both Gateways have the same services configured. In this way it's possible to test both Gateways without access to X-Road.
 
 Consumer Gateway services must be called using HTTP GET and Accept header can be set to ```text/xml``` or ```application/json```. Provider Gateway services must be called using HTTP POST and Content-Type must be set to ```text/xml```.[REST Client plugin](https://addons.mozilla.org/fi/firefox/addon/restclient/) for Firefox can be used for testing purposes.
 
