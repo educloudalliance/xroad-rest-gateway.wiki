@@ -4,15 +4,15 @@ This example explains how to configure REST Gateway for a CRUD API.
 
 In this example a simple imaginary CRUD API is used for demonstrating the configuration of REST Gateway. The CRUD API has five operations that accept and return JSON:
 
-* list books
+* list bands
   * ``` [GET]  http://www.api.com/bands```
-* get book
+* get band
   * ``` [GET]  http://www.api.com/bands/{bandId}```
-* add book
+* add band
   * ``` [POST]  http://www.api.com/bands```
-* update book
+* update band
   * ``` [PUT]  http://www.api.com/bands/{bandId}```
-* delete book
+* delete band
   * ``` [DELETE]  http://www.api.com/bands/{bandId}```
 
 A band object has only two properties: ```id``` and ```name```.
@@ -107,3 +107,16 @@ And Provider Gateway is accessed at:
 ```
 http://localhost:8080/rest-gateway-0.0.4/Provider
 ```
+
+* list bands
+  * ``` [GET]  http://localhost:8080/rest-gateway-0.0.4/Consumer/bands```
+* get band
+  * ``` [GET]  http://localhost:8080/rest-gateway-0.0.4/Consumer/{bandId}```
+* add band
+  * ``` [POST]  http://localhost:8080/rest-gateway-0.0.4/Consumer/bands```
+  * Request body: ```{"name":"Guns N' Roses"}```
+* update band
+  * ``` [PUT]  http://localhost:8080/rest-gateway-0.0.4/Consumer/bands/1```
+  * Request body: ```{"id":1,"name":"Guns N' Roses"}```
+* delete band
+  * ``` [DELETE]  http://localhost:8080/rest-gateway-0.0.4/Consumer/bands/1```
