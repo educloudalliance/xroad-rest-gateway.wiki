@@ -1,0 +1,73 @@
+The set up consists of 3 basic steps:
+
+1. Create a keystore file using Java
+2. Configure Tomcat to use the keystore
+3. Test it
+
+#### 1. Create a keystore
+
+Use ```keytool``` command to create a self-signed certificate. The below command creates a ```mykeystore``` keysore in the current working directory.
+
+```
+keytool -genkey -alias mycert -keyalg RSA -keystore mykeystore
+```
+
+During the keystore creation process, you need to assign a password and fill in the certificate’s detail.
+
+```
+> keytool -genkey -alias mycert -keyalg RSA -keystore mykeystore
+Enter keystore password:  password
+Re-enter new password: password
+What is your first and last name?
+  [Unknown]:  John Doe
+What is the name of your organizational unit?
+  [Unknown]:  My Unit
+What is the name of your organization?
+  [Unknown]:  My Organization
+What is the name of your City or Locality?
+  [Unknown]:  Helsinki
+What is the name of your State or Province?
+  [Unknown]:  Uusimaa
+What is the two-letter country code for this unit?
+  [Unknown]:  FI
+Is CN=John Doe, OU=My Unit, O=My Organization, L=Helsinki, ST=Uusimaa, C=FI correct?
+  [no]:  yes
+ 
+Enter key password for
+    (RETURN if same as keystore password):  password
+Re-enter new password: password
+```
+
+This will create a ```mykeystore``` file in the current working directory. 
+
+#### 2. Configure Tomcat
+
+Open ```$TOMCAT/conf/server.xml``` file and find the following declaration.
+
+```
+<!--
+<Connector port="8443" protocol="HTTP/1.1" SSLEnabled="true"
+    maxThreads="150" scheme="https" secure="true"
+    clientAuth="false" sslProtocol="TLS" />
+-->
+```
+
+Uncomment it and make the following changes.
+
+```
+<Connector SSLEnabled="true" acceptCount="100" clientAuth="false"
+    disableUploadTimeout="true" enableLookups="false" maxThreads="25"
+    port="8443" keystoreFile="mykeystore" keystorePass="password"
+    protocol="org.apache.coyote.http11.Http11NioProtocol" scheme="https"
+    secure="true" sslProtocol="TLS" />
+```
+
+```keystoreFile``` and ```keystorePass``` declarations were added, and the ```protocol``` declaration was changed. 
+
+**N.B.** ```keystorePass="password"``` is the password you assigned to your keystore via ```keytool``` command.
+
+**N.B.** In this example ```mykeystore``` keystore file is stored under Tomcat's home directory (```$TOMCAT```).
+
+#### 3. Test it
+
+Start Tomcat and try to access ```https://localhost:8443```. The default ```8080``` port is still working too ```http://localhost:8080```.
