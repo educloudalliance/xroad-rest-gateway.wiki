@@ -3,6 +3,7 @@ The set up consists of 3 basic steps:
 1. Create a keystore file using Java
 2. Configure Tomcat to use the keystore
 3. Test it
+4. How to configure web applications for SSL
 
 #### 1. Create a keystore
 
@@ -87,4 +88,20 @@ Uncomment it and make the following changes.
 
 #### 3. Test it
 
-Start Tomcat and try to access ```https://localhost:8443```. The default ```8080``` port is still working too ```http://localhost:8080```.
+Start Tomcat and try to access ```https://localhost:8443```. The default ```8080``` port is still working too ```http://localhost:8080```. 
+
+#### 4. How to configure web applications for SSL
+
+Current configuration allows connecting to applications with both HTTP and HTTPS. Restricting access to HTTPS only can be done by adding the following lines at the end of the ```web.xml``` file of an application.
+
+```
+<security-constraint>
+    <web-resource-collection>
+        <web-resource-name>securedapp</web-resource-name>
+        <url-pattern>/*</url-pattern>
+    </web-resource-collection>
+    <user-data-constraint>
+        <transport-guarantee>CONFIDENTIAL</transport-guarantee>
+    </user-data-constraint>
+</security-constraint>
+```
