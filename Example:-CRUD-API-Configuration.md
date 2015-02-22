@@ -45,6 +45,17 @@ All the five CRUP API operations must be added to ```WEB-INF/classes/providers.p
 4.verb=delete
 ```
 
+```WEB-INF/classes/provider-gateway.properties``` file should look like this:
+
+```
+wsdl.path=provider-gateway.wsdl
+# Namespace for ServiceResponse
+namespace.serialize=http://test.x-road.fi/producer
+namespace.prefix.serialize=ts1
+# Namespace for incoming ServiceRequest
+namespace.deserialize=http://test.x-road.fi/producer
+```
+
 ### Consumer Gateway
 
 All the five CRUP API operations must be added to ```WEB-INF/classes/consumers.properties``` file as well.
@@ -66,3 +77,18 @@ All the five CRUP API operations must be added to ```WEB-INF/classes/consumers.p
 10.path=/bands/{resourceId}
 10.verb=delete
 ```
+
+```WEB-INF/classes/consumer-gateway.properties``` file should look like this:
+
+```
+id.client=FI_PILOT.GOV.0245437-2.TestSystem
+ss.url=http://localhost:8080/rest-gateway-0.0.4/Provider
+# Namespace for ServiceRequest
+namespace.serialize=http://test.x-road.fi/producer
+namespace.prefix.serialize=ts1
+# Namespace for incoming ServiceResponse
+namespace.deserialize=http://test.x-road.fi/producer
+```
+**N.B.** ```ss.url``` property must contain the correct URL of the Provider Gateway.
+
+**N.B.** It's very important that ```namespace.serialize``` property matches with ```namespace.deserialize``` property of Provider Gateway, and that ```namespace.deserialize``` property matches with ```namespace.serialize``` property of Provider Gateway.
