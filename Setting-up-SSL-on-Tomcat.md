@@ -40,6 +40,23 @@ Re-enter new password: password
 
 This will create a ```mykeystore``` file in the current working directory. 
 
+##### Certificate Details
+
+It's possible to use ```keytool``` command to list the existing certificate's detail.
+
+```
+> keytool -list -keystore mykeystore
+Enter keystore password:
+
+Keystore type: JKS
+Keystore provider: SUN
+
+Your keystore contains 1 entry
+
+mycert, 22.2.2015, PrivateKeyEntry,
+Certificate fingerprint (MD5): 52:13:B6:5F:59:28:98:D1:AE:41:E0:96:59:7E:1F:0B 
+```
+
 #### 2. Configure Tomcat
 
 Open ```$TOMCAT/conf/server.xml``` file and find the following declaration.
