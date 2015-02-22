@@ -44,3 +44,25 @@ All the five CRUP API operations must be added to ```WEB-INF/classes/providers.p
 4.url=http://www.api.com/bands/
 4.verb=delete
 ```
+
+### Consumer Gateway
+
+All the five CRUP API operations must be added to ```WEB-INF/classes/consumers.properties``` file as well.
+
+```
+6.id=FI_PILOT.GOV.1019125-0.Demo2Service.getBands.v1
+6.path=/bands/
+6.verb=get
+7.id=FI_PILOT.GOV.1019125-0.Demo2Service.getBand.v1
+7.path=/bands/{resourceId}
+7.verb=get
+8.id=FI_PILOT.GOV.1019125-0.Demo2Service.createBand.v1
+8.path=/bands/
+8.verb=post
+9.id=FI_PILOT.GOV.1019125-0.Demo2Service.updateBand.v1
+9.path=/bands/{resourceId}
+9.verb=put
+10.id=FI_PILOT.GOV.1019125-0.Demo2Service.deleteBand.v1
+10.path=/bands/{resourceId}
+10.verb=delete
+```
