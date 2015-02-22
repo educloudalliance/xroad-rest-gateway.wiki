@@ -6,3 +6,4 @@
     * [[REST Gateway 0.0.1|REST Gateway 0.0.1]]
     * [[REST Gateway 0.0.2|REST Gateway 0.0.2]]
     * [[REST Gateway 0.0.3|REST Gateway 0.0.3]]
+    * [[REST Gateway 0.0.4|REST Gateway 0.0.4]]
