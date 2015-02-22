@@ -7,4 +7,4 @@
     * [[REST Gateway 0.0.2|REST Gateway 0.0.2]]
     * [[REST Gateway 0.0.3|REST Gateway 0.0.3]]
     * [[REST Gateway 0.0.4|REST Gateway 0.0.4]]
-  * [[Example: CRUD API Configuration|Example: CRUD API Configuration]]
+  * [[Example: CRUD API Configuration|Example: CRUD API Configuration]] (requires REST Gateway v0.0.4)
