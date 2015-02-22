@@ -113,7 +113,7 @@ Using the services through Consumer Gateway:
 * list bands
   * ``` [GET]  http://localhost:8080/rest-gateway-0.0.4/Consumer/bands```
 * get band
-  * ``` [GET]  http://localhost:8080/rest-gateway-0.0.4/Consumer/{bandId}```
+  * ``` [GET]  http://localhost:8080/rest-gateway-0.0.4/Consumer/bands/{bandId}```
 * add band
   * ``` [POST]  http://localhost:8080/rest-gateway-0.0.4/Consumer/bands```
   * Request body: ```{"name":"Guns N' Roses"}```
