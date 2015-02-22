@@ -1,4 +1,4 @@
-The set up consists of 3 basic steps:
+The set up consists of 4 basic steps:
 
 1. Create a keystore file using Java
 2. Configure Tomcat to use the keystore
