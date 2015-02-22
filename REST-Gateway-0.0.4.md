@@ -1,20 +1,20 @@
 This is the third version of REST Gateway component that sits between X-Road security server and a REST service ([diagram](https://raw.githubusercontent.com/educloudalliance/xroad-rest-gateway/master/images/message-sequence_rest-gateway-0.0.2.png)). The component implements X-Road v6 [SOAP profile](https://confluence.csc.fi/download/attachments/47580926/xroad_profile_of_soap_messages_0%205.pdf?version=1&modificationDate=1415865090158&api=v2) and is tested with X-Road v6 pre-beta. The component includes the following features:
 
 * **Provider Gateway** : access REST services (JSON, XML) via WSDL defined X-Road services
-  * Supported HTTP verbs: ```GET```, ```POST```, ```PUT``` and ```DELETE```
+  * supported HTTP verbs: ```GET```, ```POST```, ```PUT``` and ```DELETE```
   * WSDL must be created manually
   * REST response can be wrapped in SOAP body or SOAP attachment
   * X-Road SOAP-headers are passed via HTTP headers (X-XRd-Client, X-XRd-Service, X-XRd-UserId, X-XRd-MessageId)
 * **Consumer Gateway** : access WSDL defined X-Road services in a RESTful manner
   * full support for services published through Provider Gateway
   * limited support for legacy services (only services which requests don't contain nested elements - all the request parameters are ```request``` element's children)
-  * Supported HTTP verbs: ```GET```, ```POST```, ```PUT``` and ```DELETE```
+  * supported HTTP verbs: ```GET```, ```POST```, ```PUT``` and ```DELETE```
+  * reformatting of resource links
   * response's content type is given using Accept header (```text/xml```, ```application/json```)
     * if Provider Gateway returns the response as SOAP attachment, the value of HTTP Accept header is ignored and the response is returned in the original format
   * X-Road SOAP headers are passed via HTTP headers (X-XRd-UserId, X-XRd-MessageId)
-  * Support for browser-based access (**N.B.** reformatting of resource links not supported)
+  * support for browser-based access (**N.B.** reformatting of resource links not supported)
     * Service id and X-Road SOAP headers can be given as URL parameters
-  * reformatting of resource links
 * Automatic conversions: JSON -> XML, XML -> JSON
 * New REST services can be added through configuration - no coding needed
 
