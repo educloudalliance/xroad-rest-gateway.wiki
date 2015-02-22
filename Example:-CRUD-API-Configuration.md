@@ -56,6 +56,7 @@ namespace.prefix.serialize=ts1
 namespace.deserialize=http://test.x-road.fi/producer
 ```
 
+**N.B.** As long as Provider Gateway is not accessed through X-Road security server there's no need to pay attention to the WSDL file (```WEB-INF/classes/provider-gateway.wsdl```). The WSDL file is only for the security server and it's not needed by the Consumer Gateway.
 ### Consumer Gateway
 
 All the five CRUP API operations must be added to ```WEB-INF/classes/consumers.properties``` file as well.
@@ -92,3 +93,17 @@ namespace.deserialize=http://test.x-road.fi/producer
 **N.B.** ```ss.url``` property must contain the correct URL of the Provider Gateway.
 
 **N.B.** It's very important that ```namespace.serialize``` property matches with ```namespace.deserialize``` property of Provider Gateway, and that ```namespace.deserialize``` property matches with ```namespace.serialize``` property of Provider Gateway.
+
+### Using the services
+
+Let's assume that Consumer Gateway is accessed at:
+
+```
+http://localhost:8080/rest-gateway-0.0.4/Consumer
+```
+
+And Provider Gateway is accessed at:
+
+```
+http://localhost:8080/rest-gateway-0.0.4/Provider
+```
