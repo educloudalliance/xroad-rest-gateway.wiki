@@ -12,7 +12,7 @@ This is the third version of REST Gateway component that sits between X-Road sec
   * response's content type is given using Accept header (```text/xml```, ```application/json```)
     * if Provider Gateway returns the response as SOAP attachment, the value of HTTP Accept header is ignored and the response is returned in the original format
   * X-Road SOAP headers are passed via HTTP headers (X-XRd-UserId, X-XRd-MessageId)
-  * Support for browser-based access
+  * Support for browser-based access (**N.B.** reformatting of resource links not supported)
     * Service id and X-Road SOAP headers can be given as URL parameters
   * reformatting of resource links
 * Automatic conversions: JSON -> XML, XML -> JSON
@@ -371,6 +371,115 @@ Browser-based access:
 http://localhost:8080/rest-gateway-0.0.4/Consumer/FI_PILOT.GOV.1019125-0.Demo2Service.getOrganizationList.v1/?X-XRd-UserId=test&X-XRd-MessageId=1&X-XRd-NamespaceSerialize=http://vrk-test.x-road.fi/producer&X-XRd-NamespacePrefixSerialize=ks&Accept=application/json
 ```
 
+Consumer Gateway response:
+
+```
+{
+    "results": {
+        "result": [
+            {
+                "id": 49,
+                "name_en": "City of Espoo",
+                "name_sv": "Esbo stad",
+                "data_source_url": "www.espoo.fi",
+                "name_fi": "Espoon kaupunki"
+            },
+            {
+                "id": 91,
+                "name_en": "City of Helsinki",
+                "name_sv": "Helsingfors stad",
+                "data_source_url": "www.hel.fi",
+                "name_fi": "Helsingin kaupunki"
+            },
+            {
+                "id": 92,
+                "name_en": "City of Vantaa",
+                "name_sv": "Vanda stad",
+                "data_source_url": "www.vantaa.fi",
+                "name_fi": "Vantaan kaupunki"
+            },
+            {
+                "id": 235,
+                "name_en": "City of Kauniainen",
+                "name_sv": "Grankulla stad",
+                "data_source_url": "www.kauniainen.fi",
+                "name_fi": "Kauniaisten kaupunki"
+            },
+            {
+                "id": 1000,
+                "name_en": "State IT Service Centre, Suomi.fi editorial team",
+                "name_sv": "Statens IT-servicecentral, Suomi.fi-redaktionen",
+                "data_source_url": "www.suomi.fi",
+                "name_fi": "Valtion IT-palvelukeskus, Suomi.fi-toimitus"
+            },
+            {
+                "id": 1001,
+                "name_en": "HUS Hospital District",
+                "name_sv": "Samkommunen HNS",
+                "data_source_url": "www.hus.fi",
+                "name_fi": "HUS-kuntayhtymä"
+            },
+            {
+                "id": 1002,
+                "name_en": "Helsinki Marketing Ltd",
+                "name_sv": "Helsinki Marketing Ltd",
+                "data_source_url": "www.visithelsinki.fi",
+                "name_fi": "Helsingin markkinointi Oy"
+            },
+            {
+                "id": 1003,
+                "name_en": "Ministry of Justice, Election Unit",
+                "name_sv": "Justitieministeriet, den högsta valmyndigheten",
+                "data_source_url": "www.vaalit.fi",
+                "name_fi": "Oikeusministeriö, ylin vaaliviranomainen"
+            },
+            {
+                "id": 1004,
+                "name_en": "Helsinki Region Environmental Services Authority HSY",
+                "name_sv": "Helsingforsregionens miljötjänster HRM",
+                "data_source_url": "www.hsy.fi",
+                "name_fi": "Helsingin seudun ympäristöpalvelut HSY"
+            },
+            {
+                "id": 1005,
+                "name_en": "Service Map editorial team",
+                "name_sv": "Servicekartans redaktion",
+                "data_source_url": "www.hel.fi/palvelukartta",
+                "name_fi": "Palvelukartan toimitus"
+            },
+            {
+                "id": 1007,
+                "name_en": "JLY - Finnish Solid Waste Association",
+                "name_sv": "JLY - Avfallsverksföreningen rf",
+                "data_source_url": "www.jly.fi",
+                "name_fi": "JLY Jätelaitosyhdistys ry"
+            },
+            {
+                "id": 1008,
+                "name_en": "The Norwegian Electric Vehicle Association",
+                "name_sv": "Norsk Elbilforening",
+                "data_source_url": "NOBIL.no",
+                "name_fi": "Norsk Elbilforening, sähköautojen latauspisteet"
+            },
+            {
+                "id": 1009,
+                "name_en": "External service point register user society",
+                "name_sv": "Gemenskapen bakom externa serviceregister",
+                "data_source_url": "asiointi.hel.fi/tprulkoinen",
+                "name_fi": "Ulkoisen toimipisterekisterin käyttäjäyhteisö"
+            },
+            {
+                "id": 1010,
+                "name_en": "University of Jyväskylä, LIPAS Liikuntapaikat.fi",
+                "name_sv": "Jyväskylä universitet, LIPAS Liikuntapaikat.fi",
+                "data_source_url": "www.liikuntapaikat.fi",
+                "name_fi": "Jyväskylän yliopisto, LIPAS Liikuntapaikat.fi"
+            }
+        ]
+    }
+}
+```
+
 #### Provider Gateway
 Configuration:
 ```
@@ -566,6 +675,20 @@ Browser-based access:
 http://localhost:8080/rest-gateway-0.0.4/Consumer/FI_PILOT.GOV.1019125-0.Demo2Service.getOrganizationList.v1/49?X-XRd-UserId=test&X-XRd-MessageId=1&X-XRd-NamespaceSerialize=http://vrk-test.x-road.fi/producer&X-XRd-NamespacePrefixSerialize=ks&Accept=application/json
 ```
 
+Consumer Gateway response:
+
+```
+{
+    "result": {
+        "id": 49,
+        "name_en": "City of Espoo",
+        "name_sv": "Esbo stad",
+        "data_source_url": "www.espoo.fi",
+        "name_fi": "Espoon kaupunki"
+    }
+}
+```
+
 #### Provider Gateway
 Configuration:
 ```
@@ -677,6 +800,71 @@ http://localhost:8080/rest-gateway-0.0.4/Consumer/api.openweathermap.org/data/2.
 Browser-based access:
 ```
 http://localhost:8080/rest-gateway-0.0.4/Consumer/FI_PILOT.GOV.1019125-0.Demo2Service.getWeather.v1/?q=Helsinki&X-XRd-UserId=test&X-XRd-MessageId=1&X-XRd-NamespaceSerialize=http://vrk-test.x-road.fi/producer&X-XRd-NamespacePrefixSerialize=ks&Accept=application/json
+```
+
+Consumer Gateway response:
+
+```
+{
+    "current": {
+        "clouds": {
+            "name": "overcast clouds",
+            "value": 92
+        },
+        "lastupdate": {
+            "value": "2015-02-22T06:34:36"
+        },
+        "wind": {
+            "speed": {
+                "name": "Light breeze",
+                "value": 3.1
+            },
+            "direction": {
+                "name": "South-southwest",
+                "value": 202,
+                "code": "SSW"
+            }
+        },
+        "humidity": {
+            "unit": "%",
+            "value": 93
+        },
+        "pressure": {
+            "unit": "hPa",
+            "value": 988.543
+        },
+        "visibility": "",
+        "precipitation": {
+            "unit": "3h",
+            "value": 0.6,
+            "mode": "rain"
+        },
+        "weather": {
+            "icon": "10d",
+            "value": "light rain",
+            "number": 500
+        },
+        "temperature": {
+            "min": 274.85,
+            "unit": "kelvin",
+            "max": 274.85,
+            "value": 274.85
+        },
+        "city": {
+            "coord": {
+                "lon": 24.94,
+                "lat": 60.17
+            },
+            "id": 658225,
+            "name": "Helsinki",
+            "sun": {
+                "set": "2015-02-22T15:28:58",
+                "rise": "2015-02-22T05:38:25"
+            },
+            "country": "FI"
+        }
+    }
+}
 ```
 
 #### Provider Gateway
@@ -806,6 +994,94 @@ Browser-based access:
 
 ```
 http://localhost:8080/rest-gateway-0.0.4/Consumer/FI_PILOT.GOV.1019125-0.Demo2Service.searchCompany.v1/?totalResults=false&resultsFrom=0&name=asunto&companyRegistrationFrom=2014-02-28&X-XRd-UserId=test&X-XRd-MessageId=1&X-XRd-NamespaceSerialize=http://vrk-test.x-road.fi/producer&X-XRd-NamespacePrefixSerialize=ks&Accept=application/json
+```
+
+Consumer Gateway response:
+
+```
+{
+    "responseData": {
+        "exceptionNoticeUri": null,
+        "nextResultsUri": "http://localhost:80/rest-gateway-0.0.4/Consumer/avoindata.prh.fi/opendata/bis/v1?companyRegistrationFrom=2014-02-28&resultsFrom=10&totalResults=false&name=asunto",
+        "resultsFrom": 0,
+        "results": [
+            {
+                "registrationDate": "2014-03-03",
+                "name": "Asunto Oy Akaan Nelikko",
+                "businessId": "2608731-9",
+                "detailsUri": "http://localhost:80/rest-gateway-0.0.4/Consumer/avoindata.prh.fi/opendata/bis/v1/2608731-9",
+                "companyForm": "AOY"
+            },
+            {
+                "registrationDate": "2014-03-03",
+                "name": "Asunto Oy Lempäälän Onni",
+                "businessId": "2608732-7",
+                "detailsUri": "http://localhost:80/rest-gateway-0.0.4/Consumer/avoindata.prh.fi/opendata/bis/v1/2608732-7",
+                "companyForm": "AOY"
+            },
+            {
+                "registrationDate": "2014-03-03",
+                "name": "Asunto-osakeyhtiö Jokioisten Kartano",
+                "businessId": "2608782-9",
+                "detailsUri": "http://localhost:80/rest-gateway-0.0.4/Consumer/avoindata.prh.fi/opendata/bis/v1/2608782-9",
+                "companyForm": "AOY"
+            },
+            {
+                "registrationDate": "2014-03-03",
+                "name": "Asunto Oy Janakkalan Mäntyniemenherra",
+                "businessId": "2608809-8",
+                "detailsUri": "http://localhost:80/rest-gateway-0.0.4/Consumer/avoindata.prh.fi/opendata/bis/v1/2608809-8",
+                "companyForm": "AOY"
+            },
+            {
+                "registrationDate": "2014-03-03",
+                "name": "Asunto Oy Kokkolan Lepolanpelto",
+                "businessId": "2608873-3",
+                "detailsUri": "http://localhost:80/rest-gateway-0.0.4/Consumer/avoindata.prh.fi/opendata/bis/v1/2608873-3",
+                "companyForm": "AOY"
+            },
+            {
+                "registrationDate": "2014-03-04",
+                "name": "Asunto Oy Kokkolan Aurinkopiha",
+                "businessId": "2608876-8",
+                "detailsUri": "http://localhost:80/rest-gateway-0.0.4/Consumer/avoindata.prh.fi/opendata/bis/v1/2608876-8",
+                "companyForm": "AOY"
+            },
+            {
+                "registrationDate": "2014-03-05",
+                "name": "Asunto Oy Kuusamon Samostenpuisto",
+                "businessId": "2609161-7",
+                "detailsUri": "http://localhost:80/rest-gateway-0.0.4/Consumer/avoindata.prh.fi/opendata/bis/v1/2609161-7",
+                "companyForm": "AOY"
+            },
+            {
+                "registrationDate": "2014-03-05",
+                "name": "Asunto Oy Vaasan Klemettilän puisto III",
+                "businessId": "2609164-1",
+                "detailsUri": "http://localhost:80/rest-gateway-0.0.4/Consumer/avoindata.prh.fi/opendata/bis/v1/2609164-1",
+                "companyForm": "AOY"
+            },
+            {
+                "registrationDate": "2014-03-05",
+                "name": "Asunto Oy Vaasan Klemettilän puisto I",
+                "businessId": "2609171-3",
+                "detailsUri": "http://localhost:80/rest-gateway-0.0.4/Consumer/avoindata.prh.fi/opendata/bis/v1/2609171-3",
+                "companyForm": "AOY"
+            },
+            {
+                "registrationDate": "2014-03-05",
+                "name": "Asunto Oy Vaasan Klemettilän puisto II",
+                "businessId": "2609177-2",
+                "detailsUri": "http://localhost:80/rest-gateway-0.0.4/Consumer/avoindata.prh.fi/opendata/bis/v1/2609177-2",
+                "companyForm": "AOY"
+            }
+        ],
+        "totalResults": -1,
+        "previousResultsUri": null,
+        "type": "fi.prh.opendata.bis",
+        "version": 1
+    }
+}
 ```
 
 #### Provider Gateway
@@ -1004,6 +1280,162 @@ Browser-based access:
 
 ```
 http://localhost:8080/rest-gateway-0.0.4/Consumer/FI_PILOT.GOV.1019125-0.Demo2Service.getCompany.v1/2663307-6/?X-XRd-UserId=test&X-XRd-MessageId=1&X-XRd-NamespaceSerialize=http://vrk-test.x-road.fi/producer&X-XRd-NamespacePrefixSerialize=ks&Accept=application/json
+```
+
+Consumer Gateway response:
+
+```
+{
+    "responseData": {
+        "exceptionNoticeUri": null,
+        "nextResultsUri": null,
+        "resultsFrom": 0,
+        "results": {
+            "registrationDate": "2014-12-30",
+            "names": {
+                "registrationDate": "2014-12-30",
+                "order": 0,
+                "source": 3,
+                "name": "Asunto Osakeyhtiö Teijon Metsänvartija",
+                "endDate": null,
+                "version": 1
+            },
+            "name": "Asunto Osakeyhtiö Teijon Metsänvartija",
+            "liquidations": {
+                "registrationDate": "2014-12-30",
+                "source": 3,
+                "description": null,
+                "endDate": null,
+                "language": null,
+                "type": "TP",
+                "version": 1
+            },
+            "registedOffices": [
+                {
+                    "registrationDate": "2014-12-30",
+                    "order": 0,
+                    "source": 0,
+                    "name": "SALO",
+                    "endDate": null,
+                    "language": "SE",
+                    "version": 1
+                },
+                {
+                    "registrationDate": "2014-12-30",
+                    "order": 0,
+                    "source": 0,
+                    "name": "SALO",
+                    "endDate": null,
+                    "language": "EN",
+                    "version": 1
+                },
+                {
+                    "registrationDate": "2014-12-30",
+                    "order": 0,
+                    "source": 0,
+                    "name": "SALO",
+                    "endDate": null,
+                    "language": "FI",
+                    "version": 1
+                }
+            ],
+            "registeredEntries": {
+                "register": 1,
+                "authority": 2,
+                "registrationDate": "2014-12-30",
+                "status": 2,
+                "description": null,
+                "endDate": null,
+                "language": null,
+                "statusDate": "2014-12-30"
+            },
+            "businessId": "2663307-6",
+            "contactDetails": [
+                {
+                    "registrationDate": "2014-12-30",
+                    "source": 0,
+                    "value": "0400815565",
+                    "endDate": null,
+                    "language": "FI",
+                    "type": "Matkapuhelin",
+                    "version": 1
+                },
+                {
+                    "registrationDate": "2014-12-30",
+                    "source": 0,
+                    "value": "0400815565",
+                    "endDate": null,
+                    "language": "SE",
+                    "type": "Mobiltelefon",
+                    "version": 1
+                }
+            ],
+            "addresses": [
+                {
+                    "careOf": null,
+                    "registrationDate": "2014-12-30",
+                    "source": 0,
+                    "street": "Teijontie 23",
+                    "postCode": 25570,
+                    "endDate": null,
+                    "language": "FI",
+                    "type": 2,
+                    "version": 1,
+                    "city": "TEIJO",
+                    "country": null
+                },
+                {
+                    "careOf": null,
+                    "registrationDate": "2014-12-30",
+                    "source": 0,
+                    "street": "Teijontie 23",
+                    "postCode": 25570,
+                    "endDate": null,
+                    "language": "FI",
+                    "type": 1,
+                    "version": 1,
+                    "city": "TEIJO",
+                    "country": null
+                }
+            ],
+            "companyForms": [
+                {
+                    "registrationDate": "2014-12-30",
+                    "source": 3,
+                    "name": "Osakeyhtiö",
+                    "endDate": null,
+                    "language": "FI",
+                    "type": "OY",
+                    "version": 1
+                },
+                {
+                    "registrationDate": "2014-12-30",
+                    "source": 3,
+                    "name": "Aktiebolag",
+                    "endDate": null,
+                    "language": "SE",
+                    "type": "AB",
+                    "version": 1
+                },
+                {
+                    "registrationDate": "2014-12-30",
+                    "source": 3,
+                    "name": "Limited company",
+                    "endDate": null,
+                    "language": "EN",
+                    "type": null,
+                    "version": 1
+                }
+            ],
+            "detailsUri": null,
+            "companyForm": "OY"
+        },
+        "totalResults": -1,
+        "previousResultsUri": null,
+        "type": "fi.prh.opendata.bis",
+        "version": 1
+    }
+}
 ```
 
 #### Provider Gateway
@@ -1256,6 +1688,229 @@ Browser-based access:
 
 ```
 http://localhost:8080/rest-gateway-0.0.4/Consumer/FI_PILOT.GOV.1019125-0.Demo2Service.fintoService.v1/?query=cat&lang=en&X-XRd-UserId=test&X-XRd-MessageId=1&X-XRd-NamespaceSerialize=http://vrk-test.x-road.fi/producer&X-XRd-NamespacePrefixSerialize=ks
+```
+
+Consumer  Gateway response:
+
+```
+{
+    "@context": {
+        "skos": "http://www.w3.org/2004/02/skos/core#",
+        "onki": "http://schema.onki.fi/onki#",
+        "uri": "@id",
+        "type": "@type",
+        "results": {
+            "@id": "onki:results",
+            "@container": "@list"
+        },
+        "prefLabel": "skos:prefLabel",
+        "altLabel": "skos:altLabel",
+        "hiddenLabel": "skos:hiddenLabel",
+        "broader": "skos:broader",
+        "@language": null
+    },
+    "uri": "",
+    "results": [
+        {
+            "uri": "http://iconclass.org/34B12",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "ic"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/yso/p19378",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "afo",
+            "exvocab": "yso"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/afo/p1287",
+            "type": [
+                "skos:Concept",
+                "http://www.yso.fi/onto/afo-meta/Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "afo"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/yso/p19378",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "juho",
+            "exvocab": "yso"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/yso/p19378",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "jupo",
+            "exvocab": "yso"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/yso/p19378",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "kauno",
+            "exvocab": "yso"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/yso/p19378",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "kito",
+            "exvocab": "yso"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/koko/p37252",
+            "type": [
+                "skos:Concept",
+                "http://www.yso.fi/onto/afo-meta/Concept",
+                "http://www.yso.fi/onto/kauno-meta/Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "koko"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/yso/p19378",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "kto",
+            "exvocab": "yso"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/yso/p19378",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "kulo",
+            "exvocab": "yso"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/yso/p19378",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "liito",
+            "exvocab": "yso"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/yso/p19378",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "mero",
+            "exvocab": "yso"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/mesh/D002415",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "Cats",
+            "lang": "en",
+            "hiddenLabel": "Cat",
+            "vocab": "mesh"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/yso/p19378",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "muso",
+            "exvocab": "yso"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/yso/p19378",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "puho",
+            "exvocab": "yso"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/yso/p19378",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "maotao",
+            "exvocab": "yso"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/tero/p19378",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "tero"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/yso/p19378",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "tsr",
+            "exvocab": "yso"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/yso/p19378",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "valo",
+            "exvocab": "yso"
+        },
+        {
+            "uri": "http://www.yso.fi/onto/yso/p19378",
+            "type": [
+                "skos:Concept"
+            ],
+            "prefLabel": "cat",
+            "lang": "en",
+            "vocab": "yso"
+        }
+    ]
+}
 ```
 
 #### Provider Gateway
