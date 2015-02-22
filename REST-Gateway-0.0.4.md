@@ -15,8 +15,8 @@ This is the third version of REST Gateway component that sits between X-Road sec
   * X-Road SOAP headers are passed via HTTP headers (X-XRd-UserId, X-XRd-MessageId)
   * support for browser-based access (**N.B.** reformatting of resource links not supported)
     * Service id and X-Road SOAP headers can be given as URL parameters
-* Automatic conversions: JSON -> XML, XML -> JSON
-* New REST services can be added through configuration - no coding needed
+* automatic conversions: JSON -> XML, XML -> JSON
+* new REST services can be added through configuration - no coding needed
 
 ### Principle of Operation
 
