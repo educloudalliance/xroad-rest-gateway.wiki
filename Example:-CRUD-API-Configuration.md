@@ -1,4 +1,4 @@
-This example explains how to configure REST Gateway for a CRUD API. 
+This example explains how to configure REST Gateway for a CRUD API. REST Gateway version 0.0.4 or later is required for this example.
 
 ### CRUD API
 
