@@ -108,6 +108,8 @@ And Provider Gateway is accessed at:
 http://localhost:8080/rest-gateway-0.0.4/Provider
 ```
 
+Using the services through Consumer Gateway:
+
 * list bands
   * ``` [GET]  http://localhost:8080/rest-gateway-0.0.4/Consumer/bands```
 * get band
