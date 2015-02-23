@@ -20,7 +20,7 @@ During the keystore creation process, you need to assign a password and fill in 
 Enter keystore password:  password
 Re-enter new password: password
 What is your first and last name?
-  [Unknown]:  John Doe
+  [Unknown]:  mydomain.com
 What is the name of your organizational unit?
   [Unknown]:  My Unit
 What is the name of your organization?
@@ -31,7 +31,7 @@ What is the name of your State or Province?
   [Unknown]:  Uusimaa
 What is the two-letter country code for this unit?
   [Unknown]:  FI
-Is CN=John Doe, OU=My Unit, O=My Organization, L=Helsinki, ST=Uusimaa, C=FI correct?
+Is CN=mydomain.com, OU=My Unit, O=My Organization, L=Helsinki, ST=Uusimaa, C=FI correct?
   [no]:  yes
  
 Enter key password for
