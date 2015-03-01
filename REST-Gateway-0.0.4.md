@@ -66,7 +66,7 @@ Consumer Gateway accepts HTTP GET, POST, PUT and DELETE requests, and it transla
 </request>
 ```
 
-If HTTP request (POST / PUT / DELETE) contains a request body, the body is passed as a SOAP attachment using the format in which it is received from the client. No conversions are applied to the request body, which means that the client must send the body in the format required by the information provider. An empty ```RESTGatewayRequestBody``` element is added to the SOAP request to indicate that the request body is passed as an attachment. For example:
+If HTTP request (POST / PUT / DELETE) contains a request body, the body is passed as a SOAP attachment using the format in which it is received from the client. No conversions are applied to the request body, which means that the client must send the body in the format required by the service provider. An empty ```RESTGatewayRequestBody``` element is added to the SOAP request to indicate that the request body is passed as an attachment. For example:
 
 ```
 Content-Type: application/json
@@ -119,7 +119,7 @@ Provider Gateway accepts SOAP messages following the X-Road v6 SOAP profile and 
 [GET] http://www.restservice.com/id?param1=value1&param2=value2
 ```
 
-If HTTP request body is required in the request that is sent to the service provider, the request body can be passed as a SOAP attachment. In this case SOAP request must contain an empty ```RESTGatewayRequestBody``` element, based on which Provider Gateway reads the first attachment and uses it as a HTTP request body when sending a request to a service provider. The response received from the service provider is wrapped in SOAP body or SOAP attachment according to Provider Gateway's configuration. For example:
+If HTTP request body is required in the request that is sent to the service provider, the request body must be passed as a SOAP attachment. In this case SOAP request must contain an empty ```RESTGatewayRequestBody``` element, based on which Provider Gateway reads the first attachment and uses it as a HTTP request body when sending a request to a service provider. The response received from the service provider is wrapped in SOAP body or SOAP attachment according to Provider Gateway's configuration. For example:
 
 ```
 .
