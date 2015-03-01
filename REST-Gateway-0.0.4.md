@@ -22,7 +22,7 @@ This is the third version of REST Gateway component that sits between X-Road sec
 
 #### Consumer Gateway
 
-Consumer Gateway accepts HTTP GET requests, and it translates them to SOAP messages following the X-Road v6 SOAP profile. For example:
+Consumer Gateway accepts HTTP GET, POST, PUT and DELETE requests, and it translates them to SOAP messages following the X-Road v6 SOAP profile. For example:
 
 ```
 [GET] http://www.example.com/rest-gateway-0.0.4/Consumer/www.restservice.com/id?param1=value1&param2=value2
@@ -34,6 +34,8 @@ Consumer Gateway accepts HTTP GET requests, and it translates them to SOAP messa
     <param2>value2</param2>
 </request>
 ```
+
+If HTTP request (POST / PUT / DELETE) contains a request body, the body is passed as a SOAP attachment using the format in which it is received.
 
 Consumer Gateway receives HTTP GET request from information system, converts the request to SOAP message, send the SOAP message to the Security Server, receives the SOAP response from the security server, converts the response according to the value of the request's Accept header and returns the response to the information system. User id and message id that are required by X-Road are passed via HTTP headers (X-XRd-UserId, X-XRd-MessageId). If X-XRd-UserId header is missing from the request, "anonymous" is set as user id. If X-XRd-MessageId is missing from the request, unique id is generated automatically. Both headers are included in the response message.
 
