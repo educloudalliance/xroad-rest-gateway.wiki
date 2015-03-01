@@ -38,8 +38,8 @@ Consumer Gateway accepts HTTP GET, POST, PUT and DELETE requests, and it transla
 If HTTP request (POST / PUT / DELETE) contains a request body, the body is passed as a SOAP attachment using the format in which it is received from the client. No conversions are applied to the request body, which means that the client must send the body in the format required by the information provider. An empty ```RESTGatewayRequestBody``` element is added to the SOAP request to indicate that the request body is passed as an attachment. For example:
 
 ```
-[POST] http://www.example.com/rest-gateway-0.0.4/Consumer/www.restservice.com/id?param1=value1&param2=value2
 Content-Type: application/json
+[POST] http://www.example.com/rest-gateway-0.0.4/Consumer/www.restservice.com/id?param1=value1&param2=value2
 Request body: {"id":1,"name":"Test name"}
 ```
 ```
@@ -63,7 +63,7 @@ Content-ID: RESTGatewayRequestBody
 ------=_Part_1_1325547227.1416893406358-- 
 ```
 
-Consumer Gateway receives HTTP GET request from information system, converts the request to SOAP message, send the SOAP message to the Security Server, receives the SOAP response from the security server, converts the response according to the value of the request's Accept header and returns the response to the information system. User id and message id that are required by X-Road are passed via HTTP headers (X-XRd-UserId, X-XRd-MessageId). If X-XRd-UserId header is missing from the request, "anonymous" is set as user id. If X-XRd-MessageId is missing from the request, unique id is generated automatically. Both headers are included in the response message.
+Consumer Gateway receives HTTP GET, POST, PUT and DELETE request from information system, converts the request to SOAP message, sends the SOAP message to the Security Server, receives the SOAP response from the security server, converts the response according to the value of the request's Accept header and returns the response to the information system. User id and message id that are required by X-Road can passed via HTTP headers (X-XRd-UserId, X-XRd-MessageId) or URL parameters. If X-XRd-UserId header is missing from the request, "anonymous" is set as user id. If X-XRd-MessageId is missing from the request, unique id is generated automatically. Both headers are included in the response message.
 
 #### Provider Gateway
 
