@@ -67,7 +67,7 @@ Consumer Gateway receives HTTP GET, POST, PUT and DELETE request from informatio
 
 #### Provider Gateway
 
-Provider Gateway accepts SOAP messages following the X-Road v6 SOAP profile. It translates XML request parameters to REST service request URI. For example:
+Provider Gateway accepts SOAP messages following the X-Road v6 SOAP profile and translates them to REST service requests. XML request parameters are translated to REST service request URI. For example:
 
 ```
 <request>
@@ -78,6 +78,35 @@ Provider Gateway accepts SOAP messages following the X-Road v6 SOAP profile. It 
 ```
 ```
 [GET] http://www.restservice.com/id?param1=value1&param2=value2
+```
+
+If HTTP request body is required, it can be passed as a SOAP attachment. In this case SOAP request must contain an empty ```RESTGatewayRequestBody``` element, based on which Provider Gateway reads the first attachment and uses it as a HTTP request body when sending a request to a service provider. For example:
+
+```
+.
+.
+.
+<request>
+    <resourceId>id</resourceId>
+    <param1>value1</param1>
+    <param2>value2</param2>
+    <RESTGatewayRequestBody href="RESTGatewayRequestBody" />
+</request>
+.
+.
+.
+------=_Part_1_1325547227.1416893406358
+Content-Type: application/json
+Content-ID: RESTGatewayRequestBody
+
+{"id":1,"name":"Test name"}
+------=_Part_1_1325547227.1416893406358-- 
+```
+
+```
+Content-Type: application/json
+[POST] http://www.restservice.com/id?param1=value1&param2=value2
+Request body: {"id":1,"name":"Test name"}
 ```
 
 Provider Gateway receives SOAP request from Security Server, translates the request to REST service's request URI, sends the request to the REST service, converts the response to XML (if needed), wraps the response in SOAP message and returns the SOAP response to the security server. X-Road SOAP-headers are passed via HTTP headers (X-XRd-Client, X-XRd-Service, X-XRd-UserId, X-XRd-MessageId).
