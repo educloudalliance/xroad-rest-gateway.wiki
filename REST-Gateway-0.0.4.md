@@ -1,6 +1,16 @@
 ### Table of contents
 
 * [Principle of Operation](REST-Gateway-0.0.4#principle-of-operation) 
+  * [Consumer Gateway](REST-Gateway-0.0.4#)
+  * [Provider Gateway](REST-Gateway-0.0.4#)
+* [Software Requirements](REST-Gateway-0.0.4#)
+* [Installation](REST-Gateway-0.0.4#)
+  * [Consumer Gateway](REST-Gateway-0.0.4#)
+  * [Provider Gateway](REST-Gateway-0.0.4#)
+* [Consumer Gateway Configuration](REST-Gateway-0.0.4#)
+* [](REST-Gateway-0.0.4#)
+* [](REST-Gateway-0.0.4#)
+* [](REST-Gateway-0.0.4#)
 
 ### Principle of Operation
 
