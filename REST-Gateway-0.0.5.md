@@ -384,7 +384,7 @@ REST services are configured through ```WEB-INF/classes/providers.properties``` 
               <td>contenttype</td>
               <td></td>
               <td>-</td>
-              <td>Content-type HTTP header that's used in the service call.</td>
+              <td>Content-type HTTP header that's used in the service call. Required if HTTP verb is POST, PUT or DELETE and HTTP request contains a request body.</td>
             </tr>
             <tr>
               <td>accept</td>
