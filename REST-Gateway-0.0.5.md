@@ -465,110 +465,106 @@ http://localhost:8080/rest-gateway-0.0.5/Consumer/FI_PILOT.GOV.1019125-0.Demo2Se
 Consumer Gateway response:
 
 ```
-{
-    "results": {
-        "result": [
-            {
-                "id": 49,
-                "name_en": "City of Espoo",
-                "name_sv": "Esbo stad",
-                "data_source_url": "www.espoo.fi",
-                "name_fi": "Espoon kaupunki"
-            },
-            {
-                "id": 91,
-                "name_en": "City of Helsinki",
-                "name_sv": "Helsingfors stad",
-                "data_source_url": "www.hel.fi",
-                "name_fi": "Helsingin kaupunki"
-            },
-            {
-                "id": 92,
-                "name_en": "City of Vantaa",
-                "name_sv": "Vanda stad",
-                "data_source_url": "www.vantaa.fi",
-                "name_fi": "Vantaan kaupunki"
-            },
-            {
-                "id": 235,
-                "name_en": "City of Kauniainen",
-                "name_sv": "Grankulla stad",
-                "data_source_url": "www.kauniainen.fi",
-                "name_fi": "Kauniaisten kaupunki"
-            },
-            {
-                "id": 1000,
-                "name_en": "State IT Service Centre, Suomi.fi editorial team",
-                "name_sv": "Statens IT-servicecentral, Suomi.fi-redaktionen",
-                "data_source_url": "www.suomi.fi",
-                "name_fi": "Valtion IT-palvelukeskus, Suomi.fi-toimitus"
-            },
-            {
-                "id": 1001,
-                "name_en": "HUS Hospital District",
-                "name_sv": "Samkommunen HNS",
-                "data_source_url": "www.hus.fi",
-                "name_fi": "HUS-kuntayhtymä"
-            },
-            {
-                "id": 1002,
-                "name_en": "Helsinki Marketing Ltd",
-                "name_sv": "Helsinki Marketing Ltd",
-                "data_source_url": "www.visithelsinki.fi",
-                "name_fi": "Helsingin markkinointi Oy"
-            },
-            {
-                "id": 1003,
-                "name_en": "Ministry of Justice, Election Unit",
-                "name_sv": "Justitieministeriet, den högsta valmyndigheten",
-                "data_source_url": "www.vaalit.fi",
-                "name_fi": "Oikeusministeriö, ylin vaaliviranomainen"
-            },
-            {
-                "id": 1004,
-                "name_en": "Helsinki Region Environmental Services Authority HSY",
-                "name_sv": "Helsingforsregionens miljötjänster HRM",
-                "data_source_url": "www.hsy.fi",
-                "name_fi": "Helsingin seudun ympäristöpalvelut HSY"
-            },
-            {
-                "id": 1005,
-                "name_en": "Service Map editorial team",
-                "name_sv": "Servicekartans redaktion",
-                "data_source_url": "www.hel.fi/palvelukartta",
-                "name_fi": "Palvelukartan toimitus"
-            },
-            {
-                "id": 1007,
-                "name_en": "JLY - Finnish Solid Waste Association",
-                "name_sv": "JLY - Avfallsverksföreningen rf",
-                "data_source_url": "www.jly.fi",
-                "name_fi": "JLY Jätelaitosyhdistys ry"
-            },
-            {
-                "id": 1008,
-                "name_en": "The Norwegian Electric Vehicle Association",
-                "name_sv": "Norsk Elbilforening",
-                "data_source_url": "NOBIL.no",
-                "name_fi": "Norsk Elbilforening, sähköautojen latauspisteet"
-            },
-            {
-                "id": 1009,
-                "name_en": "External service point register user society",
-                "name_sv": "Gemenskapen bakom externa serviceregister",
-                "data_source_url": "asiointi.hel.fi/tprulkoinen",
-                "name_fi": "Ulkoisen toimipisterekisterin käyttäjäyhteisö"
-            },
-            {
-                "id": 1010,
-                "name_en": "University of Jyväskylä, LIPAS Liikuntapaikat.fi",
-                "name_sv": "Jyväskylä universitet, LIPAS Liikuntapaikat.fi",
-                "data_source_url": "www.liikuntapaikat.fi",
-                "name_fi": "Jyväskylän yliopisto, LIPAS Liikuntapaikat.fi"
-            }
-        ]
+[
+    {
+        "id": 49,
+        "name_en": "City of Espoo",
+        "name_sv": "Esbo stad",
+        "data_source_url": "www.espoo.fi",
+        "name_fi": "Espoon kaupunki"
+    },
+    {
+        "id": 91,
+        "name_en": "City of Helsinki",
+        "name_sv": "Helsingfors stad",
+        "data_source_url": "www.hel.fi",
+        "name_fi": "Helsingin kaupunki"
+    },
+    {
+        "id": 92,
+        "name_en": "City of Vantaa",
+        "name_sv": "Vanda stad",
+        "data_source_url": "www.vantaa.fi",
+        "name_fi": "Vantaan kaupunki"
+    },
+    {
+        "id": 235,
+        "name_en": "City of Kauniainen",
+        "name_sv": "Grankulla stad",
+        "data_source_url": "www.kauniainen.fi",
+        "name_fi": "Kauniaisten kaupunki"
+    },
+    {
+        "id": 1000,
+        "name_en": "State IT Service Centre, Suomi.fi editorial team",
+        "name_sv": "Statens IT-servicecentral, Suomi.fi-redaktionen",
+        "data_source_url": "www.suomi.fi",
+        "name_fi": "Valtion IT-palvelukeskus, Suomi.fi-toimitus"
+    },
+    {
+        "id": 1001,
+        "name_en": "HUS Hospital District",
+        "name_sv": "Samkommunen HNS",
+        "data_source_url": "www.hus.fi",
+        "name_fi": "HUS-kuntayhtymä"
+    },
+    {
+        "id": 1002,
+        "name_en": "Helsinki Marketing Ltd",
+        "name_sv": "Helsinki Marketing Ltd",
+        "data_source_url": "www.visithelsinki.fi",
+        "name_fi": "Helsingin markkinointi Oy"
+    },
+    {
+        "id": 1003,
+        "name_en": "Ministry of Justice, Election Unit",
+        "name_sv": "Justitieministeriet, den högsta valmyndigheten",
+        "data_source_url": "www.vaalit.fi",
+        "name_fi": "Oikeusministeriö, ylin vaaliviranomainen"
+    },
+    {
+        "id": 1004,
+        "name_en": "Helsinki Region Environmental Services Authority HSY",
+        "name_sv": "Helsingforsregionens miljötjänster HRM",
+        "data_source_url": "www.hsy.fi",
+        "name_fi": "Helsingin seudun ympäristöpalvelut HSY"
+    },
+    {
+        "id": 1005,
+        "name_en": "Service Map editorial team",
+        "name_sv": "Servicekartans redaktion",
+        "data_source_url": "www.hel.fi/palvelukartta",
+        "name_fi": "Palvelukartan toimitus"
+    },
+    {
+        "id": 1007,
+        "name_en": "JLY - Finnish Solid Waste Association",
+        "name_sv": "JLY - Avfallsverksföreningen rf",
+        "data_source_url": "www.jly.fi",
+        "name_fi": "JLY Jätelaitosyhdistys ry"
+    },
+    {
+        "id": 1008,
+        "name_en": "The Norwegian Electric Vehicle Association",
+        "name_sv": "Norsk Elbilforening",
+        "data_source_url": "NOBIL.no",
+        "name_fi": "Norsk Elbilforening, sähköautojen latauspisteet"
+    },
+    {
+        "id": 1009,
+        "name_en": "External service point register user society",
+        "name_sv": "Gemenskapen bakom externa serviceregister",
+        "data_source_url": "asiointi.hel.fi/tprulkoinen",
+        "name_fi": "Ulkoisen toimipisterekisterin käyttäjäyhteisö"
+    },
+    {
+        "id": 1010,
+        "name_en": "University of Jyväskylä, LIPAS Liikuntapaikat.fi",
+        "name_sv": "Jyväskylä universitet, LIPAS Liikuntapaikat.fi",
+        "data_source_url": "www.liikuntapaikat.fi",
+        "name_fi": "Jyväskylän yliopisto, LIPAS Liikuntapaikat.fi"
     }
-}
+]
 ```
 
 #### Provider Gateway
@@ -615,11 +611,10 @@ REST Gateway response:
 ```
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
     <SOAP-ENV:Header>
-        <sdsb:client id:objectType="SUBSYSTEM">
+        <sdsb:client id:objectType="MEMBER">
             <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
             <id:memberClass>GOV</id:memberClass>
             <id:memberCode>0245437-2</id:memberCode>
-            <id:subsystemCode>ConsumerService</id:subsystemCode>
         </sdsb:client>
         <sdsb:service id:objectType="SERVICE">
             <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
@@ -636,99 +631,104 @@ REST Gateway response:
         <ts1:getOrganizationListResponse xmlns:ts1="http://vrk-test.x-road.fi/producer">
             <ts1:request/>
             <ts1:response>
-                <ts1:results>
-                    <ts1:result>
-                        <ts1:id>49</ts1:id>
-                        <ts1:name_en>City of Espoo</ts1:name_en>
-                        <ts1:name_sv>Esbo stad</ts1:name_sv>
-                        <ts1:data_source_url>www.espoo.fi</ts1:data_source_url>
-                        <ts1:name_fi>Espoon kaupunki</ts1:name_fi>
-                    </ts1:result>
-                    <ts1:result>
-                        <ts1:id>91</ts1:id>
-                        <ts1:name_en>City of Helsinki</ts1:name_en>
-                        <ts1:name_sv>Helsingfors stad</ts1:name_sv>
-                        <ts1:data_source_url>www.hel.fi</ts1:data_source_url>
-                        <ts1:name_fi>Helsingin kaupunki</ts1:name_fi>
-                    </ts1:result>
-                    <ts1:result>
-                        <ts1:id>92</ts1:id>
-                        <ts1:name_en>City of Vantaa</ts1:name_en>
-                        <ts1:name_sv>Vanda stad</ts1:name_sv>
-                        <ts1:data_source_url>www.vantaa.fi</ts1:data_source_url>
-                        <ts1:name_fi>Vantaan kaupunki</ts1:name_fi>
-                    </ts1:result>
-                    <ts1:result>
-                        <ts1:id>235</ts1:id>
-                        <ts1:name_en>City of Kauniainen</ts1:name_en>
-                        <ts1:name_sv>Grankulla stad</ts1:name_sv>
-                        <ts1:data_source_url>www.kauniainen.fi</ts1:data_source_url>
-                        <ts1:name_fi>Kauniaisten kaupunki</ts1:name_fi>
-                    </ts1:result>
-                    <ts1:result>
-                        <ts1:id>1000</ts1:id>
-                        <ts1:name_en>State IT Service Centre, Suomi.fi editorial team</ts1:name_en>
-                        <ts1:name_sv>Statens IT-servicecentral, Suomi.fi-redaktionen</ts1:name_sv>
-                        <ts1:data_source_url>www.suomi.fi</ts1:data_source_url>
-                        <ts1:name_fi>Valtion IT-palvelukeskus, Suomi.fi-toimitus</ts1:name_fi>
-                    </ts1:result>
-                    <ts1:result>
-                        <ts1:id>1001</ts1:id>
-                        <ts1:name_en>HUS Hospital District</ts1:name_en>
-                        <ts1:name_sv>Samkommunen HNS</ts1:name_sv>
-                        <ts1:data_source_url>www.hus.fi</ts1:data_source_url>
-                        <ts1:name_fi>HUS-kuntayhtymä</ts1:name_fi>
-                    </ts1:result>
-                    <ts1:result>
-                        <ts1:id>1002</ts1:id>
-                        <ts1:name_en>Helsinki Marketing Ltd</ts1:name_en>
-                        <ts1:name_sv>Helsinki Marketing Ltd</ts1:name_sv>
-                        <ts1:data_source_url>www.visithelsinki.fi</ts1:data_source_url>
-                        <ts1:name_fi>Helsingin markkinointi Oy</ts1:name_fi>
-                    </ts1:result>
-                    <ts1:result>
-                        <ts1:id>1004</ts1:id>
-                        <ts1:name_en>Helsinki Region Environmental Services Authority HSY</ts1:name_en>
-                        <ts1:name_sv>Helsingforsregionens miljötjänster HRM</ts1:name_sv>
-                        <ts1:data_source_url>www.hsy.fi</ts1:data_source_url>
-                        <ts1:name_fi>Helsingin seudun ympäristöpalvelut HSY</ts1:name_fi>
-                    </ts1:result>
-                    <ts1:result>
-                        <ts1:id>1005</ts1:id>
-                        <ts1:name_en>Service Map editorial team</ts1:name_en>
-                        <ts1:name_sv>Servicekartans redaktion</ts1:name_sv>
-                        <ts1:data_source_url>www.hel.fi/palvelukartta</ts1:data_source_url>
-                        <ts1:name_fi>Palvelukartan toimitus</ts1:name_fi>
-                    </ts1:result>
-                    <ts1:result>
-                        <ts1:id>1007</ts1:id>
-                        <ts1:name_en>JLY - Finnish Solid Waste Association</ts1:name_en>
-                        <ts1:name_sv>JLY - Avfallsverksföreningen rf</ts1:name_sv>
-                        <ts1:data_source_url>www.jly.fi</ts1:data_source_url>
-                        <ts1:name_fi>JLY Jätelaitosyhdistys ry</ts1:name_fi>
-                    </ts1:result>
-                    <ts1:result>
-                        <ts1:id>1008</ts1:id>
-                        <ts1:name_en>The Norwegian Electric Vehicle Association</ts1:name_en>
-                        <ts1:name_sv>Norsk Elbilforening</ts1:name_sv>
-                        <ts1:data_source_url>NOBIL.no</ts1:data_source_url>
-                        <ts1:name_fi>Norsk Elbilforening, sähköautojen latauspisteet</ts1:name_fi>
-                    </ts1:result>
-                    <ts1:result>
-                        <ts1:id>1009</ts1:id>
-                        <ts1:name_en>External service point register user society</ts1:name_en>
-                        <ts1:name_sv>Gemenskapen bakom externa serviceregister</ts1:name_sv>
-                        <ts1:data_source_url>asiointi.hel.fi/tprulkoinen</ts1:data_source_url>
-                        <ts1:name_fi>Ulkoisen toimipisterekisterin käyttäjäyhteisö</ts1:name_fi>
-                    </ts1:result>
-                    <ts1:result>
-                        <ts1:id>1010</ts1:id>
-                        <ts1:name_en>University of Jyväskylä, LIPAS Liikuntapaikat.fi</ts1:name_en>
-                        <ts1:name_sv>Jyväskylä universitet, LIPAS Liikuntapaikat.fi</ts1:name_sv>
-                        <ts1:data_source_url>www.liikuntapaikat.fi</ts1:data_source_url>
-                        <ts1:name_fi>Jyväskylän yliopisto, LIPAS Liikuntapaikat.fi</ts1:name_fi>
-                    </ts1:result>
-                </ts1:results>
+                <ts1:array>
+                    <ts1:id>49</ts1:id>
+                    <ts1:name_en>City of Espoo</ts1:name_en>
+                    <ts1:name_sv>Esbo stad</ts1:name_sv>
+                    <ts1:data_source_url>www.espoo.fi</ts1:data_source_url>
+                    <ts1:name_fi>Espoon kaupunki</ts1:name_fi>
+                </ts1:array>
+                <ts1:array>
+                    <ts1:id>91</ts1:id>
+                    <ts1:name_en>City of Helsinki</ts1:name_en>
+                    <ts1:name_sv>Helsingfors stad</ts1:name_sv>
+                    <ts1:data_source_url>www.hel.fi</ts1:data_source_url>
+                    <ts1:name_fi>Helsingin kaupunki</ts1:name_fi>
+                </ts1:array>
+                <ts1:array>
+                    <ts1:id>92</ts1:id>
+                    <ts1:name_en>City of Vantaa</ts1:name_en>
+                    <ts1:name_sv>Vanda stad</ts1:name_sv>
+                    <ts1:data_source_url>www.vantaa.fi</ts1:data_source_url>
+                    <ts1:name_fi>Vantaan kaupunki</ts1:name_fi>
+                </ts1:array>
+                <ts1:array>
+                    <ts1:id>235</ts1:id>
+                    <ts1:name_en>City of Kauniainen</ts1:name_en>
+                    <ts1:name_sv>Grankulla stad</ts1:name_sv>
+                    <ts1:data_source_url>www.kauniainen.fi</ts1:data_source_url>
+                    <ts1:name_fi>Kauniaisten kaupunki</ts1:name_fi>
+                </ts1:array>
+                <ts1:array>
+                    <ts1:id>1000</ts1:id>
+                    <ts1:name_en>State IT Service Centre, Suomi.fi editorial team</ts1:name_en>
+                    <ts1:name_sv>Statens IT-servicecentral, Suomi.fi-redaktionen</ts1:name_sv>
+                    <ts1:data_source_url>www.suomi.fi</ts1:data_source_url>
+                    <ts1:name_fi>Valtion IT-palvelukeskus, Suomi.fi-toimitus</ts1:name_fi>
+                </ts1:array>
+                <ts1:array>
+                    <ts1:id>1001</ts1:id>
+                    <ts1:name_en>HUS Hospital District</ts1:name_en>
+                    <ts1:name_sv>Samkommunen HNS</ts1:name_sv>
+                    <ts1:data_source_url>www.hus.fi</ts1:data_source_url>
+                    <ts1:name_fi>HUS-kuntayhtymä</ts1:name_fi>
+                </ts1:array>
+                <ts1:array>
+                    <ts1:id>1002</ts1:id>
+                    <ts1:name_en>Helsinki Marketing Ltd</ts1:name_en>
+                    <ts1:name_sv>Helsinki Marketing Ltd</ts1:name_sv>
+                    <ts1:data_source_url>www.visithelsinki.fi</ts1:data_source_url>
+                    <ts1:name_fi>Helsingin markkinointi Oy</ts1:name_fi>
+                </ts1:array>
+                <ts1:array>
+                    <ts1:id>1003</ts1:id>
+                    <ts1:name_en>Ministry of Justice, Election Unit</ts1:name_en>
+                    <ts1:name_sv>Justitieministeriet, den högsta valmyndigheten</ts1:name_sv>
+                    <ts1:data_source_url>www.vaalit.fi</ts1:data_source_url>
+                    <ts1:name_fi>Oikeusministeriö, ylin vaaliviranomainen</ts1:name_fi>
+                </ts1:array>
+                <ts1:array>
+                    <ts1:id>1004</ts1:id>
+                    <ts1:name_en>Helsinki Region Environmental Services Authority HSY</ts1:name_en>
+                    <ts1:name_sv>Helsingforsregionens miljötjänster HRM</ts1:name_sv>
+                    <ts1:data_source_url>www.hsy.fi</ts1:data_source_url>
+                    <ts1:name_fi>Helsingin seudun ympäristöpalvelut HSY</ts1:name_fi>
+                </ts1:array>
+                <ts1:array>
+                    <ts1:id>1005</ts1:id>
+                    <ts1:name_en>Service Map editorial team</ts1:name_en>
+                    <ts1:name_sv>Servicekartans redaktion</ts1:name_sv>
+                    <ts1:data_source_url>www.hel.fi/palvelukartta</ts1:data_source_url>
+                    <ts1:name_fi>Palvelukartan toimitus</ts1:name_fi>
+                </ts1:array>
+                <ts1:array>
+                    <ts1:id>1007</ts1:id>
+                    <ts1:name_en>JLY - Finnish Solid Waste Association</ts1:name_en>
+                    <ts1:name_sv>JLY - Avfallsverksföreningen rf</ts1:name_sv>
+                    <ts1:data_source_url>www.jly.fi</ts1:data_source_url>
+                    <ts1:name_fi>JLY Jätelaitosyhdistys ry</ts1:name_fi>
+                </ts1:array>
+                <ts1:array>
+                    <ts1:id>1008</ts1:id>
+                    <ts1:name_en>The Norwegian Electric Vehicle Association</ts1:name_en>
+                    <ts1:name_sv>Norsk Elbilforening</ts1:name_sv>
+                    <ts1:data_source_url>NOBIL.no</ts1:data_source_url>
+                    <ts1:name_fi>Norsk Elbilforening, sähköautojen latauspisteet</ts1:name_fi>
+                </ts1:array>
+                <ts1:array>
+                    <ts1:id>1009</ts1:id>
+                    <ts1:name_en>External service point register user society</ts1:name_en>
+                    <ts1:name_sv>Gemenskapen bakom externa serviceregister</ts1:name_sv>
+                    <ts1:data_source_url>asiointi.hel.fi/tprulkoinen</ts1:data_source_url>
+                    <ts1:name_fi>Ulkoisen toimipisterekisterin käyttäjäyhteisö</ts1:name_fi>
+                </ts1:array>
+                <ts1:array>
+                    <ts1:id>1010</ts1:id>
+                    <ts1:name_en>University of Jyväskylä, LIPAS Liikuntapaikat.fi</ts1:name_en>
+                    <ts1:name_sv>Jyväskylä universitet, LIPAS Liikuntapaikat.fi</ts1:name_sv>
+                    <ts1:data_source_url>www.liikuntapaikat.fi</ts1:data_source_url>
+                    <ts1:name_fi>Jyväskylän yliopisto, LIPAS Liikuntapaikat.fi</ts1:name_fi>
+                </ts1:array>
             </ts1:response>
         </ts1:getOrganizationListResponse>
     </SOAP-ENV:Body>
@@ -770,13 +770,11 @@ Consumer Gateway response:
 
 ```
 {
-    "result": {
-        "id": 49,
-        "name_en": "City of Espoo",
-        "name_sv": "Esbo stad",
-        "data_source_url": "www.espoo.fi",
-        "name_fi": "Espoon kaupunki"
-    }
+    "id": 49,
+    "name_en": "City of Espoo",
+    "name_sv": "Esbo stad",
+    "data_source_url": "www.espoo.fi",
+    "name_fi": "Espoon kaupunki"
 }
 ```
 
@@ -827,11 +825,10 @@ REST Gateway response:
 ```
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
     <SOAP-ENV:Header>
-        <sdsb:client id:objectType="SUBSYSTEM">
+        <sdsb:client id:objectType="MEMBER">
             <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
             <id:memberClass>GOV</id:memberClass>
             <id:memberCode>0245437-2</id:memberCode>
-            <id:subsystemCode>ConsumerService</id:subsystemCode>
         </sdsb:client>
         <sdsb:service id:objectType="SERVICE">
             <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
@@ -850,13 +847,11 @@ REST Gateway response:
                 <ts1:resourceId>49</ts1:resourceId>
             </ts1:request>
             <ts1:response>
-                <ts1:result>
-                    <ts1:id>49</ts1:id>
-                    <ts1:name_en>City of Espoo</ts1:name_en>
-                    <ts1:name_sv>Esbo stad</ts1:name_sv>
-                    <ts1:data_source_url>www.espoo.fi</ts1:data_source_url>
-                    <ts1:name_fi>Espoon kaupunki</ts1:name_fi>
-                </ts1:result>
+                <ts1:id>49</ts1:id>
+                <ts1:name_en>City of Espoo</ts1:name_en>
+                <ts1:name_sv>Esbo stad</ts1:name_sv>
+                <ts1:data_source_url>www.espoo.fi</ts1:data_source_url>
+                <ts1:name_fi>Espoon kaupunki</ts1:name_fi>
             </ts1:response>
         </ts1:getOrganizationResponse>
     </SOAP-ENV:Body>
@@ -899,47 +894,45 @@ Consumer Gateway response:
 {
     "current": {
         "clouds": {
-            "name": "overcast clouds",
-            "value": 92
+            "name": "clear sky",
+            "value": 0
         },
         "lastupdate": {
-            "value": "2015-02-22T06:34:36"
+            "value": "2015-03-22T06:42:59"
         },
         "wind": {
             "speed": {
-                "name": "Light breeze",
-                "value": 3.1
+                "name": "",
+                "value": 1.5
             },
             "direction": {
-                "name": "South-southwest",
-                "value": 202,
-                "code": "SSW"
+                "name": "North-northwest",
+                "value": 330,
+                "code": "NNW"
             }
         },
         "humidity": {
             "unit": "%",
-            "value": 93
+            "value": 62
         },
         "pressure": {
             "unit": "hPa",
-            "value": 988.543
+            "value": 1024
         },
         "visibility": "",
         "precipitation": {
-            "unit": "3h",
-            "value": 0.6,
-            "mode": "rain"
+            "mode": "no"
         },
         "weather": {
-            "icon": "10d",
-            "value": "light rain",
-            "number": 500
+            "icon": "01d",
+            "value": "Sky is Clear",
+            "number": 800
         },
         "temperature": {
-            "min": 274.85,
+            "min": 265.93,
             "unit": "kelvin",
-            "max": 274.85,
-            "value": 274.85
+            "max": 269.26,
+            "value": 267.52
         },
         "city": {
             "coord": {
@@ -949,8 +942,8 @@ Consumer Gateway response:
             "id": 658225,
             "name": "Helsinki",
             "sun": {
-                "set": "2015-02-22T15:28:58",
-                "rise": "2015-02-22T05:38:25"
+                "set": "2015-03-22T16:39:24",
+                "rise": "2015-03-22T04:14:44"
             },
             "country": "FI"
         }
@@ -1005,14 +998,12 @@ API response URL: http://api.openweathermap.org/data/2.5/weather?mode=xml&q=Hels
 
 REST Gateway response:
 ```
-
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
     <SOAP-ENV:Header>
-        <sdsb:client id:objectType="SUBSYSTEM">
+        <sdsb:client id:objectType="MEMBER">
             <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
             <id:memberClass>GOV</id:memberClass>
             <id:memberCode>0245437-2</id:memberCode>
-            <id:subsystemCode>ConsumerService</id:subsystemCode>
         </sdsb:client>
         <sdsb:service id:objectType="SERVICE">
             <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
@@ -1031,25 +1022,25 @@ REST Gateway response:
                 <ts1:q>Helsinki</ts1:q>
             </ts1:request>
             <ts1:response>
-                <ts1:current> 
-                    <ts1:city id="658225" name="Helsinki"> 
-                        <ts1:coord lat="60.17" lon="24.94"/> 
-                        <ts1:country>FI</ts1:country> 
-                        <ts1:sun rise="2015-01-10T07:15:39" set="2015-01-10T13:40:00"/> 
-                    </ts1:city> 
-                    <ts1:temperature max="270.55" min="270.55" unit="kelvin" value="270.55"/> 
-                    <ts1:humidity unit="%" value="94"/> 
-                    <ts1:pressure unit="hPa" value="988.069"/> 
-                    <ts1:wind> 
-                        <ts1:speed name="Moderate breeze" value="6.71"/> 
-                        <ts1:direction code="NW" name="Northwest" value="304"/> 
-                    </ts1:wind> 
-                    <ts1:clouds name="scattered clouds" value="32"/> 
-                    <ts1:visibility/> 
-                    <ts1:precipitation mode="no"/> 
-                    <ts1:weather icon="03d" number="802" value="scattered clouds"/> 
-                    <ts1:lastupdate value="2015-01-10T08:05:03"/>
-                </ts1:current>
+                <current> 
+                    <city id="658225" name="Helsinki"> 
+                        <coord lat="60.17" lon="24.94"/> 
+                        <country>FI</country> 
+                        <sun rise="2015-03-22T04:14:44" set="2015-03-22T16:39:24"/> 
+                    </city> 
+                    <temperature max="269.26" min="265.93" unit="kelvin" value="267.52"/> 
+                    <humidity unit="%" value="62"/> 
+                    <pressure unit="hPa" value="1024"/> 
+                    <wind> 
+                        <speed name="" value="1.5"/> 
+                        <direction code="NNW" name="North-northwest" value="330"/> 
+                    </wind> 
+                    <clouds name="clear sky" value="0"/> 
+                    <visibility/> 
+                    <precipitation mode="no"/> 
+                    <weather icon="01d" number="800" value="Sky is Clear"/> 
+                    <lastupdate value="2015-03-22T06:42:59"/>
+                </current>
             </ts1:response>
         </ts1:getWeatherResponse>
     </SOAP-ENV:Body>
@@ -1078,100 +1069,98 @@ Service request:
 
 URL:
 ```
-http://localhost:8080/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/?totalResults=false&resultsFrom=0&name=asunto&companyRegistrationFrom=2014-02-28
+http://localhost:8080/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/?totalResults=false&resultsFrom=0&name=asunto&companyRegistrationFrom=2015-02-28
 ```
 
 Browser-based access:
 
 ```
-http://localhost:8080/rest-gateway-0.0.5/Consumer/FI_PILOT.GOV.1019125-0.Demo2Service.searchCompany.v1/?totalResults=false&resultsFrom=0&name=asunto&companyRegistrationFrom=2014-02-28&X-XRd-UserId=test&X-XRd-MessageId=1&X-XRd-NamespaceSerialize=http://vrk-test.x-road.fi/producer&X-XRd-NamespacePrefixSerialize=ks&Accept=application/json
+http://localhost:8080/rest-gateway-0.0.5/Consumer/FI_PILOT.GOV.1019125-0.Demo2Service.searchCompany.v1/?totalResults=false&resultsFrom=0&name=asunto&companyRegistrationFrom=2015-02-28&X-XRd-UserId=test&X-XRd-MessageId=1&X-XRd-NamespaceSerialize=http://vrk-test.x-road.fi/producer&X-XRd-NamespacePrefixSerialize=ks&Accept=application/json
 ```
 
 Consumer Gateway response:
 
 ```
 {
-    "responseData": {
-        "exceptionNoticeUri": null,
-        "nextResultsUri": "http://localhost:80/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1?companyRegistrationFrom=2014-02-28&resultsFrom=10&totalResults=false&name=asunto",
-        "resultsFrom": 0,
-        "results": [
-            {
-                "registrationDate": "2014-03-03",
-                "name": "Asunto Oy Akaan Nelikko",
-                "businessId": "2608731-9",
-                "detailsUri": "http://localhost:80/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2608731-9",
-                "companyForm": "AOY"
-            },
-            {
-                "registrationDate": "2014-03-03",
-                "name": "Asunto Oy Lempäälän Onni",
-                "businessId": "2608732-7",
-                "detailsUri": "http://localhost:80/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2608732-7",
-                "companyForm": "AOY"
-            },
-            {
-                "registrationDate": "2014-03-03",
-                "name": "Asunto-osakeyhtiö Jokioisten Kartano",
-                "businessId": "2608782-9",
-                "detailsUri": "http://localhost:80/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2608782-9",
-                "companyForm": "AOY"
-            },
-            {
-                "registrationDate": "2014-03-03",
-                "name": "Asunto Oy Janakkalan Mäntyniemenherra",
-                "businessId": "2608809-8",
-                "detailsUri": "http://localhost:80/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2608809-8",
-                "companyForm": "AOY"
-            },
-            {
-                "registrationDate": "2014-03-03",
-                "name": "Asunto Oy Kokkolan Lepolanpelto",
-                "businessId": "2608873-3",
-                "detailsUri": "http://localhost:80/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2608873-3",
-                "companyForm": "AOY"
-            },
-            {
-                "registrationDate": "2014-03-04",
-                "name": "Asunto Oy Kokkolan Aurinkopiha",
-                "businessId": "2608876-8",
-                "detailsUri": "http://localhost:80/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2608876-8",
-                "companyForm": "AOY"
-            },
-            {
-                "registrationDate": "2014-03-05",
-                "name": "Asunto Oy Kuusamon Samostenpuisto",
-                "businessId": "2609161-7",
-                "detailsUri": "http://localhost:80/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2609161-7",
-                "companyForm": "AOY"
-            },
-            {
-                "registrationDate": "2014-03-05",
-                "name": "Asunto Oy Vaasan Klemettilän puisto III",
-                "businessId": "2609164-1",
-                "detailsUri": "http://localhost:80/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2609164-1",
-                "companyForm": "AOY"
-            },
-            {
-                "registrationDate": "2014-03-05",
-                "name": "Asunto Oy Vaasan Klemettilän puisto I",
-                "businessId": "2609171-3",
-                "detailsUri": "http://localhost:80/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2609171-3",
-                "companyForm": "AOY"
-            },
-            {
-                "registrationDate": "2014-03-05",
-                "name": "Asunto Oy Vaasan Klemettilän puisto II",
-                "businessId": "2609177-2",
-                "detailsUri": "http://localhost:80/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2609177-2",
-                "companyForm": "AOY"
-            }
-        ],
-        "totalResults": -1,
-        "previousResultsUri": null,
-        "type": "fi.prh.opendata.bis",
-        "version": 1
-    }
+    "exceptionNoticeUri": "http://avoindata.prh.fi/bis-exception.txt",
+    "nextResultsUri": "http://localhost:8080/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1?resultsFrom=10&companyRegistrationFrom=2015-02-28&totalResults=false&name=asunto",
+    "resultsFrom": 0,
+    "results": [
+        {
+            "registrationDate": "2015-03-02",
+            "name": "Asunto Oy Turun Pellava",
+            "businessId": "2679090-1",
+            "detailsUri": "http://localhost:8080/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2679090-1",
+            "companyForm": "AOY"
+        },
+        {
+            "registrationDate": "2015-03-02",
+            "name": "Asunto Oy Turun Kehrä",
+            "businessId": "2679095-2",
+            "detailsUri": "http://localhost:8080/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2679095-2",
+            "companyForm": "AOY"
+        },
+        {
+            "registrationDate": "2015-03-02",
+            "name": "Asunto-osakeyhtiö Helsingin Bulevardi 12 A",
+            "businessId": "2679369-4",
+            "detailsUri": "http://localhost:8080/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2679369-4",
+            "companyForm": "AOY"
+        },
+        {
+            "registrationDate": "2015-03-02",
+            "name": "Asunto-osakeyhtiö Helsingin Bulevardi 12 B",
+            "businessId": "2679370-7",
+            "detailsUri": "http://localhost:8080/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2679370-7",
+            "companyForm": "AOY"
+        },
+        {
+            "registrationDate": "2015-03-03",
+            "name": "Asunto Oy Tampereen Kaipasenrinne",
+            "businessId": "2679373-1",
+            "detailsUri": "http://localhost:8080/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2679373-1",
+            "companyForm": "AOY"
+        },
+        {
+            "registrationDate": "2015-03-03",
+            "name": "Asunto Oy Espoon Woima",
+            "businessId": "2679734-5",
+            "detailsUri": "http://localhost:8080/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2679734-5",
+            "companyForm": "AOY"
+        },
+        {
+            "registrationDate": "2015-03-03",
+            "name": "Asunto Oy Espoon Walo",
+            "businessId": "2679738-8",
+            "detailsUri": "http://localhost:8080/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2679738-8",
+            "companyForm": "AOY"
+        },
+        {
+            "registrationDate": "2015-03-03",
+            "name": "Asunto Oy Espoon Woltti",
+            "businessId": "2679738-8",
+            "detailsUri": "http://localhost:8080/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2679738-8",
+            "companyForm": "AOY"
+        },
+        {
+            "registrationDate": "2015-03-03",
+            "name": "Asunto Oy Rauman Pulu",
+            "businessId": "2679740-9",
+            "detailsUri": "http://localhost:8080/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2679740-9",
+            "companyForm": "AOY"
+        },
+        {
+            "registrationDate": "2015-03-03",
+            "name": "Asunto Oy Espoon Ampeeri",
+            "businessId": "2679741-7",
+            "detailsUri": "http://localhost:8080/rest-gateway-0.0.5/Consumer/avoindata.prh.fi/opendata/bis/v1/2679741-7",
+            "companyForm": "AOY"
+        }
+    ],
+    "totalResults": -1,
+    "previousResultsUri": null,
+    "type": "fi.prh.opendata.bis",
+    "version": 1
 }
 ```
 
@@ -1215,25 +1204,23 @@ Service request:
                 <maxResults>10</maxResults>
                 <resultsFrom>0</resultsFrom>
                 <name>asunto</name>
-                <companyRegistrationFrom>2014-02-28</companyRegistrationFrom>
+                <companyRegistrationFrom>2015-02-28</companyRegistrationFrom>
             </test:request>
         </test:searchCompany>
     </SOAP-ENV:Body>
 </SOAP-ENV:Envelope>
 ```
 
-API results URL: http://avoindata.prh.fi/bis/v1?totalResults=false&maxResults=10&resultsFrom=0&name=asunto&companyRegistrationFrom=2014-02-28
+API results URL: http://avoindata.prh.fi/bis/v1?totalResults=false&maxResults=10&resultsFrom=0&name=asunto&companyRegistrationFrom=2015-02-28
 
 REST Gateway response:
 ```
-
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
     <SOAP-ENV:Header>
-        <sdsb:client id:objectType="SUBSYSTEM">
+        <sdsb:client id:objectType="MEMBER">
             <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
             <id:memberClass>GOV</id:memberClass>
             <id:memberCode>0245437-2</id:memberCode>
-            <id:subsystemCode>ConsumerService</id:subsystemCode>
         </sdsb:client>
         <sdsb:service id:objectType="SERVICE">
             <id:sdsbInstance>FI_PILOT</id:sdsbInstance>
@@ -1253,88 +1240,85 @@ REST Gateway response:
                 <ts1:maxResults>10</ts1:maxResults>
                 <ts1:resultsFrom>0</ts1:resultsFrom>
                 <ts1:name>asunto</ts1:name>
-                <ts1:companyRegistrationFrom>2014-02-28</ts1:companyRegistrationFrom>
+                <ts1:companyRegistrationFrom>2015-02-28</ts1:companyRegistrationFrom>
             </ts1:request>
             <ts1:response>
-                <ts1:responseData>
-                    <ts1:exceptionNoticeUri>http://avoindata.prh.fi/bis-exception.txt</ts1:exceptionNoticeUri>
-                    <ts1:nextResultsUri>http://avoindata.prh.fi/opendata/bis/v1?companyRegistrationFrom=2014-02-28&amp;resultsFrom=10&amp;totalResults=false&amp;name=asunto&amp;maxResults=10</ts1:nextResultsUri>
-                    <ts1:results>
-                        <ts1:registrationDate>2015-01-08</ts1:registrationDate>
-                        <ts1:name>Asunto Oy Kangasalan Kauppakulma</ts1:name>
-                        <ts1:businessId>2664443-7</ts1:businessId>
-                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2664443-7</ts1:detailsUri>
-                        <ts1:companyForm>AOY</ts1:companyForm>
-                    </ts1:results>
-                    <ts1:results>
-                        <ts1:registrationDate>2015-01-05</ts1:registrationDate>
-                        <ts1:name>Asunto Oy Mikkelin Sinfonia</ts1:name>
-                        <ts1:businessId>2664370-9</ts1:businessId>
-                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2664370-9</ts1:detailsUri>
-                        <ts1:companyForm>AOY</ts1:companyForm>
-                    </ts1:results>
-                    <ts1:results>
-                        <ts1:registrationDate>2015-01-02</ts1:registrationDate>
-                        <ts1:name>Asunto Oy Tampereen Ryydynkatu 64</ts1:name>
-                        <ts1:businessId>2663825-6</ts1:businessId>
-                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2663825-6</ts1:detailsUri>
-                        <ts1:companyForm>AOY</ts1:companyForm>
-                    </ts1:results>
-                    <ts1:results>
-                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
-                        <ts1:name>Asunto Osakeyhtiö Teijon Metsänvartija</ts1:name>
-                        <ts1:businessId>2663307-6</ts1:businessId>
-                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2663307-6</ts1:detailsUri>
-                        <ts1:companyForm>OY</ts1:companyForm>
-                    </ts1:results>
-                    <ts1:results>
-                        <ts1:registrationDate>2014-12-29</ts1:registrationDate>
-                        <ts1:name>Asunto Oy Hämeenlinnan Hongiston Kartano II</ts1:name>
-                        <ts1:businessId>2662966-7</ts1:businessId>
-                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2662966-7</ts1:detailsUri>
-                        <ts1:companyForm>AOY</ts1:companyForm>
-                    </ts1:results>
-                    <ts1:results>
-                        <ts1:registrationDate>2014-12-29</ts1:registrationDate>
-                        <ts1:name>Asunto Oy Hämeenlinnan Hongiston Pehtoori</ts1:name>
-                        <ts1:businessId>2662967-5</ts1:businessId>
-                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2662967-5</ts1:detailsUri>
-                        <ts1:companyForm>AOY</ts1:companyForm>
-                    </ts1:results>
-                    <ts1:results>
-                        <ts1:registrationDate>2014-12-29</ts1:registrationDate>
-                        <ts1:name>Asunto Oy Hämeenlinnan Hongiston Kartano III</ts1:name>
-                        <ts1:businessId>2662965-9</ts1:businessId>
-                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2662965-9</ts1:detailsUri>
-                        <ts1:companyForm>AOY</ts1:companyForm>
-                    </ts1:results>
-                    <ts1:results>
-                        <ts1:registrationDate>2014-12-23</ts1:registrationDate>
-                        <ts1:name>Asunto Oy Huittisten Satulatie 5</ts1:name>
-                        <ts1:businessId>2662624-7</ts1:businessId>
-                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2662624-7</ts1:detailsUri>
-                        <ts1:companyForm>AOY</ts1:companyForm>
-                    </ts1:results>
-                    <ts1:results>
-                        <ts1:registrationDate>2014-12-23</ts1:registrationDate>
-                        <ts1:name>Asunto Oy Lapuan Eeronpuisto</ts1:name>
-                        <ts1:businessId>2663340-4</ts1:businessId>
-                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2663340-4</ts1:detailsUri>
-                        <ts1:companyForm>AOY</ts1:companyForm>
-                    </ts1:results>
-                    <ts1:results>
-                        <ts1:registrationDate>2014-12-23</ts1:registrationDate>
-                        <ts1:name>Asunto Oy Lapuan Mikonpuisto</ts1:name>
-                        <ts1:businessId>2663388-5</ts1:businessId>
-                        <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2663388-5</ts1:detailsUri>
-                        <ts1:companyForm>AOY</ts1:companyForm>
-                    </ts1:results>
-                    <ts1:resultsFrom>0</ts1:resultsFrom>
-                    <ts1:totalResults>-1</ts1:totalResults>
-                    <ts1:previousResultsUri>null</ts1:previousResultsUri>
-                    <ts1:type>fi.prh.opendata.bis</ts1:type>
-                    <ts1:version>1</ts1:version>
-                </ts1:responseData>
+                <ts1:exceptionNoticeUri>http://avoindata.prh.fi/bis-exception.txt</ts1:exceptionNoticeUri>                <ts1:nextResultsUri>http://avoindata.prh.fi/opendata/bis/v1?companyRegistrationFrom=2015-02-28&amp;resultsFrom=10&amp;totalResults=false&amp;name=asunto&amp;maxResults=10</ts1:nextResultsUri>
+                <ts1:results>
+                    <ts1:registrationDate>2015-03-02</ts1:registrationDate>
+                    <ts1:name>Asunto Oy Turun Pellava</ts1:name>
+                    <ts1:businessId>2679090-1</ts1:businessId>
+                    <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2679090-1</ts1:detailsUri>
+                    <ts1:companyForm>AOY</ts1:companyForm>
+                </ts1:results>
+                <ts1:results>
+                    <ts1:registrationDate>2015-03-02</ts1:registrationDate>
+                    <ts1:name>Asunto Oy Turun Kehrä</ts1:name>
+                    <ts1:businessId>2679095-2</ts1:businessId>
+                    <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2679095-2</ts1:detailsUri>
+                    <ts1:companyForm>AOY</ts1:companyForm>
+                </ts1:results>
+                <ts1:results>
+                    <ts1:registrationDate>2015-03-02</ts1:registrationDate>
+                    <ts1:name>Asunto-osakeyhtiö Helsingin Bulevardi 12 A</ts1:name>
+                    <ts1:businessId>2679369-4</ts1:businessId>
+                    <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2679369-4</ts1:detailsUri>
+                    <ts1:companyForm>AOY</ts1:companyForm>
+                </ts1:results>
+                <ts1:results>
+                    <ts1:registrationDate>2015-03-02</ts1:registrationDate>
+                    <ts1:name>Asunto-osakeyhtiö Helsingin Bulevardi 12 B</ts1:name>
+                    <ts1:businessId>2679370-7</ts1:businessId>
+                    <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2679370-7</ts1:detailsUri>
+                    <ts1:companyForm>AOY</ts1:companyForm>
+                </ts1:results>
+                <ts1:results>
+                    <ts1:registrationDate>2015-03-03</ts1:registrationDate>
+                    <ts1:name>Asunto Oy Tampereen Kaipasenrinne</ts1:name>
+                    <ts1:businessId>2679373-1</ts1:businessId>
+                    <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2679373-1</ts1:detailsUri>
+                    <ts1:companyForm>AOY</ts1:companyForm>
+                </ts1:results>
+                <ts1:results>
+                    <ts1:registrationDate>2015-03-03</ts1:registrationDate>
+                    <ts1:name>Asunto Oy Espoon Woima</ts1:name>
+                    <ts1:businessId>2679734-5</ts1:businessId>
+                    <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2679734-5</ts1:detailsUri>
+                    <ts1:companyForm>AOY</ts1:companyForm>
+                </ts1:results>
+                <ts1:results>
+                    <ts1:registrationDate>2015-03-03</ts1:registrationDate>
+                    <ts1:name>Asunto Oy Espoon Walo</ts1:name>
+                    <ts1:businessId>2679738-8</ts1:businessId>
+                    <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2679738-8</ts1:detailsUri>
+                    <ts1:companyForm>AOY</ts1:companyForm>
+                </ts1:results>
+                <ts1:results>
+                    <ts1:registrationDate>2015-03-03</ts1:registrationDate>
+                    <ts1:name>Asunto Oy Espoon Woltti</ts1:name>
+                    <ts1:businessId>2679738-8</ts1:businessId>
+                    <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2679738-8</ts1:detailsUri>
+                    <ts1:companyForm>AOY</ts1:companyForm>
+                </ts1:results>
+                <ts1:results>
+                    <ts1:registrationDate>2015-03-03</ts1:registrationDate>
+                    <ts1:name>Asunto Oy Rauman Pulu</ts1:name>
+                    <ts1:businessId>2679740-9</ts1:businessId>
+                    <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2679740-9</ts1:detailsUri>
+                    <ts1:companyForm>AOY</ts1:companyForm>
+                </ts1:results>
+                <ts1:results>
+                    <ts1:registrationDate>2015-03-03</ts1:registrationDate>
+                    <ts1:name>Asunto Oy Espoon Ampeeri</ts1:name>
+                    <ts1:businessId>2679741-7</ts1:businessId>
+                    <ts1:detailsUri>http://avoindata.prh.fi/opendata/bis/v1/2679741-7</ts1:detailsUri>
+                    <ts1:companyForm>AOY</ts1:companyForm>
+                </ts1:results>
+                <ts1:resultsFrom>0</ts1:resultsFrom>
+                <ts1:totalResults>-1</ts1:totalResults>
+                <ts1:previousResultsUri>null</ts1:previousResultsUri>
+                <ts1:type>fi.prh.opendata.bis</ts1:type>
+                <ts1:version>1</ts1:version>
             </ts1:response>
         </ts1:searchCompanyResponse>
     </SOAP-ENV:Body>
@@ -1377,155 +1361,175 @@ Consumer Gateway response:
 
 ```
 {
-    "responseData": {
-        "exceptionNoticeUri": null,
-        "nextResultsUri": null,
-        "resultsFrom": 0,
-        "results": {
+    "exceptionNoticeUri": "http://avoindata.prh.fi/bis-exception.txt",
+    "nextResultsUri": null,
+    "resultsFrom": 0,
+    "results": {
+        "registrationDate": "2014-12-30",
+        "names": {
             "registrationDate": "2014-12-30",
-            "names": {
+            "order": 0,
+            "source": 3,
+            "name": "Asunto Osakeyhtiö Teijon Metsänvartija",
+            "endDate": null,
+            "version": 1
+        },
+        "name": "Asunto Osakeyhtiö Teijon Metsänvartija",
+        "liquidations": {
+            "registrationDate": "2014-12-30",
+            "source": 3,
+            "description": null,
+            "endDate": null,
+            "language": null,
+            "type": "TP",
+            "version": 1
+        },
+        "registedOffices": [
+            {
                 "registrationDate": "2014-12-30",
                 "order": 0,
-                "source": 3,
-                "name": "Asunto Osakeyhtiö Teijon Metsänvartija",
+                "source": 0,
+                "name": "SALO",
                 "endDate": null,
+                "language": "SE",
                 "version": 1
             },
-            "name": "Asunto Osakeyhtiö Teijon Metsänvartija",
-            "liquidations": {
+            {
                 "registrationDate": "2014-12-30",
-                "source": 3,
-                "description": null,
+                "order": 0,
+                "source": 0,
+                "name": "SALO",
                 "endDate": null,
-                "language": null,
-                "type": "TP",
+                "language": "EN",
                 "version": 1
             },
-            "registedOffices": [
-                {
-                    "registrationDate": "2014-12-30",
-                    "order": 0,
-                    "source": 0,
-                    "name": "SALO",
-                    "endDate": null,
-                    "language": "SE",
-                    "version": 1
-                },
-                {
-                    "registrationDate": "2014-12-30",
-                    "order": 0,
-                    "source": 0,
-                    "name": "SALO",
-                    "endDate": null,
-                    "language": "EN",
-                    "version": 1
-                },
-                {
-                    "registrationDate": "2014-12-30",
-                    "order": 0,
-                    "source": 0,
-                    "name": "SALO",
-                    "endDate": null,
-                    "language": "FI",
-                    "version": 1
-                }
-            ],
-            "registeredEntries": {
+            {
+                "registrationDate": "2014-12-30",
+                "order": 0,
+                "source": 0,
+                "name": "SALO",
+                "endDate": null,
+                "language": "FI",
+                "version": 1
+            }
+        ],
+        "registeredEntries": [
+            {
                 "register": 1,
                 "authority": 2,
                 "registrationDate": "2014-12-30",
                 "status": 2,
-                "description": null,
+                "description": "Rekisteröimätön",
                 "endDate": null,
-                "language": null,
+                "language": "FI",
                 "statusDate": "2014-12-30"
             },
-            "businessId": "2663307-6",
-            "contactDetails": [
-                {
-                    "registrationDate": "2014-12-30",
-                    "source": 0,
-                    "value": "0400815565",
-                    "endDate": null,
-                    "language": "FI",
-                    "type": "Matkapuhelin",
-                    "version": 1
-                },
-                {
-                    "registrationDate": "2014-12-30",
-                    "source": 0,
-                    "value": "0400815565",
-                    "endDate": null,
-                    "language": "SE",
-                    "type": "Mobiltelefon",
-                    "version": 1
-                }
-            ],
-            "addresses": [
-                {
-                    "careOf": null,
-                    "registrationDate": "2014-12-30",
-                    "source": 0,
-                    "street": "Teijontie 23",
-                    "postCode": 25570,
-                    "endDate": null,
-                    "language": "FI",
-                    "type": 2,
-                    "version": 1,
-                    "city": "TEIJO",
-                    "country": null
-                },
-                {
-                    "careOf": null,
-                    "registrationDate": "2014-12-30",
-                    "source": 0,
-                    "street": "Teijontie 23",
-                    "postCode": 25570,
-                    "endDate": null,
-                    "language": "FI",
-                    "type": 1,
-                    "version": 1,
-                    "city": "TEIJO",
-                    "country": null
-                }
-            ],
-            "companyForms": [
-                {
-                    "registrationDate": "2014-12-30",
-                    "source": 3,
-                    "name": "Osakeyhtiö",
-                    "endDate": null,
-                    "language": "FI",
-                    "type": "OY",
-                    "version": 1
-                },
-                {
-                    "registrationDate": "2014-12-30",
-                    "source": 3,
-                    "name": "Aktiebolag",
-                    "endDate": null,
-                    "language": "SE",
-                    "type": "AB",
-                    "version": 1
-                },
-                {
-                    "registrationDate": "2014-12-30",
-                    "source": 3,
-                    "name": "Limited company",
-                    "endDate": null,
-                    "language": "EN",
-                    "type": null,
-                    "version": 1
-                }
-            ],
-            "detailsUri": null,
-            "companyForm": "OY"
-        },
-        "totalResults": -1,
-        "previousResultsUri": null,
-        "type": "fi.prh.opendata.bis",
-        "version": 1
-    }
+            {
+                "register": 1,
+                "authority": 2,
+                "registrationDate": "2014-12-30",
+                "status": 2,
+                "description": "Oregistrerad",
+                "endDate": null,
+                "language": "SE",
+                "statusDate": "2014-12-30"
+            },
+            {
+                "register": 1,
+                "authority": 2,
+                "registrationDate": "2014-12-30",
+                "status": 2,
+                "description": "Unregistered",
+                "endDate": null,
+                "language": "EN",
+                "statusDate": "2014-12-30"
+            }
+        ],
+        "businessId": "2663307-6",
+        "contactDetails": [
+            {
+                "registrationDate": "2014-12-30",
+                "source": 0,
+                "value": "0400815565",
+                "endDate": null,
+                "language": "FI",
+                "type": "Matkapuhelin",
+                "version": 1
+            },
+            {
+                "registrationDate": "2014-12-30",
+                "source": 0,
+                "value": "0400815565",
+                "endDate": null,
+                "language": "SE",
+                "type": "Mobiltelefon",
+                "version": 1
+            }
+        ],
+        "addresses": [
+            {
+                "careOf": null,
+                "registrationDate": "2014-12-30",
+                "source": 0,
+                "street": "Teijontie 23",
+                "postCode": 25570,
+                "endDate": null,
+                "language": "FI",
+                "type": 2,
+                "version": 1,
+                "city": "TEIJO",
+                "country": null
+            },
+            {
+                "careOf": null,
+                "registrationDate": "2014-12-30",
+                "source": 0,
+                "street": "Teijontie 23",
+                "postCode": 25570,
+                "endDate": null,
+                "language": "FI",
+                "type": 1,
+                "version": 1,
+                "city": "TEIJO",
+                "country": null
+            }
+        ],
+        "companyForms": [
+            {
+                "registrationDate": "2014-12-30",
+                "source": 3,
+                "name": "Osakeyhtiö",
+                "endDate": null,
+                "language": "FI",
+                "type": "OY",
+                "version": 1
+            },
+            {
+                "registrationDate": "2014-12-30",
+                "source": 3,
+                "name": "Aktiebolag",
+                "endDate": null,
+                "language": "SE",
+                "type": "AB",
+                "version": 1
+            },
+            {
+                "registrationDate": "2014-12-30",
+                "source": 3,
+                "name": "Limited company",
+                "endDate": null,
+                "language": "EN",
+                "type": null,
+                "version": 1
+            }
+        ],
+        "detailsUri": null,
+        "companyForm": "OY"
+    },
+    "totalResults": -1,
+    "previousResultsUri": null,
+    "type": "fi.prh.opendata.bis",
+    "version": 1
 }
 ```
 
@@ -1576,7 +1580,6 @@ API response URL: http://avoindata.prh.fi/bis/v1/2663307-6
 
 REST Gateway response:
 ```
-
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
     <SOAP-ENV:Header>
         <sdsb:client id:objectType="SUBSYSTEM">
@@ -1602,147 +1605,165 @@ REST Gateway response:
                 <ts1:resourceId>2663307-6</ts1:resourceId>
             </ts1:request>
             <ts1:response>
-                <ts1:responseData>
-                    <ts1:exceptionNoticeUri>http://avoindata.prh.fi/bis-exception.txt</ts1:exceptionNoticeUri>
-                    <ts1:nextResultsUri>null</ts1:nextResultsUri>
-                    <ts1:results>
-                        <ts1:registedOffices>
-                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
-                            <ts1:source>0</ts1:source>
-                            <ts1:order>0</ts1:order>
-                            <ts1:name>SALO</ts1:name>
-                            <ts1:endDate>null</ts1:endDate>
-                            <ts1:language>SE</ts1:language>
-                            <ts1:version>1</ts1:version>
-                        </ts1:registedOffices>
-                        <ts1:registedOffices>
-                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
-                            <ts1:source>0</ts1:source>
-                            <ts1:order>0</ts1:order>
-                            <ts1:name>SALO</ts1:name>
-                            <ts1:endDate>null</ts1:endDate>
-                            <ts1:language>EN</ts1:language>
-                            <ts1:version>1</ts1:version>
-                        </ts1:registedOffices>
-                        <ts1:registedOffices>
-                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
-                            <ts1:source>0</ts1:source>
-                            <ts1:order>0</ts1:order>
-                            <ts1:name>SALO</ts1:name>
-                            <ts1:endDate>null</ts1:endDate>
-                            <ts1:language>FI</ts1:language>
-                            <ts1:version>1</ts1:version>
-                        </ts1:registedOffices>
-                        <ts1:companyForms>
-                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
-                            <ts1:source>3</ts1:source>
-                            <ts1:name>Osakeyhtiö</ts1:name>
-                            <ts1:endDate>null</ts1:endDate>
-                            <ts1:language>FI</ts1:language>
-                            <ts1:type>OY</ts1:type>
-                            <ts1:version>1</ts1:version>
-                        </ts1:companyForms>
-                        <ts1:companyForms>
-                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
-                            <ts1:source>3</ts1:source>
-                            <ts1:name>Aktiebolag</ts1:name>
-                            <ts1:endDate>null</ts1:endDate>
-                            <ts1:language>SE</ts1:language>
-                            <ts1:type>AB</ts1:type>
-                            <ts1:version>1</ts1:version>
-                        </ts1:companyForms>
-                        <ts1:companyForms>
-                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
-                            <ts1:source>3</ts1:source>
-                            <ts1:name>Limited company</ts1:name>
-                            <ts1:endDate>null</ts1:endDate>
-                            <ts1:language>EN</ts1:language>
-                            <ts1:type>null</ts1:type>
-                            <ts1:version>1</ts1:version>
-                        </ts1:companyForms>
-                        <ts1:detailsUri>null</ts1:detailsUri>
+                <ts1:exceptionNoticeUri>http://avoindata.prh.fi/bis-exception.txt</ts1:exceptionNoticeUri>
+                <ts1:nextResultsUri>null</ts1:nextResultsUri>
+                <ts1:results>
+                    <ts1:registedOffices>
                         <ts1:registrationDate>2014-12-30</ts1:registrationDate>
-                        <ts1:names>
-                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
-                            <ts1:source>3</ts1:source>
-                            <ts1:order>0</ts1:order>
-                            <ts1:name>Asunto Osakeyhtiö Teijon Metsänvartija</ts1:name>
-                            <ts1:endDate>null</ts1:endDate>
-                            <ts1:version>1</ts1:version>
-                        </ts1:names>
+                        <ts1:source>0</ts1:source>
+                        <ts1:order>0</ts1:order>
+                        <ts1:name>SALO</ts1:name>
+                        <ts1:endDate>null</ts1:endDate>
+                        <ts1:language>SE</ts1:language>
+                        <ts1:version>1</ts1:version>
+                    </ts1:registedOffices>
+                    <ts1:registedOffices>
+                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                        <ts1:source>0</ts1:source>
+                        <ts1:order>0</ts1:order>
+                        <ts1:name>SALO</ts1:name>
+                        <ts1:endDate>null</ts1:endDate>
+                        <ts1:language>EN</ts1:language>
+                        <ts1:version>1</ts1:version>
+                    </ts1:registedOffices>
+                    <ts1:registedOffices>
+                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                        <ts1:source>0</ts1:source>
+                        <ts1:order>0</ts1:order>
+                        <ts1:name>SALO</ts1:name>
+                        <ts1:endDate>null</ts1:endDate>
+                        <ts1:language>FI</ts1:language>
+                        <ts1:version>1</ts1:version>
+                    </ts1:registedOffices>
+                    <ts1:companyForms>
+                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                        <ts1:source>3</ts1:source>
+                        <ts1:name>Osakeyhtiö</ts1:name>
+                        <ts1:endDate>null</ts1:endDate>
+                        <ts1:language>FI</ts1:language>
+                        <ts1:type>OY</ts1:type>
+                        <ts1:version>1</ts1:version>
+                    </ts1:companyForms>
+                    <ts1:companyForms>
+                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                        <ts1:source>3</ts1:source>
+                        <ts1:name>Aktiebolag</ts1:name>
+                        <ts1:endDate>null</ts1:endDate>
+                        <ts1:language>SE</ts1:language>
+                        <ts1:type>AB</ts1:type>
+                        <ts1:version>1</ts1:version>
+                    </ts1:companyForms>
+                    <ts1:companyForms>
+                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                        <ts1:source>3</ts1:source>
+                        <ts1:name>Limited company</ts1:name>
+                        <ts1:endDate>null</ts1:endDate>
+                        <ts1:language>EN</ts1:language>
+                        <ts1:type>null</ts1:type>
+                        <ts1:version>1</ts1:version>
+                    </ts1:companyForms>
+                    <ts1:detailsUri>null</ts1:detailsUri>
+                    <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                    <ts1:names>
+                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                        <ts1:source>3</ts1:source>
+                        <ts1:order>0</ts1:order>
                         <ts1:name>Asunto Osakeyhtiö Teijon Metsänvartija</ts1:name>
-                        <ts1:liquidations>
-                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
-                            <ts1:source>3</ts1:source>
-                            <ts1:description>null</ts1:description>
-                            <ts1:endDate>null</ts1:endDate>
-                            <ts1:language>null</ts1:language>
-                            <ts1:type>TP</ts1:type>
-                            <ts1:version>1</ts1:version>
-                        </ts1:liquidations>
-                        <ts1:registeredEntries>
-                            <ts1:register>1</ts1:register>
-                            <ts1:authority>2</ts1:authority>
-                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
-                            <ts1:status>2</ts1:status>
-                            <ts1:description>null</ts1:description>
-                            <ts1:endDate>null</ts1:endDate>
-                            <ts1:language>null</ts1:language>
-                            <ts1:statusDate>2014-12-30</ts1:statusDate>
-                        </ts1:registeredEntries>
-                        <ts1:contactDetails>
-                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
-                            <ts1:source>0</ts1:source>
-                            <ts1:value>0400815565</ts1:value>
-                            <ts1:endDate>null</ts1:endDate>
-                            <ts1:language>FI</ts1:language>
-                            <ts1:type>Matkapuhelin</ts1:type>
-                            <ts1:version>1</ts1:version>
-                        </ts1:contactDetails>
-                        <ts1:contactDetails>
-                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
-                            <ts1:source>0</ts1:source>
-                            <ts1:value>0400815565</ts1:value>
-                            <ts1:endDate>null</ts1:endDate>
-                            <ts1:language>SE</ts1:language>
-                            <ts1:type>Mobiltelefon</ts1:type>
-                            <ts1:version>1</ts1:version>
-                        </ts1:contactDetails>
-                        <ts1:businessId>2663307-6</ts1:businessId>
-                        <ts1:addresses>
-                            <ts1:careOf>null</ts1:careOf>
-                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
-                            <ts1:source>0</ts1:source>
-                            <ts1:street>Teijontie 23</ts1:street>
-                            <ts1:postCode>25570</ts1:postCode>
-                            <ts1:endDate>null</ts1:endDate>
-                            <ts1:language>FI</ts1:language>
-                            <ts1:type>2</ts1:type>
-                            <ts1:country>null</ts1:country>
-                            <ts1:city>TEIJO</ts1:city>
-                            <ts1:version>1</ts1:version>
-                        </ts1:addresses>
-                        <ts1:addresses>
-                            <ts1:careOf>null</ts1:careOf>
-                            <ts1:registrationDate>2014-12-30</ts1:registrationDate>
-                            <ts1:source>0</ts1:source>
-                            <ts1:street>Teijontie 23</ts1:street>
-                            <ts1:postCode>25570</ts1:postCode>
-                            <ts1:endDate>null</ts1:endDate>
-                            <ts1:language>FI</ts1:language>
-                            <ts1:type>1</ts1:type>
-                            <ts1:country>null</ts1:country>
-                            <ts1:city>TEIJO</ts1:city>
-                            <ts1:version>1</ts1:version>
-                        </ts1:addresses>
-                        <ts1:companyForm>OY</ts1:companyForm>
-                    </ts1:results>
-                    <ts1:resultsFrom>0</ts1:resultsFrom>
-                    <ts1:totalResults>-1</ts1:totalResults>
-                    <ts1:previousResultsUri>null</ts1:previousResultsUri>
-                    <ts1:type>fi.prh.opendata.bis</ts1:type>
-                    <ts1:version>1</ts1:version>
-                </ts1:responseData>
+                        <ts1:endDate>null</ts1:endDate>
+                        <ts1:version>1</ts1:version>
+                    </ts1:names>
+                    <ts1:name>Asunto Osakeyhtiö Teijon Metsänvartija</ts1:name>
+                    <ts1:liquidations>
+                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                        <ts1:source>3</ts1:source>
+                        <ts1:description>null</ts1:description>
+                        <ts1:endDate>null</ts1:endDate>
+                        <ts1:language>null</ts1:language>
+                        <ts1:type>TP</ts1:type>
+                        <ts1:version>1</ts1:version>
+                    </ts1:liquidations>
+                    <ts1:registeredEntries>
+                        <ts1:register>1</ts1:register>
+                        <ts1:authority>2</ts1:authority>
+                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                        <ts1:status>2</ts1:status>
+                        <ts1:description>Rekisteröimätön</ts1:description>
+                        <ts1:endDate>null</ts1:endDate>
+                        <ts1:language>FI</ts1:language>
+                        <ts1:statusDate>2014-12-30</ts1:statusDate>
+                    </ts1:registeredEntries>
+                    <ts1:registeredEntries>
+                        <ts1:register>1</ts1:register>
+                        <ts1:authority>2</ts1:authority>
+                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                        <ts1:status>2</ts1:status>
+                        <ts1:description>Oregistrerad</ts1:description>
+                        <ts1:endDate>null</ts1:endDate>
+                        <ts1:language>SE</ts1:language>
+                        <ts1:statusDate>2014-12-30</ts1:statusDate>
+                    </ts1:registeredEntries>
+                    <ts1:registeredEntries>
+                        <ts1:register>1</ts1:register>
+                        <ts1:authority>2</ts1:authority>
+                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                        <ts1:status>2</ts1:status>
+                        <ts1:description>Unregistered</ts1:description>
+                        <ts1:endDate>null</ts1:endDate>
+                        <ts1:language>EN</ts1:language>
+                        <ts1:statusDate>2014-12-30</ts1:statusDate>
+                    </ts1:registeredEntries>
+                    <ts1:contactDetails>
+                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                        <ts1:source>0</ts1:source>
+                        <ts1:value>0400815565</ts1:value>
+                        <ts1:endDate>null</ts1:endDate>
+                        <ts1:language>FI</ts1:language>
+                        <ts1:type>Matkapuhelin</ts1:type>
+                        <ts1:version>1</ts1:version>
+                    </ts1:contactDetails>
+                    <ts1:contactDetails>
+                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                        <ts1:source>0</ts1:source>
+                        <ts1:value>0400815565</ts1:value>
+                        <ts1:endDate>null</ts1:endDate>
+                        <ts1:language>SE</ts1:language>
+                        <ts1:type>Mobiltelefon</ts1:type>
+                        <ts1:version>1</ts1:version>
+                    </ts1:contactDetails>
+                    <ts1:businessId>2663307-6</ts1:businessId>
+                    <ts1:addresses>
+                        <ts1:careOf>null</ts1:careOf>
+                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                        <ts1:source>0</ts1:source>
+                        <ts1:street>Teijontie 23</ts1:street>
+                        <ts1:postCode>25570</ts1:postCode>
+                        <ts1:endDate>null</ts1:endDate>
+                        <ts1:language>FI</ts1:language>
+                        <ts1:type>2</ts1:type>
+                        <ts1:country>null</ts1:country>
+                        <ts1:city>TEIJO</ts1:city>
+                        <ts1:version>1</ts1:version>
+                    </ts1:addresses>
+                    <ts1:addresses>
+                        <ts1:careOf>null</ts1:careOf>
+                        <ts1:registrationDate>2014-12-30</ts1:registrationDate>
+                        <ts1:source>0</ts1:source>
+                        <ts1:street>Teijontie 23</ts1:street>
+                        <ts1:postCode>25570</ts1:postCode>
+                        <ts1:endDate>null</ts1:endDate>
+                        <ts1:language>FI</ts1:language>
+                        <ts1:type>1</ts1:type>
+                        <ts1:country>null</ts1:country>
+                        <ts1:city>TEIJO</ts1:city>
+                        <ts1:version>1</ts1:version>
+                    </ts1:addresses>
+                    <ts1:companyForm>OY</ts1:companyForm>
+                </ts1:results>
+                <ts1:resultsFrom>0</ts1:resultsFrom>
+                <ts1:totalResults>-1</ts1:totalResults>
+                <ts1:previousResultsUri>null</ts1:previousResultsUri>
+                <ts1:type>fi.prh.opendata.bis</ts1:type>
+                <ts1:version>1</ts1:version>
             </ts1:response>
         </ts1:getCompanyResponse>
     </SOAP-ENV:Body>
@@ -2053,9 +2074,9 @@ API response URL: http://api.finto.fi/rest/v1/search?query=cat&lang=en
 
 REST Gateway response:
 ```
-------=_Part_0_1021174698.1420877957158
+------=_Part_0_1734146710.1427007307910
 Content-Type: text/xml; charset=utf-8
-     
+ 
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:id="http://x-road.eu/xsd/identifiers" xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd">
     <SOAP-ENV:Header>
         <sdsb:client id:objectType="SUBSYSTEM">
@@ -2087,10 +2108,9 @@ Content-Type: text/xml; charset=utf-8
         </ts1:fintoServiceResponse>
     </SOAP-ENV:Body>
 </SOAP-ENV:Envelope>
-------=_Part_0_1021174698.1420877957158
+------=_Part_0_1734146710.1427007307910
 Content-Type: application/json
 Content-ID: response_data
-
 {"@context":{"skos":"http:\/\/www.w3.org\/2004\/02\/skos\/core#","onki":"http:\/\/schema.onki.fi\/onki#","uri":"@id","type":"@type","results":{"@id":"onki:results","@container":"@list"},"prefLabel":"skos:prefLabel","altLabel":"skos:altLabel","hiddenLabel":"skos:hiddenLabel","broader":"skos:broader","@language":null},"uri":"","results":[{"uri":"http:\/\/iconclass.org\/34B12","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"ic"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"afo","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/afo\/p1287","type":["skos:Concept","http:\/\/www.yso.fi\/onto\/afo-meta\/Concept"],"prefLabel":"cat","lang":"en","vocab":"afo"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"juho","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"jupo","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"kauno","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"kito","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/koko\/p37252","type":["skos:Concept","http:\/\/www.yso.fi\/onto\/afo-meta\/Concept","http:\/\/www.yso.fi\/onto\/kauno-meta\/Concept"],"prefLabel":"cat","lang":"en","vocab":"koko"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"kto","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"kulo","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"liito","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"mero","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/mesh\/D002415","type":["skos:Concept"],"prefLabel":"Cats","lang":"en","hiddenLabel":"Cat","vocab":"mesh"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"muso","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"puho","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"maotao","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/tero\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"tero"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"tsr","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"valo","exvocab":"yso"},{"uri":"http:\/\/www.yso.fi\/onto\/yso\/p19378","type":["skos:Concept"],"prefLabel":"cat","lang":"en","vocab":"yso"}]}
-------=_Part_0_1021174698.1420877957158--
+------=_Part_0_1734146710.1427007307910--
 ```
