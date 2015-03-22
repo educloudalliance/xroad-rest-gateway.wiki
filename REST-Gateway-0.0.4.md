@@ -202,6 +202,12 @@ General settings are configured through ```WEB-INF/classes/consumer-gateway.prop
               <td>-</td>
               <td>URL or IP address of the security server. The URL of Provider Gateway can be used for testing purposes.</td>
             </tr>
+			<tr>
+              <td>namespace.deserialize</td>
+              <td>&#42;</td>
+              <td>-</td>
+              <td>Namespace that's used for serializing incoming SOAP responses. Can be overridden for each service.</td>
+            </tr>			
             <tr>
               <td>namespace.serialize</td>
               <td>&#42;</td>
@@ -326,24 +332,25 @@ General settings are configured through ```WEB-INF/classes/provider-gateway.prop
             </tr>
             <tr>
               <td>namespace.deserialize</td>
-              <td></td>
+              <td>&#42;</td>
               <td>-</td>
-              <td>Namespace that's used for deserializing incoming SOAP requests. If not defined, default value from provider-gateway.properties is used.</td>
+              <td>Namespace that's used for deserializing incoming SOAP requests. Can be overridden for each service.</td>
             </tr>
             <tr>
               <td>namespace.serialize</td>
-              <td></td>
+              <td>&#42;</td>
               <td>-</td>
-              <td>Namespace that's used for serializing outgoing SOAP responses. If not defined, default value from provider-gateway.properties is used.</td>
+              <td>Namespace that's used for serializing outgoing SOAP responses. Can be overridden for each service.</td>
             </tr>
             <tr>
               <td>namespace.prefix.serialize</td>
-              <td></td>
+              <td>&#42;</td>
               <td>-</td>
-              <td>Namespace prefix that's used for serializing outgoing SOAP responses. If not defined, default value from provider-gateway.properties is used.</td>
+              <td>Namespace prefix that's used for serializing outgoing SOAP responses. Can be overridden for each service.</td>
             </tr>
 </tbody>
 </table>
+
 
 REST services are configured through ```WEB-INF/classes/providers.properties``` configuration file. Each service has 12 properties of which 2 are mandatory. Each property must be prefixed with the number of the service, e.g. ```0.id```, ```0.url```. The numbering starts from zero.
 
@@ -371,18 +378,18 @@ REST services are configured through ```WEB-INF/classes/providers.properties``` 
               <td>verb</td>
               <td></td>
               <td>GET</td>
-              <td>HTTP verb that's used in the service call. Only GET is currently supported.</td>
+              <td>HTTP verb that's used in the service call. Supported values: GET, POST, PUT and DELETE.</td>
             </tr>
             <tr>
               <td>contenttype</td>
               <td></td>
-              <td>Not used</td>
-              <td>Content-type HTTP header that's used in the service call.</td>
+              <td>-</td>
+              <td>Content-type HTTP header that's used in the service call. Required if HTTP verb is POST, PUT or DELETE and HTTP request contains a request body.</td>
             </tr>
             <tr>
               <td>accept</td>
               <td></td>
-              <td>Not used</td>
+              <td>-</td>
               <td>Accept HTTP header that's used in the service call.</td>
             </tr>
             <tr>
