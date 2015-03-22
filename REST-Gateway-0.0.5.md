@@ -49,6 +49,7 @@ This is the fourth version of REST Gateway component that sits between X-Road se
   * support for browser-based access (**N.B.** reformatting of resource links not supported)
     * Service id and X-Road SOAP headers can be given as URL parameters
 * automatic conversions: JSON -> XML, XML -> JSON
+  * [Round-trip](http://en.wikipedia.org/wiki/Round-trip_format_conversion) JSON-XML-JSON conversion
 * new REST services can be added through configuration - no coding needed
 
 #### Consumer Gateway
