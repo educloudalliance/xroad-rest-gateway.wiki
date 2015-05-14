@@ -118,3 +118,29 @@ REST services to be published are configured through ```WEB-INF/classes/provider
             </tr>
 </tbody>
 </table>
+
+### Example
+
+Organization's X-Road member identifier registered by the X-Road center:
+```
+Organization's X-Road identifier: FI-DEV.GOV.123456-7
+```
+
+Subsystem that's used for publishing the service through X-Road (optional):
+```
+Subsystem code: TestSystem
+```
+
+Service details:
+```
+Service name: getRandom
+Service version: v1
+Service URL: http://example.com/service/endpoint
+```
+
+Configuration in ```WEB-INF/classes/providers.properties```:
+
+```
+0.id=FI-DEV.GOV.123456-7.TestSystem.getRandom.v1
+0.url=http://example.com/service/endpoint
+```
