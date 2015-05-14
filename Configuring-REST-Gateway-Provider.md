@@ -136,10 +136,8 @@ WSDL description at ```WEB-INF/classes/provider-gateway.wsdl```:
 ```
 <wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" 
                   xmlns:tns="http://test.x-road.fi/producer" 
-                  xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" 
-                  xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd" 
-                  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
-                  xmlns:id="http://x-road.eu/xsd/identifiers"
+                  .
+                  .
                   name="vrk-testService" targetNamespace="http://test.x-road.fi/producer">
     <wsdl:types>
         <xsd:schema targetNamespace="http://test.x-road.fi/producer">
