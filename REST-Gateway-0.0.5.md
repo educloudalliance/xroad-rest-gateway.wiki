@@ -26,8 +26,8 @@
     * [Consumer Gateway](REST-Gateway-0.0.5#consumer-gateway-6)
     * [Provider Gateway](REST-Gateway-0.0.5#provider-gateway-6)
   * [Finto : Finnish Thesaurus and Ontology Service - Search](REST-Gateway-0.0.5#finto--finnish-thesaurus-and-ontology-service---search)
-    * [Consumer Gateway](REST-Gateway-0.0.5#consumer-gateway-6)
-    * [Provider Gateway](REST-Gateway-0.0.5#provider-gateway-6)
+    * [Consumer Gateway](REST-Gateway-0.0.5#consumer-gateway-7)
+    * [Provider Gateway](REST-Gateway-0.0.5#provider-gateway-7)
 
 ### Principle of Operation
 
