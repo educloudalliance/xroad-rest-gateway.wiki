@@ -138,21 +138,22 @@ Service version: v1
 Service URL: http://example.com/service/endpoint
 ```
 
-WSDL description:
-```
-.
-.
-.        
-<wsdl:operation name="getOrganizationList">
-    <soap:operation soapAction="" style="document"/>
-    <id:version>v1</id:version>
-    .
-    .
-</wsdl:operation>
-```
 Configuration in ```WEB-INF/classes/providers.properties```:
 
 ```
 0.id=FI-DEV.GOV.123456-7.TestSystem.getRandom.v1
 0.url=http://example.com/service/endpoint
+```
+
+WSDL description:
+```
+.
+.
+.        
+<wsdl:operation name="getRandom">
+    <soap:operation soapAction="" style="document"/>
+    <id:version>v1</id:version>
+    .
+    .
+</wsdl:operation>
 ```
