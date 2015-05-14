@@ -227,7 +227,7 @@ General settings are configured through ```WEB-INF/classes/consumer-gateway.prop
               <td>serviceCallsByXRdServiceId.enabled</td>
               <td></td>
               <td>false</td>
-              <td>Enables browser-based access that makes it's possible to call unconfigured services using their X-Road service identifier.</td>
+              <td>Boolean value that defines if browser-based access that makes it's possible to call unconfigured services using their X-Road service identifier is enabled/disabled.</td>
             </tr>
 </tbody>
 </table>
