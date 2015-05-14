@@ -121,7 +121,7 @@ REST services to be published are configured through ```WEB-INF/classes/provider
 
 ### Example
 
-General configuration in ```WEB-INF/classes/provider-gateway.properties```:
+General configuration at ```WEB-INF/classes/provider-gateway.properties```:
 
 ```
 wsdl.path=provider-gateway.wsdl
@@ -132,7 +132,7 @@ namespace.prefix.serialize=ts1
 namespace.deserialize=http://test.x-road.fi/producer
 ```
 
-WSDL description ```WEB-INF/classes/provider-gateway.wsdl```:
+WSDL description at ```WEB-INF/classes/provider-gateway.wsdl```:
 ```
 <wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" 
                   xmlns:tns="http://test.x-road.fi/producer" 
@@ -181,7 +181,7 @@ Service version: v1
 Service URL: http://example.com/service/endpoint
 ```
 
-Configuration in ```WEB-INF/classes/providers.properties```:
+Configuration at ```WEB-INF/classes/providers.properties```:
 
 ```
 0.id=FI-DEV.GOV.123456-7.TestSystem.getRandom.v1
