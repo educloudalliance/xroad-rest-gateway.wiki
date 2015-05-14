@@ -147,13 +147,28 @@ Configuration in ```WEB-INF/classes/providers.properties```:
 
 WSDL description:
 ```
-.
-.
-.        
-<wsdl:operation name="getRandom">
-    <soap:operation soapAction="" style="document"/>
-    <id:version>v1</id:version>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" 
+                  xmlns:tns="http://test.x-road.fi/producer" 
+                  xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" 
+                  xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd" 
+                  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+                  xmlns:id="http://x-road.eu/xsd/identifiers"
+                  name="vrk-testService" targetNamespace="http://test.x-road.fi/producer">
+    <wsdl:types>
+        <xsd:schema targetNamespace="http://test.x-road.fi/producer">
+            <xsd:element name="getRandom">
+                .
+                .
+            </xsd:element>
+    </wsdl:types>
     .
     .
-</wsdl:operation>
+    .        
+    <wsdl:operation name="getRandom">
+        <soap:operation soapAction="" style="document"/>
+        <id:version>v1</id:version>
+        .
+        .
+    </wsdl:operation>
+</wsdl:definitions>
 ```
