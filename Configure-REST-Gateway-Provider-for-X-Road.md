@@ -29,13 +29,13 @@ General settings are configured through ```WEB-INF/classes/provider-gateway.prop
               <td>namespace.deserialize</td>
               <td>&#42;</td>
               <td>-</td>
-              <td>Namespace that's used for deserializing incoming SOAP requests. Can be overridden for each service.</td>
+              <td>Namespace that's used for deserializing incoming SOAP requests. Can be overridden for each service. **N.B.** Must match the namespace used in the WSDL description.</td>
             </tr>
             <tr>
               <td>namespace.serialize</td>
               <td>&#42;</td>
               <td>-</td>
-              <td>Namespace that's used for serializing outgoing SOAP responses. Can be overridden for each service.</td>
+              <td>Namespace that's used for serializing outgoing SOAP responses. Can be overridden for each service. **N.B.** Must match the namespace used in the WSDL description.</td>
             </tr>
             <tr>
               <td>namespace.prefix.serialize</td>
