@@ -121,6 +121,49 @@ REST services to be published are configured through ```WEB-INF/classes/provider
 
 ### Example
 
+General configuration in ```WEB-INF/classes/provider-gateway.properties```:
+
+```
+wsdl.path=provider-gateway.wsdl
+# Namespace for ServiceResponse
+namespace.serialize=http://test.x-road.fi/producer
+namespace.prefix.serialize=ts1
+# Namespace for incoming ServiceRequest
+namespace.deserialize=http://test.x-road.fi/producer
+```
+
+WSDL description ```WEB-INF/classes/provider-gateway.wsdl```:
+```
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" 
+                  xmlns:tns="http://test.x-road.fi/producer" 
+                  xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" 
+                  xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd" 
+                  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+                  xmlns:id="http://x-road.eu/xsd/identifiers"
+                  name="vrk-testService" targetNamespace="http://test.x-road.fi/producer">
+    <wsdl:types>
+        <xsd:schema targetNamespace="http://test.x-road.fi/producer">
+            <xsd:element name="getRandom">
+                .
+                .
+            </xsd:element>
+            <xsd:element name="getRandomResponse">
+                .
+                .
+            </xsd:element>
+    </wsdl:types>
+    .
+    .
+    .        
+    <wsdl:operation name="getRandom">
+        <soap:operation soapAction="" style="document"/>
+        <id:version>v1</id:version>
+        .
+        .
+    </wsdl:operation>
+</wsdl:definitions>
+```
+
 Organization's X-Road member identifier registered by the X-Road center:
 ```
 FI-DEV.GOV.123456-7
@@ -143,32 +186,4 @@ Configuration in ```WEB-INF/classes/providers.properties```:
 ```
 0.id=FI-DEV.GOV.123456-7.TestSystem.getRandom.v1
 0.url=http://example.com/service/endpoint
-```
-
-WSDL description:
-```
-<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" 
-                  xmlns:tns="http://test.x-road.fi/producer" 
-                  xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" 
-                  xmlns:sdsb="http://x-road.eu/xsd/sdsb.xsd" 
-                  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
-                  xmlns:id="http://x-road.eu/xsd/identifiers"
-                  name="vrk-testService" targetNamespace="http://test.x-road.fi/producer">
-    <wsdl:types>
-        <xsd:schema targetNamespace="http://test.x-road.fi/producer">
-            <xsd:element name="getRandom">
-                .
-                .
-            </xsd:element>
-    </wsdl:types>
-    .
-    .
-    .        
-    <wsdl:operation name="getRandom">
-        <soap:operation soapAction="" style="document"/>
-        <id:version>v1</id:version>
-        .
-        .
-    </wsdl:operation>
-</wsdl:definitions>
 ```
