@@ -119,6 +119,14 @@ REST services to be published are configured through ```WEB-INF/classes/provider
 </tbody>
 </table>
 
+### Publishing to X-Road
+
+Services provided through Provider Gateway are published to X-Road by adding the URL of the WSDL description to the Security Server and configuring necessary access rights to the services.
+
+WSDL description URL:
+```
+http://myserver.com/rest-gateway-x.x.x/Provider?wsdl
+```
 ### Example
 
 General configuration at ```WEB-INF/classes/provider-gateway.properties```:
@@ -184,4 +192,5 @@ Configuration at ```WEB-INF/classes/providers.properties```:
 ```
 0.id=FI-DEV.GOV.123456-7.TestSystem.getRandom.v1
 0.url=http://example.com/service/endpoint
+0.verb=get
 ```
