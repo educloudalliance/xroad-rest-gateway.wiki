@@ -31,7 +31,7 @@
 
 ### Principle of Operation
 
-This is the sixth version of REST Gateway component that sits between X-Road security server and a REST service ([diagram](https://raw.githubusercontent.com/educloudalliance/xroad-rest-gateway/master/images/message-sequence_rest-gateway-0.0.4.png)). The component implements X-Road v6 [SOAP profile](https://confluence.csc.fi/download/attachments/47580926/xroad_profile_of_soap_messages_0%205.pdf?version=1&modificationDate=1415865090158&api=v2) and is tested with X-Road v6 pre-beta. The component includes the following features:
+This is the sixth version of REST Gateway component that sits between X-Road security server and a REST service ([diagram](https://raw.githubusercontent.com/educloudalliance/xroad-rest-gateway/master/images/message-sequence_rest-gateway-0.0.4.png)). The component implements X-Road v4.0 [SOAP profile](https://confluence.csc.fi/download/attachments/50873043/X-Road_protocol_for_adapter_server_messaging_4.0.0.pdf) and it's compatible with X-Road v6.4 and above. The component is tested with X-Road v6.4 and it includes the following features:
 
 * **Provider Gateway** : access REST services (JSON, XML) via WSDL defined X-Road services
   * supported HTTP verbs: ```GET```, ```POST```, ```PUT``` and ```DELETE```
