@@ -53,7 +53,7 @@ This is the eight version of REST Gateway component that sits between X-Road sec
   * [Round-trip](http://en.wikipedia.org/wiki/Round-trip_format_conversion) JSON-XML-JSON conversion
   * support for JSON-LD
 * use of ```<request>``` / ```<response>``` wrapper tags can be configured for each service
-** service providers decides whether to use wrappers or not, consumer end must be configured accordingly
+  * service provider decides whether to use wrappers or not, consumer end must be configured accordingly
 * new REST services can be added through configuration - no coding needed
 
 #### Consumer Gateway
