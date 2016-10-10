@@ -235,7 +235,7 @@ General settings are configured through ```WEB-INF/classes/consumer-gateway.prop
               <td>wrappers</td>
               <td></td>
               <td>true</td>
-              <td>Use <request>/<response> -tags in SOAP message bodies.</td>
+              <td>Use request/response -tags in SOAP message bodies.</td>
             </tr>				
 </tbody>
 </table>
@@ -302,7 +302,7 @@ Individual services are configured through ```WEB-INF/classes/consumers.properti
               <td>wrappers</td>
               <td></td>
               <td>true</td>
-              <td>Use <request>/<response> -tags in SOAP message bodies. If defined, also overrides setting from consumer-gateway.properties.</td>
+              <td>Use request/response -tags in SOAP message bodies. If defined, also overrides setting from consumer-gateway.properties.</td>
             </tr>				
 </tbody>
 </table>
@@ -375,7 +375,7 @@ General settings are configured through ```WEB-INF/classes/provider-gateway.prop
               <td>wrappers</td>
               <td></td>
               <td>true</td>
-              <td>Expect <request>/<response> -tags in SOAP message bodies.</td>
+              <td>Expect request/response -tags in SOAP message bodies.</td>
             </tr>		
 </tbody>
 </table>
@@ -454,7 +454,7 @@ REST services are configured through ```WEB-INF/classes/providers.properties``` 
               <td>wrappers</td>
               <td></td>
               <td>true</td>
-              <td>Expect <request>/<response> -tags in SOAP message bodies. If defined, also overrides setting from provider-gateway.properties.</td>
+              <td>Expect request/response -tags in SOAP message bodies. If defined, also overrides setting from provider-gateway.properties.</td>
             </tr>
 			<tr>
               <td>reqParamNameFilterCondition</td>
