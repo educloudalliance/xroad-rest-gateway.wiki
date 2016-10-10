@@ -466,7 +466,7 @@ REST services are configured through ```WEB-INF/classes/providers.properties``` 
               <td>reqParamNameFilterOperation</td>
               <td></td>
               <td>-</td>
-              <td>Request parameter name filter operation that's used for modifying request parameter names. Operation is executed if and only if request parameter name matches the condition defined by ```reqParamNameFilterCondition```.</td>
+              <td>Request parameter name filter operation that's used for modifying request parameter names. Operation is executed if and only if request parameter name matches the condition defined by reqParamNameFilterCondition.</td>
             </tr>
 			<tr>
               <td>reqParamValueFilterCondition</td>
@@ -478,7 +478,7 @@ REST services are configured through ```WEB-INF/classes/providers.properties``` 
               <td>reqParamValueFilterOperation</td>
               <td></td>
               <td>-</td>
-              <td>Request parameter value filter operation that's used for modifying request parameter values. Operation is executed if and only if request parameter value matches the condition defined by ```reqParamValueFilterCondition```.</td>
+              <td>Request parameter value filter operation that's used for modifying request parameter values. Operation is executed if and only if request parameter value matches the condition defined by reqParamValueFilterCondition.</td>
             </tr>				
 </tbody>
 </table>
