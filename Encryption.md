@@ -110,7 +110,7 @@ Enabling encryption of sent messages and decryption of received responses for ea
 
 ### Provider Gateway
 
-* Import Service Consumer's public key to Service Provider's trust store. Certificate alias must be the complete service identifier of the subsystem (```FI_PILOT.GOV.0245437-2.ConsumerTest```) that has been granted access to one of the services provided by the Provider Gateway instance. Even if the same subsystem is used for accessing multiple services, it's enough to import it once.
+* Import Service Consumer's public key to Service Provider's trust store. Certificate alias must be the complete service identifier of the subsystem (```FI_PILOT.GOV.0245437-2.ConsumerTest```) that has been granted access to one of the services provided by the Provider Gateway instance. Even if the same subsystem is used for accessing multiple services, it's enough to import the certificate once.
 
 ```
 keytool -import -file consumer.cer -alias FI_PILOT.GOV.0245437-2.ConsumerTest -keystore producertruststore.jks
