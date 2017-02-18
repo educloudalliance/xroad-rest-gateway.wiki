@@ -35,3 +35,29 @@ REST Gateway supports message level encryption. The use of encryption requires t
 * Consumer Gateway decrypts the one time symmetric AES-128 key ```K2``` using its private key ```SCPRI```.
 * Response message's data is then decrypted using ```K2``` and initialization vector.
 * Plain text response data is then returned to the client side information system.
+
+## Configuration
+
+* Generate RSA key pair for Consumer Gateway.
+
+```
+keytool -genkey -keyalg RSA -alias consumerpri -keystore consumerkeystore.jks -storepass consumerks -validity 360 -keysize 2048
+```
+
+* Export the public key.
+
+```
+keytool -export -alias consumerpri -keystore consumerkeystore.jks -rfc -file consumer.cer
+```
+
+* Generate RSA key pair for Provider Gateway.
+
+```
+keytool -genkey -keyalg RSA -alias providerpri -keystore providerkeystore.jks -storepass providerks -validity 360 -keysize 2048
+```
+
+* Export the public key.
+
+```
+keytool -export -alias providerpri -keystore providerkeystore.jks -rfc -file provider.cer
+```
