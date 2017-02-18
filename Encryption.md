@@ -101,6 +101,12 @@ Enabling encryption of sent messages and decryption of received responses for ea
 0.id.client=FI_PILOT.GOV.0245437-2.ConsumerTest
 0.path=/www.hel.fi/palvelukarttaws/rest/v2/organization/
 0.verb=get
+# Optional - If set to true, request is encrypted. Default : false
+# If value is true, all the settings related to encryption must be defined
+# in consumer-gateway.properties file.
 0.request.encrypted=true
+# Optional - If set to true, expects response to be encrypted. Default : false
+# If value is true, all the settings related to encryption must be defined
+# in consumer-gateway.properties file.
 0.response.encrypted=true
 ```
