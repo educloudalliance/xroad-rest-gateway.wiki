@@ -79,6 +79,9 @@ keytool -import -file consumer.cer -alias FI_PILOT.GOV.0245437-2.ConsumerTest -k
 ```WEB-INF/classes/consumer-gateway.properties``` file must include the properties below.
 
 ```
+# Key length (in bits) of symmetric key. Default is 128 bits.
+# NB! Longer key requires installing unlimited key file:
+# http://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html
 keyLength=128
 # Absolute path of the trust store file where public keys are stored
 publicKeyFile=/path/to/consumertruststore.jks
@@ -108,5 +111,45 @@ Enabling encryption of sent messages and decryption of received responses for ea
 # Optional - If set to true, expects response to be encrypted. Default : false
 # If value is true, all the settings related to encryption must be defined
 # in consumer-gateway.properties file.
+0.response.encrypted=true
+```
+
+### Provider Gateway
+
+```WEB-INF/classes/provider-gateway.properties``` file must include the properties below.
+
+```
+# Key length (in bits) of symmetric key. Default is 128 bits.
+# NB! Longer key requires installing unlimited key file:
+# http://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html
+keyLength=128
+# Absolute path of the trust store file where public keys are stored
+publicKeyFile=/path/to/producertruststore.jks
+# Password of the trust store file
+publicKeyFilePassword=providerts
+# Absolute path of the key store file where the private key is stored
+privateKeyFile=/path/to/providerkeystore.jks
+# Password of the key store file
+privateKeyFilePassword=providerks
+# Alias of the private key
+privateKeyAlias=providerpri
+# Password of the private key
+privateKeyPassword=provider
+```
+
+Enabling decryption of received requests and encryption of returned responses for each service is enabled in the ```WEB-INF/classes/providers.properties``` file. E.g.
+
+```
+0.id=FI_PILOT.GOV.1019125-0.Demo2Service.getOrganizationList.v1
+0.id.client=FI_PILOT.GOV.0245437-2.ConsumerTest
+0.path=/www.hel.fi/palvelukarttaws/rest/v2/organization/
+0.verb=get
+# Optional - If set to true, expects request to be encrypted. Default : false
+# If value is true, all the settings related to encryption must be defined
+# in provider-gateway.properties file.
+0.request.encrypted=true
+# Optional - If set to true, response is encrypted. Default : false
+# If value is true, all the settings related to encryption must be defined
+# in provider-gateway.properties file.
 0.response.encrypted=true
 ```
