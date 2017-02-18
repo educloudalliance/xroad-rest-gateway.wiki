@@ -116,8 +116,7 @@ Enabling encryption of sent messages and decryption of received responses for ea
 keytool -import -file consumer.cer -alias FI_PILOT.GOV.0245437-2.ConsumerTest -keystore producertruststore.jks
 ```
 
-```
-WEB-INF/classes/provider-gateway.properties``` file must contain the properties below.
+```WEB-INF/classes/provider-gateway.properties``` file must contain the properties below.
 
 ```
 # Key length (in bits) of symmetric key. Default is 128 bits.
