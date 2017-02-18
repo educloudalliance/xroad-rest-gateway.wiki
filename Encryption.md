@@ -61,3 +61,15 @@ keytool -genkey -keyalg RSA -alias providerpri -keystore providerkeystore.jks -s
 ```
 keytool -export -alias providerpri -keystore providerkeystore.jks -rfc -file provider.cer
 ```
+
+* Import Service Provider's certificate to Service Consumer's trust store. Certificate alias must be the complete service identifier of the service that is going to be called using this certificate. **NB!** If other services of the same service provider are called using the same certificate, the certificate must be imported separately for each service using the full service identifier as an alias.
+
+```
+keytool -import -file provider.cer -alias FI_PILOT.GOV.1019125-0.Demo2Service.getOrganizationList.v1 -keystore consumertruststore.jks
+```
+
+* Import Service Consumer's public key to Service Provider's trust store.
+
+```
+keytool -import -file consumer.cer -alias FI_PILOT.GOV.0245437-2.ConsumerTest -keystore producertruststore.jks
+```
