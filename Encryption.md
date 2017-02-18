@@ -73,3 +73,34 @@ keytool -import -file provider.cer -alias FI_PILOT.GOV.1019125-0.Demo2Service.ge
 ```
 keytool -import -file consumer.cer -alias FI_PILOT.GOV.0245437-2.ConsumerTest -keystore producertruststore.jks
 ```
+
+### Consumer Gateway
+
+```WEB-INF/classes/consumer-gateway.properties``` file must include the properties below.
+
+```
+keyLength=128
+# Absolute path of the trust store file where public keys are stored
+publicKeyFile=/path/to/consumertruststore.jks
+# Password of the trust store file
+publicKeyFilePassword=consumerts
+# Absolute path of the key store file where the private key is stored
+privateKeyFile=/path/to/consumerkeystore.jks
+# Password of the key store file
+privateKeyFilePassword=consumerks
+# Alias of the private key
+privateKeyAlias=consumerpri
+# Password of the private key
+privateKeyPassword=consumer
+```
+
+Enabling encryption of sent messages and decryption of received responses for each service is enabled in the ```WEB-INF/classes/consumers.properties``` file. E.g.
+
+```
+0.id=FI_PILOT.GOV.1019125-0.Demo2Service.getOrganizationList.v1
+0.id.client=FI_PILOT.GOV.0245437-2.ConsumerTest
+0.path=/www.hel.fi/palvelukarttaws/rest/v2/organization/
+0.verb=get
+0.request.encrypted=true
+0.response.encrypted=true
+```
