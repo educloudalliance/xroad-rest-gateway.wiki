@@ -91,7 +91,7 @@ privateKeyAlias=consumerpri
 privateKeyPassword=consumer
 ```
 
-Enabling encryption of sent messages and decryption of received responses for each service is enabled in the ```WEB-INF/classes/consumers.properties``` file. E.g.
+Enabling encryption of sent messages and decryption of received responses for each service is enabled in the ```WEB-INF/classes/consumers.properties``` file.
 
 ```
 0.id=FI_PILOT.GOV.1019125-0.Demo2Service.getOrganizationList.v1
@@ -138,7 +138,7 @@ privateKeyAlias=providerpri
 privateKeyPassword=provider
 ```
 
-Enabling decryption of received requests and encryption of returned responses for each service is enabled in the ```WEB-INF/classes/providers.properties``` file. E.g.
+Enabling decryption of received requests and encryption of returned responses for each service is enabled in the ```WEB-INF/classes/providers.properties``` file.
 
 ```
 0.id=FI_PILOT.GOV.1019125-0.Demo2Service.getOrganizationList.v1
