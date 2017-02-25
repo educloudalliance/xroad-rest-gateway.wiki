@@ -25,12 +25,12 @@ REST Gateway supports message level encryption. The use of encryption requires t
     <key>hTDsRrsowRk+qvV9OnWDvnPHrmb/JUvFRR+t...SKVcX2gnH91NXY/+1kV4A==</key>
     <iv>iVVpqECe1ZLm7LLcGoq7gg==</iv>
 </request>
-    <response><ts1:encrypted>poc3v2yBkHar...xIXLQu9kicblCHdyCqnkKgR3M1XtDxZKwQ==</encrypted>
+<response>
+    <ts1:encrypted>poc3v2yBkHar...xIXLQu9kicblCHdyCqnkKgR3M1XtDxZKwQ==</encrypted>
     <key>HpVFE7e6y2JEt8Z/2/4IX9nwEwqLgTYp...bdlxkFaj0WDDBQiGCCurA==</key>
     <iv>ykbXPforotsFQAVSh9wI+A==</iv>
 <response>
 ```
-
 
 * Consumer Gateway decrypts the one time symmetric AES-128 key ```K2``` using its private key ```SCPRI```.
 * Response message's data is then decrypted using ```K2``` and initialization vector.
